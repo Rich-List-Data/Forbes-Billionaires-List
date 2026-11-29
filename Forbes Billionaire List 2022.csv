@@ -1,0 +1,2669 @@
+Rank,Name,Wealth (in $1B USD),Country of Citizenship,Source of Wealth,Industry
+1,Elon Musk,219,United States,"Tesla, SpaceX",Automotive
+2,Jeff Bezos,171,United States,Amazon,Technology
+3,Bernard Arnault,158,France,LVMH,Fashion & Retail
+4,Bill Gates,129,United States,Microsoft,Technology
+5,Warren Buffett,118,United States,Berkshire Hathaway,Finance & Investments
+6,Larry Page,111,United States,Google,Technology
+7,Sergey Brin,107,United States,Google,Technology
+8,Larry Ellison,106,United States,software,Technology
+9,Steve Ballmer,91.4,United States,Microsoft,Technology
+10,Mukesh Ambani,90.7,India,diversified,Diversified
+11,Gautam Adani,90,India,"infrastructure, commodities",Diversified
+12,Michael Bloomberg,82,United States,Bloomberg LP,Media & Entertainment
+13,Carlos Slim Helu,81.2,Mexico,telecom,Telecom
+14,Francoise Bettencourt Meyers,74.8,France,L'Oréal,Fashion & Retail
+15,Mark Zuckerberg,67.3,United States,Facebook,Technology
+16,Jim Walton,66.2,United States,Walmart,Fashion & Retail
+17,Zhong Shanshan,65.7,China,"beverages, pharmaceuticals",Food & Beverage
+18,Alice Walton,65.3,United States,Walmart,Fashion & Retail
+19,Changpeng Zhao,65,Canada,cryptocurrency exchange,Finance & Investments
+20,Rob Walton,65,United States,Walmart,Fashion & Retail
+21,Julia Koch,60,United States,Koch Industries,Diversified
+22,Charles Koch,60,United States,Koch Industries,Diversified
+23,Amancio Ortega,59.6,Spain,Zara,Fashion & Retail
+24,Michael Dell,55.1,United States,Dell computers,Technology
+25,Zhang Yiming,50,China,TikTok,Media & Entertainment
+26,David Thomson,49.2,Canada,media,Media & Entertainment
+27,Phil Knight,47.3,United States,Nike,Fashion & Retail
+28,Dieter Schwarz,47.1,Germany,retail,Fashion & Retail
+29,Robin Zeng,44.8,Hong Kong,batteries,Automotive
+30,MacKenzie Scott,43.6,United States,Amazon,Technology
+31,Rodolphe Saadé,41.4,France,shipping,Logistics
+32,François Pinault,40.4,France,luxury goods,Fashion & Retail
+33,Klaus-Michael Kuehne,37.3,Germany,shipping,Logistics
+34,Ma Huateng,37.2,China,internet media,Technology
+35,Karl Albrecht Jr.,36.8,Germany,supermarkets,Fashion & Retail
+36,Giovanni Ferrero,36.2,Italy,"Nutella, chocolates",Food & Beverage
+37,Stephen Schwarzman,34.8,United States,investments,Finance & Investments
+38,Li Ka-shing,34.8,Hong Kong,diversified,Diversified
+39,Lee Shau Kee,32.6,Hong Kong,real estate,Real Estate
+40,Len Blavatnik,32.5,United States,"music, chemicals",Diversified
+41,John Mars,31.7,United States,"candy, pet food",Food & Beverage
+42,Jacqueline Mars,31.7,United States,"candy, pet food",Food & Beverage
+43,Gerard Wertheimer,31.2,France,Chanel,Fashion & Retail
+44,Alain Wertheimer,31.2,France,Chanel,Fashion & Retail
+45,Germán Larrea Mota Velasco,30.8,Mexico,mining,Metals & Mining
+46,Gina Rinehart,30.2,Australia,mining,Metals & Mining
+47,Shiv Nadar,28.7,India,software services,Technology
+48,Jim Simons,28.6,United States,hedge funds,Finance & Investments
+49,He Xiangjian,28.3,China,home appliances,Manufacturing
+50,Miriam Adelson,27.5,United States,casinos,Gambling & Casinos
+51,Dietrich Mateschitz,27.4,Austria,Red Bull,Food & Beverage
+52,Leonardo Del Vecchio,27.3,Italy,eyeglasses,Fashion & Retail
+53,Ken Griffin,27.2,United States,hedge funds,Finance & Investments
+54,Tadashi Yanai,26.1,Japan,fashion retail,Fashion & Retail
+55,William Lei Ding,25.2,China,online games,Technology
+56,Wang Wei,24.3,China,package delivery,Service
+57,Cyrus Poonawalla,24.3,India,vaccines,Healthcare
+58,Susanne Klatten,24.3,Germany,"BMW, pharmaceuticals",Automotive
+59,Qin Yinglin,24.1,China,pig breeding,Food & Beverage
+60,Sam Bankman-Fried,24,United States,cryptocurrency exchange,Finance & Investments
+61,Takemitsu Takizaki,23.9,Japan,sensors,Manufacturing
+62,Li Shufu,23.7,China,automobiles,Automotive
+63,Emmanuel Besnier,23.5,France,cheese,Food & Beverage
+64,R. Budi Hartono,23.2,Indonesia,"banking, tobacco",Finance & Investments
+65,Leonard Lauder,23.1,United States,Estee Lauder,Fashion & Retail
+66,Guillaume Pousaz,23,Switzerland,fintech,Finance & Investments
+67,Jack Ma,22.8,China,e-commerce,Technology
+68,Iris Fontbona,22.8,Chile,mining,Metals & Mining
+69,Michael Hartono,22.3,Indonesia,"banking, tobacco",Manufacturing
+70,Eric Schmidt,22.1,United States,Google,Technology
+71,Daniel Gilbert,22,United States,Quicken Loans,Finance & Investments
+72,Ray Dalio,22,United States,hedge funds,Finance & Investments
+73,"Thomas Frist, Jr.",21.8,United States,hospitals,Healthcare
+74,Masayoshi Son,21.3,Japan,"internet, telecom",Telecom
+75,Abigail Johnson,21.2,United States,money management,Finance & Investments
+76,Rupert Murdoch,20.8,United States,"newspapers, TV network",Media & Entertainment
+77,Stefan Quandt,20.7,Germany,BMW,Automotive
+78,Jensen Huang,20.6,United States,semiconductors,Technology
+79,Huang Shilin,20.3,China,batteries,Automotive
+80,Thomas Peterffy,20.1,United States,discount brokerage,Finance & Investments
+81,Radhakishan Damani,20,India,"retail, investments",Fashion & Retail
+82,Pang Kang,19.6,China,soy sauce,Food & Beverage
+83,Wang Chuanfu,19.5,China,"batteries, automobiles",Automotive
+84,Reinhold Wuerth,19,Germany,fasteners,Manufacturing
+85,Yang Huiyan,18.7,China,real estate,Real Estate
+86,"Theo Albrecht, Jr.",18.7,Germany,"Aldi, Trader Joe's",Fashion & Retail
+87,Vladimir Lisin,18.4,Russia,"steel, transport",Metals & Mining
+88,Fan Hongwei,18.2,China,petrochemicals,Energy
+89,Lakshmi Mittal,17.9,India,steel,Metals & Mining
+90,Andrew Forrest,17.8,Australia,mining,Metals & Mining
+91,Wang Wenyin,17.7,China,"mining, copper products",Metals & Mining
+92,Savitri Jindal,17.7,India,steel,Metals & Mining
+93,Jiang Rensheng,17.7,China,vaccines,Healthcare
+94,Stefan Persson,17.6,Sweden,H&M,Fashion & Retail
+95,Li Xiting,17.6,Singapore,medical devices,Healthcare
+96,Steve Cohen,17.4,United States,hedge funds,Finance & Investments
+97,Vladimir Potanin,17.3,Russia,metals,Metals & Mining
+98,Harold Hamm,17.2,United States,oil & gas,Energy
+99,Sun Piaoyang,17.1,China,pharmaceuticals,Healthcare
+100,Peter Woo,17,Hong Kong,real estate,Real Estate
+101,Luo Liguo,17,China,chemicals,Manufacturing
+102,Gianluigi Aponte,16.8,Switzerland,Shipping,Logistics
+103,David Tepper,16.7,United States,hedge funds,Finance & Investments
+104,"John Menard, Jr.",16.6,United States,home improvement stores,Fashion & Retail
+105,Renata Kellnerova,16.6,Czech Republic,"finance, telecommunications",Finance & Investments
+106,Lukas Walton,16.5,United States,Walmart,Fashion & Retail
+107,Hank & Doug Meijer,16.5,United States,supermarkets,Fashion & Retail
+108,Carl Icahn,16.5,United States,investments,Finance & Investments
+109,Kumar Birla,16.5,India,commodities,Diversified
+110,Laurene Powell Jobs,16.4,United States,"Apple, Disney",Technology
+111,James Ratcliffe,16.3,United Kingdom,chemicals,Manufacturing
+112,Donald Bren,16.2,United States,real estate,Real Estate
+113,Xu Hang,16.1,Hong Kong,medical devices,Healthcare
+114,Lu Xiangyang,15.7,China,"automobiles, batteries",Automotive
+115,Dilip Shanghvi,15.6,India,pharmaceuticals,Healthcare
+116,Wei Jianjun,15.5,China,automobiles,Automotive
+117,Eyal Ofer,15.4,Israel,"real estate, shipping",Diversified
+118,Jorge Paulo Lemann,15.4,Brazil,beer,Food & Beverage
+119,Wu Yajun,15.3,China,real estate,Real Estate
+120,Mike Cannon-Brookes,15.3,Australia,software,Technology
+121,Michael Platt,15.2,United Kingdom,hedge funds,Finance & Investments
+122,Charlene de Carvalho-Heineken,15.2,Netherlands,Heineken,Food & Beverage
+123,Scott Farquhar,15.1,Australia,software,Technology
+124,Pavel Durov,15.1,United Arab Emirates,messaging app,Technology
+125,Pallonji Mistry,15,Ireland,construction,Construction & Engineering
+126,Dang Yanbao,14.8,China,coal,Metals & Mining
+127,Robert Pera,14.6,United States,wireless networking gear,Technology
+128,Donald Newhouse,14.4,United States,media,Media & Entertainment
+129,Uday Kotak,14.3,India,banking,Finance & Investments
+130,Leonid Mikhelson,14,Russia,"gas, chemicals",Energy
+131,Aliko Dangote,14,Nigeria,"cement, sugar",Manufacturing
+132,Sunil Mittal,13.9,India,telecom,Telecom
+133,Robert & Philip Ng,13.7,Singapore,real estate,Real Estate
+134,Liu Hanyuan,13.65,China,agribusiness,Food & Beverage
+135,Anders Holch Povlsen,13.6,Denmark,fashion retail,Fashion & Retail
+136,Joseph Lau,13.6,Hong Kong,real estate,Real Estate
+137,Dhanin Chearavanont,13.5,Thailand,diversified,Diversified
+138,Wang Jianlin,13.2,China,real estate,Real Estate
+139,Alexey Mordashov,13.2,Russia,"steel, investments",Metals & Mining
+140,Liu Yongxing,13.2,China,diversified,Service
+141,Gong Hongjia,13.2,Hong Kong,video surveillance,Finance & Investments
+142,Li Zhenguo,12.9,China,solar wafers and modules,Manufacturing
+143,David Duffield,12.9,United States,business software,Technology
+144,Zhang Zhidong,12.8,China,internet media,Technology
+145,Harry Triguboff,12.8,Australia,real estate,Real Estate
+146,Hinduja brothers,12.7,United Kingdom,diversified,Diversified
+147,John Doerr,12.7,United States,venture capital,Technology
+148,Chen Bang,12.7,China,hospitals,Healthcare
+149,Kwong Siu-hing,12.6,Hong Kong,real estate,Real Estate
+150,Pei Zhenhua,12.5,China,batteries,Energy
+151,Ricardo Salinas Pliego,12.4,Mexico,"retail, media",Fashion & Retail
+152,Charles Schwab,12.2,United States,discount brokerage,Finance & Investments
+153,Jim Pattison,12.2,Canada,diversified,Diversified
+154,Lin Jianhua,12.1,China,solar panel components,Manufacturing
+155,Goh Cheng Liang,12.1,Singapore,paints,Manufacturing
+156,Jeff Yass,12,United States,"trading, investments",Finance & Investments
+157,Charoen Sirivadhanabhakdi,12,Thailand,"alcohol, real estate",Food & Beverage
+158,Thomas Struengmann,11.9,Germany,pharmaceuticals,Healthcare
+159,Andreas Struengmann,11.9,Germany,pharmaceuticals,Healthcare
+160,John Fredriksen,11.9,Cyprus,shipping,Logistics
+161,Sarath Ratanavadi,11.8,Thailand,energy,Energy
+162,Mikhail Fridman,11.8,Russia,"oil, banking, telecom",Energy
+163,Zhang Congyuan,11.7,Taiwan,shoes,Fashion & Retail
+164,Lei Jun,11.7,China,smartphones,Technology
+165,Robert Kuok,11.7,Malaysia,"palm oil, shipping, property",Diversified
+166,Lui Che Woo,11.6,Hong Kong,casinos/hotels,Gambling & Casinos
+167,Alisher Usmanov,11.5,Russia,"steel, telecom, investments",Metals & Mining
+168,Dustin Moskovitz,11.5,United States,Facebook,Technology
+169,Israel Englander,11.5,United States,hedge funds,Finance & Investments
+170,Brian Chesky,11.5,United States,Airbnb,Technology
+171,Anthony Pratt,11.4,Australia,manufacturing,Manufacturing
+172,Jay Chaudhry,11.4,United States,security software,Technology
+173,Gennady Timchenko,11.3,Russia,"oil, gas",Energy
+174,Pierre Omidyar,11.3,United States,"eBay, PayPal",Technology
+175,Jin Baofang,11.3,China,solar panels,Energy
+176,Colin Zheng Huang,11.3,China,e-commerce,Technology
+177,Andrey Melnichenko,11.1,Russia,"coal, fertilizers",Metals & Mining
+178,Carl Cook,11.1,United States,medical devices,Healthcare
+179,Wang Xing,11,China,e-commerce,Technology
+180,Alexander Otto,10.9,Germany,real estate,Real Estate
+181,David Cheriton,10.9,Canada,Google,Technology
+182,Philip Anschutz,10.9,United States,investments,Finance & Investments
+183,Stanley Kroenke,10.7,United States,"sports, real estate",Sports
+184,Diane Hendricks,10.7,United States,roofing,Construction & Engineering
+185,Eduardo Saverin,10.6,Brazil,Facebook,Media & Entertainment
+186,Quek Leng Chan,10.6,Malaysia,"banking, property",Diversified
+187,Jerry Jones,10.6,United States,Dallas Cowboys,Sports
+188,Idan Ofer,10.5,Israel,shipping,Diversified
+189,Richard Liu,10.5,China,e-commerce,Technology
+190,Vagit Alekperov,10.5,Russia,oil,Energy
+191,Melker Schorling,10.4,Sweden,investments,Finance & Investments
+192,Marcel Herrmann Telles,10.3,Brazil,beer,Food & Beverage
+193,Mikhail Prokhorov,10.3,Russia,investments,Finance & Investments
+194,Stefano Pessina,10.3,Monaco,drugstores,Fashion & Retail
+195,Li Shuirong,10.3,China,petrochemicals,Manufacturing
+196,"Chase Coleman, III.",10.3,United States,investments,Finance & Investments
+197,Yu Renrong,10,China,semiconductors,Manufacturing
+198,David Geffen,10,United States,"movies, record labels",Media & Entertainment
+199,Joe Gebbia,10,United States,Airbnb,Technology
+200,Leon Black,10,United States,private equity,Finance & Investments
+201,Andreas von Bechtolsheim,9.9,Germany,Google,Technology
+202,Luis Carlos Sarmiento,9.9,Colombia,banking,Finance & Investments
+203,Qi Shi,9.9,China,financial information,Technology
+204,George Kaiser,9.9,United States,"oil & gas, banking",Energy
+205,Andrew Beal,9.9,United States,"banks, real estate",Finance & Investments
+206,Wang Laisheng,9.8,China,electronics components,Technology
+207,Kirsten Rausing,9.8,Sweden,packaging,Food & Beverage
+208,Jorn Rausing,9.8,Sweden,packaging,Food & Beverage
+209,Finn Rausing,9.8,Sweden,packaging,Food & Beverage
+210,Azim Premji,9.8,India,software services,Technology
+211,Jorge Moll Filho,9.8,Brazil,hospitals,Healthcare
+212,Jan Koum,9.8,United States,WhatsApp,Technology
+213,Judy Love,9.7,United States,retail & gas stations,Fashion & Retail
+214,Wang Laichun,9.5,China,electronics components,Technology
+215,Gordon Moore,9.5,United States,Intel,Technology
+216,Patrick Collison,9.5,Ireland,payment software,Technology
+217,John Collison,9.5,Ireland,payments software,Technology
+218,Zheng Shuliang,9.4,China,aluminum products,Metals & Mining
+219,Graeme Hart,9.4,New Zealand,investments,Finance & Investments
+220,Cao Renxian,9.3,China,photovoltaic equipment,Energy
+221,James Dyson,9.2,United Kingdom,vacuums,Manufacturing
+222,Nathan Blecharczyk,9.2,United States,Airbnb,Technology
+223,Liu Yonghao,9.1,China,agribusiness,Service
+224,Jay Y. Lee,9.1,South Korea,Samsung,Diversified
+225,Kim Beom-su,9.1,South Korea,online services,Technology
+226,Ivan Glasenberg,9.1,Switzerland,mining,Metals & Mining
+227,Eric Wittouck,9,Belgium,investments,Finance & Investments
+228,Li Ping,9,Hong Kong,batteries,Automotive
+229,Ann Walton Kroenke,9,United States,Walmart,Fashion & Retail
+230,Johann Rupert,8.9,South Africa,luxury goods,Fashion & Retail
+231,Michael Otto,8.9,Germany,"retail, real estate",Fashion & Retail
+232,Xavier Niel,8.9,France,"internet, telecom",Telecom
+233,Friedhelm Loh,8.9,Germany,manufacturing,Manufacturing
+234,Ian & Richard Livingstone,8.9,United Kingdom,real estate,Real Estate
+235,Zong Qinghou,8.8,China,beverages,Food & Beverage
+236,Kushal Pal Singh,8.8,India,real estate,Real Estate
+237,Ge Li,8.8,United States,pharmaceutical ingredients,Healthcare
+238,"Herbert Kohler, Jr.",8.8,United States,plumbing fixtures,Manufacturing
+239,Pauline MacMillan Keinath,8.8,United States,Cargill,Food & Beverage
+240,Hui Ka Yan,8.8,China,real estate,Real Estate
+241,Nicky Oppenheimer,8.7,South Africa,diamonds,Metals & Mining
+242,Bernard Marcus,8.7,United States,Home Depot,Fashion & Retail
+243,Gao Jifan,8.7,China,solar equipment,Energy
+244,Charles Ergen,8.7,United States,satellite TV,Media & Entertainment
+245,Cai Kui,8.7,China,real estate,Real Estate
+246,Wang Liping,8.6,China,hydraulic machinery,Manufacturing
+247,George Soros,8.6,United States,hedge funds,Finance & Investments
+248,Paul Lee,8.6,United States,packaging,Manufacturing
+249,"Ernest Garcia, II.",8.6,United States,used cars,Automotive
+250,Bajaj brothers,8.6,India,diversified,Diversified
+251,Carlos Alberto Sicupira,8.5,Brazil,beer,Food & Beverage
+252,Tamara Gustavson,8.5,United States,self storage,Service
+253,Ernesto Bertarelli,8.5,Switzerland,"biotech, investments",Healthcare
+254,Anthony von Mandl,8.4,Canada,alcoholic beverages,Food & Beverage
+255,Francine von Finck,8.4,Germany,investments,Finance & Investments
+256,Joseph Tsai,8.4,Canada,e-commerce,Technology
+257,Steven Rales,8.4,United States,"manufacturing, investments",Manufacturing
+258,Ma Jianrong,8.4,China,"textiles, apparel",Fashion & Retail
+259,Liu Jincheng,8.4,China,lithium batteries,Technology
+260,Marie-Hélène Habert-Dassault,8.4,France,diversified,Diversified
+261,Thierry Dassault,8.4,France,diversified,Diversified
+262,Laurent Dassault,8.4,France,diversified,Diversified
+263,Manuel Villar,8.3,Philippines,real estate,Real Estate
+264,Chairul Tanjung,8.3,Indonesia,diversified,Diversified
+265,Robert Kraft,8.3,United States,New England Patriots,Sports
+266,Carl Bennet,8.3,Sweden,investments,Finance & Investments
+267,Agnete Kirk Thinggaard,8.2,Denmark,Lego,Manufacturing
+268,Stephen Ross,8.2,United States,real estate,Real Estate
+269,Thomas Kirk Kristiansen,8.2,Denmark,Lego,Manufacturing
+270,Sofie Kirk Kristiansen,8.2,Denmark,Lego,Manufacturing
+271,Kjeld Kirk Kristiansen,8.2,Denmark,Lego,Manufacturing
+272,Gustaf Douglas,8.2,Sweden,investments,Diversified
+273,Marie Besnier Beauvalot,8.2,France,cheese,Food & Beverage
+274,Jean-Michel Besnier,8.2,France,cheese,Food & Beverage
+275,Zhong Huijuan,8.1,China,pharmaceuticals,Healthcare
+276,Yao Liangsong,8.1,China,furniture,Manufacturing
+277,Georg Schaeffler,8.1,Germany,auto parts,Automotive
+278,Nancy Walton Laurie,8.1,United States,Walmart,Fashion & Retail
+279,Murali Divi,8.1,India,pharmaceuticals,Healthcare
+280,Francis Choi,8.1,Hong Kong,real estate,Real Estate
+281,Igor Bukhman,8.1,Israel,online games,Media & Entertainment
+282,Dmitri Bukhman,8.1,Israel,online games,Media & Entertainment
+283,Marc Benioff,8.1,United States,business software,Technology
+284,Patrick Ryan,8,United States,insurance,Finance & Investments
+285,Michael Rubin,8,United States,online retail,Fashion & Retail
+286,George Roberts,8,United States,private equity,Finance & Investments
+287,Stewart & Lynda Resnick,8,United States,"agriculture, water",Food & Beverage
+288,Christy Walton,7.9,United States,Walmart,Fashion & Retail
+289,Georg Stumpf,7.9,Austria,"real estate, construction",Diversified
+290,Hasso Plattner,7.9,Germany,software,Technology
+291,Victoria Mars,7.9,United States,"candy, pet food",Food & Beverage
+292,Valerie Mars,7.9,United States,"candy, pet food",Food & Beverage
+293,Pamela Mars,7.9,United States,"candy, pet food",Food & Beverage
+294,Marijke Mars,7.9,United States,"candy, pet food",Food & Beverage
+295,Christopher Hohn,7.9,United Kingdom,hedge funds,Finance & Investments
+296,Tsai Eng-meng,7.8,Taiwan,"food, beverages",Food & Beverage
+297,Blair Parry-Okeden,7.8,United States,"media, automotive",Media & Entertainment
+298,Liang Wengen,7.8,China,construction equipment,Manufacturing
+299,German Khan,7.8,Russia,"oil, banking, telecom",Energy
+300,Jim Kennedy,7.8,United States,"media, automotive",Media & Entertainment
+301,Ding Shizhong,7.8,China,sports apparel,Fashion & Retail
+302,Gopikishan Damani,7.8,India,"retail, investments",Fashion & Retail
+303,Giorgio Armani,7.8,Italy,luxury goods,Fashion & Retail
+304,Xu Shihui,7.7,China,"snacks, beverages",Food & Beverage
+305,Nassef Sawiris,7.7,Egypt,"construction, investments",Construction & Engineering
+306,Safra siblings,7.7,Brazil,banking,Finance & Investments
+307,Frederik Paulsen,7.7,Sweden,health care,Healthcare
+308,Henry Kravis,7.7,United States,private equity,Finance & Investments
+309,Karel Komarek,7.7,Czech Republic,"oil and gas, IT, lotteries",Gambling & Casinos
+310,Ding Shijia,7.7,China,sports apparel,Fashion & Retail
+311,Ashwin Dani,7.7,India,paints,Manufacturing
+312,Bajaj siblings,7.7,India,"two-wheelers, finance",Automotive
+313,Magdalena Martullo-Blocher,7.6,Switzerland,chemicals,Manufacturing
+314,Shahid Khan,7.6,United States,auto parts,Automotive
+315,Rahel Blocher,7.6,Switzerland,chemicals,Manufacturing
+316,David Shaw,7.5,United States,hedge funds,Finance & Investments
+317,Richard Kinder,7.5,United States,pipelines,Energy
+318,Michael Kim,7.5,United States,private equity,Finance & Investments
+319,Jeffery Hildebrand,7.5,United States,oil,Energy
+320,Vincent Bolloré,7.5,France,investments,Finance & Investments
+321,Tim Sweeney,7.4,United States,video games,Media & Entertainment
+322,Vicky Safra,7.4,Brazil,banking,Finance & Investments
+323,John Malone,7.4,United States,cable television,Media & Entertainment
+324,Patrick Soon-Shiong,7.3,United States,pharmaceuticals,Healthcare
+325,Henry Samueli,7.3,United States,semiconductors,Technology
+326,Yuri Milner,7.3,Israel,tech investments,Finance & Investments
+327,"Paul Tudor Jones, II.",7.3,United States,hedge funds,Finance & Investments
+328,David Green,7.3,United States,retail,Fashion & Retail
+329,Mike Adenuga,7.3,Nigeria,"telecom, oil",Diversified
+330,Wee Cho Yaw,7.2,Singapore,banking,Finance & Investments
+331,Reinhold Schmieding,7.2,United States,medical devices,Healthcare
+332,Niels Peter Louis-Hansen,7.2,Denmark,medical devices,Healthcare
+333,Lin Shu-hong,7.2,Taiwan,petrochemicals,Manufacturing
+334,Michael Kadoorie,7.2,Hong Kong,"hotels, energy",Energy
+335,Antonia Ax:son Johnson,7.2,Sweden,diversified,Diversified
+336,Zhou Qunfei,7.1,Hong Kong,smartphone screens,Technology
+337,Nik Storonsky,7.1,United Kingdom,fintech,Finance & Investments
+338,Jude Reyes,7.1,United States,food distribution,Food & Beverage
+339,J. Christopher Reyes,7.1,United States,food distribution,Food & Beverage
+340,Qian Dongqi,7.1,China,home-cleaning robots,Manufacturing
+341,Arthur Blank,7.1,United States,Home Depot,Sports
+342,Silvio Berlusconi,7.1,Italy,media,Diversified
+343,Seo Jung-jin,7,South Korea,biotech,Healthcare
+344,Simon Reuben,7,United Kingdom,"real estate, investments",Diversified
+345,David Reuben,7,United Kingdom,"investments, real estate",Real Estate
+346,Carrie Perrodo,7,France,oil,Energy
+347,Robin Li,7,China,internet search,Technology
+348,Judy Faulkner,7,United States,health IT,Technology
+349,Deng Weiming,7,China,battery components,Manufacturing
+350,Dennis Washington,6.9,United States,"construction, mining",Logistics
+351,Harry Stine,6.9,United States,agriculture,Food & Beverage
+352,Abdulsamad Rabiu,6.9,Nigeria,"cement, sugar",Diversified
+353,Horst Julius Pudwill,6.9,Germany,manufacturing,Manufacturing
+354,Lucia Maggi,6.9,Brazil,agribusiness,Diversified
+355,Douglas Leone,6.9,United States,venture capital,Finance & Investments
+356,Ralph Lauren,6.9,United States,apparel,Fashion & Retail
+357,Vinod Khosla,6.9,United States,venture capital,Technology
+358,Jiang Bin,6.9,China,acoustic components,Technology
+359,Terry Gou,6.9,Taiwan,electronics,Technology
+360,Edythe Broad,6.9,United States,"homebuilding, insurance",Diversified
+361,Micky Arison,6.9,United States,Carnival Cruises,Service
+362,Roman Abramovich,6.9,Russia,"steel, investments",Diversified
+363,Ronda Stryker,6.8,United States,medical equipment,Healthcare
+364,Frank Lowy,6.8,Australia,shopping malls,Real Estate
+365,Kwon Hyuk-bin,6.8,South Korea,online games,Technology
+366,Jonathan Gray,6.8,United States,investments,Finance & Investments
+367,Stanley Druckenmiller,6.8,United States,hedge funds,Finance & Investments
+368,Hasmukh Chudgar,6.8,India,pharmaceuticals,Healthcare
+369,Robert F. Smith,6.7,United States,private equity,Finance & Investments
+370,Enrique Razon Jr.,6.7,Philippines,ports,Logistics
+371,Alain Merieux,6.7,France,pharmaceuticals,Healthcare
+372,James Goodnight,6.7,United States,software,Technology
+373,Benu Gopal Bangur,6.7,India,cement,Manufacturing
+374,Alejandro Bailleres Gual,6.7,Mexico,mining,Diversified
+375,Randa Duncan Williams,6.6,United States,pipelines,Energy
+376,Dmitry Rybolovlev,6.6,Russia,fertilizer,Manufacturing
+377,Viktor Rashnikov,6.6,Russia,steel,Manufacturing
+378,Nicolas Puech,6.6,France,Hermes,Fashion & Retail
+379,Law Kar Po,6.6,Hong Kong,real estate,Real Estate
+380,Andreas Halvorsen,6.6,Norway,hedge funds,Finance & Investments
+381,Milane Frantz,6.6,United States,pipelines,Energy
+382,Scott Duncan,6.6,United States,pipelines,Energy
+383,Patrick Drahi,6.6,France,telecom,Telecom
+384,Dannine Avara,6.6,United States,pipelines,Energy
+385,Brian Armstrong,6.6,United States,cryptocurrency,Finance & Investments
+386,David Velez,6.5,Colombia,fintech,Finance & Investments
+387,David Siegel,6.5,United States,hedge funds,Finance & Investments
+388,Ruan Hongliang,6.5,China,glass,Manufacturing
+389,Melanie Perkins,6.5,Australia,software,Technology
+390,John Overdeck,6.5,United States,hedge funds,Finance & Investments
+391,Cliff Obrecht,6.5,Australia,software,Technology
+392,Axel Oberwelland,6.5,Germany,candy,Food & Beverage
+393,"Henry Nicholas, III.",6.5,United States,semiconductors,Technology
+394,Philippe Laffont,6.5,United States,hedge fund,Finance & Investments
+395,Ray Lee Hunt,6.5,United States,"oil, real estate",Energy
+396,John Grayken,6.5,Ireland,private equity,Finance & Investments
+397,Chen Jianhua,6.5,China,chemicals,Manufacturing
+398,Takahisa Takahara,6.4,Japan,personal care goods,Fashion & Retail
+399,Jiang Weiping,6.4,China,chemicals,Manufacturing
+400,Jack Dangermond,6.4,United States,mapping software,Technology
+401,Cheng Xue,6.4,China,soy sauce,Food & Beverage
+402,Juergen Blickle,6.4,Germany,auto parts,Manufacturing
+403,Wu Jianshu,6.3,Hong Kong,auto parts,Automotive
+404,Bobby Murphy,6.3,United States,Snapchat,Technology
+405,Miao Hangen,6.3,China,"textiles, petrochemicals",Diversified
+406,Sri Prakash Lohia,6.3,Indonesia,petrochemicals,Manufacturing
+407,Li Xiaohua,6.3,China,packaging,Manufacturing
+408,"Edward Johnson, IV.",6.3,United States,money management,Finance & Investments
+409,Hong Ra-hee,6.3,South Korea,Samsung,Technology
+410,Orlando Bravo,6.3,United States,private equity,Finance & Investments
+411,Stef Wertheimer,6.2,Israel,metalworking tools,Manufacturing
+412,Leonard Stern,6.2,United States,real estate,Real Estate
+413,Michal Solowow,6.2,Poland,investments,Finance & Investments
+414,Pham Nhat Vuong,6.2,Vietnam,diversified,Diversified
+415,Bruce Kovner,6.2,United States,hedge funds,Finance & Investments
+416,Melinda French Gates,6.2,United States,Microsoft,Technology
+417,Maria Asuncion Aramburuzabala,6.2,Mexico,"beer, investments",Food & Beverage
+418,Zhao Yan,6.1,China,biotech,Diversified
+419,Evan Spiegel,6.1,United States,Snapchat,Media & Entertainment
+420,George Lucas,6.1,United States,Star Wars,Media & Entertainment
+421,Lin Li,6.1,China,investments,Finance & Investments
+422,Jack Dorsey,6.1,United States,"Twitter, Square",Technology
+423,Rocco Commisso,6.1,United States,telecom,Telecom
+424,"John, Alan & Bruce Wilson",6,Australia,retailing,Fashion & Retail
+425,Ivar Tollefsen,6,Norway,real estate,Real Estate
+426,John Morris,6,United States,sporting goods retail,Fashion & Retail
+427,Fredrik Lundberg,6,Sweden,"real estate, investments",Real Estate
+428,Alexei Kuzmichev,6,Russia,"oil, banking, telecom",Energy
+429,Leo Koguan,6,United States,IT provider,Technology
+430,Tom Gores,6,United States,private equity,Finance & Investments
+431,Gary Wang,5.9,United States,cryptocurrency exchange,Finance & Investments
+432,Teh Hong Piow,5.9,Malaysia,banking,Finance & Investments
+433,Michael Moritz,5.9,United States,venture capital,Technology
+434,Barry Lam,5.9,Taiwan,electronics,Technology
+435,Jian Jun,5.9,China,biomedical products,Healthcare
+436,Mahendra Choksi,5.9,India,paints,Manufacturing
+437,Stephen Bisciotti,5.9,United States,"staffing, Baltimore Ravens",Sports
+438,Sam Zell,5.8,United States,"real estate, private equity",Real Estate
+439,Aloys Wobben,5.8,Germany,wind turbines,Energy
+440,Les Wexner,5.8,United States,retail,Fashion & Retail
+441,Radovan Vitek,5.8,Czech Republic,real estate,Real Estate
+442,David Steward,5.8,United States,IT provider,Technology
+443,John A. Sobrato,5.8,United States,real estate,Real Estate
+444,Charles Simonyi,5.8,United States,Microsoft,Technology
+445,Ruan Xueping,5.8,Hong Kong,power strip,Manufacturing
+446,Ruan Liping,5.8,Hong Kong,power strips,Manufacturing
+447,Renate Reimann-Haas,5.8,Germany,consumer goods,Fashion & Retail
+448,Stefan Reimann-Andersen,5.8,Germany,consumer goods,Fashion & Retail
+449,Matthias Reimann-Andersen,5.8,Germany,consumer goods,Fashion & Retail
+450,Wolfgang Reimann,5.8,Germany,consumer goods,Fashion & Retail
+451,Mitchell Rales,5.8,United States,"manufacturing, investments",Manufacturing
+452,Karen Pritzker,5.8,United States,"hotels, investments",Finance & Investments
+453,Terrence Pegula,5.8,United States,natural gas,Energy
+454,Sandra Ortega Mera,5.8,Spain,Zara,Fashion & Retail
+455,Ludwig Merckle,5.8,Germany,pharmaceuticals,Finance & Investments
+456,Ken Langone,5.8,United States,investments,Finance & Investments
+457,Rakesh Jhunjhunwala,5.8,India,investments,Finance & Investments
+458,Josh Harris,5.8,United States,private equity,Finance & Investments
+459,Andre Esteves,5.8,Brazil,banking,Finance & Investments
+460,Ken Xie,5.7,United States,cybersecurity,Technology
+461,Tse Ping,5.7,China,pharmaceuticals,Healthcare
+462,Tang Xiao'ou,5.7,Hong Kong,software,Technology
+463,Antony Ressler,5.7,United States,finance,Finance & Investments
+464,Odd Reitan,5.7,Norway,"retail, real estate",Fashion & Retail
+465,Joe Mansueto,5.7,United States,investment research,Finance & Investments
+466,Ananda Krishnan,5.7,Malaysia,"telecoms, media, oil-services",Telecom
+467,Frits Goldschmeding,5.7,Netherlands,temp agency,Service
+468,Clive Calder,5.7,United Kingdom,record label,Media & Entertainment
+469,Rainer Blickle,5.7,Germany,auto parts,Manufacturing
+470,Anthony Bamford,5.7,United Kingdom,construction equipment,Construction & Engineering
+471,Xu Jinfu,5.6,China,chemicals,Manufacturing
+472,Erich Wesjohann,5.6,Germany,poultry genetics,Food & Beverage
+473,John Tu,5.6,United States,computer hardware,Technology
+474,David Sun,5.6,United States,computer hardware,Technology
+475,Thomas Straumann,5.6,Switzerland,dental implants,Healthcare
+476,Teddy Sagi,5.6,Israel,gambling software,Gambling & Casinos
+477,"Edward Roski, Jr.",5.6,United States,real estate,Real Estate
+478,Prajogo Pangestu,5.6,Indonesia,petrochemicals,Diversified
+479,Tilman Fertitta,5.6,United States,"Houston Rockets, entertainment",Food & Beverage
+480,Ronald Wanek,5.5,United States,furniture,Manufacturing
+481,Viktor Vekselberg,5.5,Russia,"metals, energy",Energy
+482,Eric Smidt,5.5,United States,hardware stores,Fashion & Retail
+483,John Reece,5.5,United Kingdom,chemicals,Manufacturing
+484,Gwendolyn Sontheim Meyer,5.5,United States,Cargill,Food & Beverage
+485,Jane Lauder,5.5,United States,Estée Lauder,Fashion & Retail
+486,Kwee brothers,5.5,Singapore,Real Estate,Real Estate
+487,Don Hankey,5.5,United States,auto loans,Finance & Investments
+488,Neil Bluhm,5.5,United States,real estate,Real Estate
+489,Alexander Abramov,5.5,Russia,"steel, mining",Metals & Mining
+490,M.A. Yusuff Ali,5.4,India,retail,Fashion & Retail
+491,Samuel Yin,5.4,Taiwan,retail,Diversified
+492,Chris Xu,5.4,China,e-commerce,Fashion & Retail
+493,Wang Wenjing,5.4,China,business software,Technology
+494,Kjell Inge Rokke,5.4,Norway,"shipping, seafood",Logistics
+495,Shigenobu Nagamori,5.4,Japan,motors,Manufacturing
+496,Lin Muqin,5.4,China,beverages,Food & Beverage
+497,Li Chunan,5.4,China,renewable energy,Manufacturing
+498,Joe Lewis,5.4,United Kingdom,investments,Finance & Investments
+499,Massimiliana Landini Aleotti,5.4,Italy,pharmaceuticals,Healthcare
+500,Daniel Kretinsky,5.4,Czech Republic,"energy, investments",Energy
+501,Hui Wing Mau,5.4,Hong Kong,real estate,Real Estate
+502,Tom Golisano,5.4,United States,payroll services,Service
+503,Charles Dolan,5.4,United States,cable television,Media & Entertainment
+504,Jim Davis,5.4,United States,New Balance,Manufacturing
+505,Andrew Currie,5.4,United Kingdom,chemicals,Manufacturing
+506,Chen Zhiping,5.4,China,e-cigarettes,Manufacturing
+507,John Brown,5.4,United States,medical equipment,Healthcare
+508,Rene Benko,5.4,Austria,"real estate, retail",Real Estate
+509,Zhang Yong,5.3,Singapore,restaurants,Food & Beverage
+510,Chip Wilson,5.3,Canada,Lululemon,Fashion & Retail
+511,Shen Guojun,5.3,China,retail,Fashion & Retail
+512,Mark Scheinberg,5.3,Canada,online gambling,Gambling & Casinos
+513,Ugur Sahin,5.3,Germany,biotechnology,Healthcare
+514,Gary Rollins,5.3,United States,pest control,Service
+515,Rudolf Maag,5.3,Switzerland,medical devices,Healthcare
+516,Forrest Li,5.3,Singapore,gaming,Media & Entertainment
+517,Nathan Kirsh,5.3,Eswatini (Swaziland),"retail, real estate",Fashion & Retail
+518,Sumet Jiaravanon,5.3,Thailand,diversified,Diversified
+519,Dietmar Hopp,5.3,Germany,software,Technology
+520,Peter Grogg,5.3,Switzerland,biochemicals,Healthcare
+521,Ken Fisher,5.3,United States,money management,Finance & Investments
+522,Denise Coates,5.3,United Kingdom,online gambling,Gambling & Casinos
+523,Eric Yuan,5.2,United States,Zoom Video Communications,Technology
+524,You Xiaoping,5.2,China,"chemicals, spandex",Manufacturing
+525,Margaretta Taylor,5.2,United States,"media, automotive",Media & Entertainment
+526,Carlos Rodriguez-Pastor,5.2,Peru,finance,Finance & Investments
+527,Katharine Rayner,5.2,United States,"media, automotive",Media & Entertainment
+528,Wolfgang Marguerre,5.2,Germany,pharmaceuticals,Healthcare
+529,Liang Feng,5.2,China,manufacturing,Manufacturing
+530,Li Liangbin,5.2,China,lithium,Manufacturing
+531,Koon Poh Keong,5.2,Malaysia,aluminum,Manufacturing
+532,Ravi Jaipuria,5.2,India,"soft drinks, fast food",Food & Beverage
+533,Jaran Chiaravanont,5.2,Thailand,diversified,Diversified
+534,Fashu Chen,5.2,China,investments,Finance & Investments
+535,James Chambers,5.2,United States,"media, automotive",Media & Entertainment
+536,Wang Yanqing,5.1,China,electrical equipment,Manufacturing
+537,Wang Junshi,5.1,China,solar inverters,Manufacturing
+538,Richard Tsai,5.1,Taiwan,finance,Finance & Investments
+539,Tsai Hong-tu,5.1,Taiwan,finance,Finance & Investments
+540,Issad Rebrab,5.1,Algeria,food,Food & Beverage
+541,Michael Pieper,5.1,Switzerland,kitchen appliances,Manufacturing
+542,Isaac Perlmutter,5.1,United States,Marvel comics,Media & Entertainment
+543,Hiroshi Mikitani,5.1,Japan,online retail,Fashion & Retail
+544,Lin Bin,5.1,United States,smartphones,Technology
+545,Elizabeth Johnson,5.1,United States,money management,Finance & Investments
+546,Charles B. Johnson,5.1,United States,money management,Finance & Investments
+547,Montri Jiaravanont,5.1,Thailand,diversified,Diversified
+548,Jeff Greene,5.1,United States,"real estate, investments",Real Estate
+549,Chan Laiwa,5.1,China,real estate,Real Estate
+550,Alexandre Behring,5.1,Brazil,investments,Finance & Investments
+551,Robert Bass,5.1,United States,"oil, investments",Energy
+552,Robert Ziff,5,United States,investments,Finance & Investments
+553,Dirk Ziff,5,United States,investments,Finance & Investments
+554,Daniel Ziff,5,United States,investments,Finance & Investments
+555,Zhang Tao,5,China,e-commerce,Fashion & Retail
+556,Xiao Yongming,5,China,fertilizer,Diversified
+557,Hansjoerg Wyss,5,Switzerland,medical devices,Healthcare
+558,Maximilian Viessmann,5,Germany,"heating, cooling equipment",Manufacturing
+559,Tsai Cheng-ta,5,Taiwan,finance,Finance & Investments
+560,Peter Thiel,5,United States,"Facebook, investments",Finance & Investments
+561,Autry Stephens,5,United States,oil,Energy
+562,Scott Shleifer,5,United States,private equity,Finance & Investments
+563,Thomas Pritzker,5,United States,"hotels, investments",Finance & Investments
+564,Tobi Lutke,5,Canada,e-commerce,Technology
+565,Marianne Liebmann,5,United States,Cargill,Food & Beverage
+566,Ronald Lauder,5,United States,Estee Lauder,Fashion & Retail
+567,Dan Kurzius,5,United States,email marketing,Technology
+568,Vladimir Kim,5,Kazakhstan,mining,Metals & Mining
+569,Huang Yi,5,Hong Kong,car dealerships,Automotive
+570,Chulong Huang,5,Canada,real estate,Real Estate
+571,Johann Graf,5,Austria,gambling,Gambling & Casinos
+572,Leonid Fedun,5,Russia,oil,Energy
+573,Fang Wei,5,China,steel,Manufacturing
+574,Ben Chestnut,5,United States,email marketing,Technology
+575,"James Cargill, II.",5,United States,Cargill,Food & Beverage
+576,"Austen Cargill, II.",5,United States,Cargill,Food & Beverage
+577,Alain Bouchard,5,Canada,convinience stores,Fashion & Retail
+578,Shari Arison,5,Israel,Carnival Cruises,Service
+579,Daniel Tsai,4.9,Taiwan,finance,Finance & Investments
+580,Erik Selin,4.9,Sweden,real estate,Real Estate
+581,Alexandra Schoerghuber,4.9,Germany,real estate,Real Estate
+582,Thomas Schmidheiny,4.9,Switzerland,cement,Construction & Engineering
+583,"Robert Rich, Jr.",4.9,United States,frozen foods,Food & Beverage
+584,Mat Ishbia,4.9,United States,mortgage lender,Finance & Investments
+585,Kapil & Rahul Bhatia,4.9,India,airlines,Service
+586,Yang Shaopeng,4.8,China,shipping,Logistics
+587,Wang Junlin,4.8,China,liquor,Food & Beverage
+588,Frank Wang,4.8,China,drones,Technology
+589,Jeff Skoll,4.8,United States,eBay,Technology
+590,Emanuele (Lino) Saputo,4.8,Canada,cheese,Food & Beverage
+591,Marc Rowan,4.8,United States,private equity,Finance & Investments
+592,"Julian Robertson, Jr.",4.8,United States,hedge funds,Finance & Investments
+593,Theo Mueller,4.8,Germany,dairy,Food & Beverage
+594,Leng Youbin,4.8,China,infant formula,Food & Beverage
+595,Lee Yeow Chor & Yeow Seng,4.8,Malaysia,"palm oil, property",Food & Beverage
+596,Bidzina Ivanishvili,4.8,Georgia,investments,Finance & Investments
+597,Hu Baifan,4.8,China,pharmaceuticals,Healthcare
+598,Luciano Hang,4.8,Brazil,department stores,Fashion & Retail
+599,Andrei Guryev,4.8,Russia,fertilizers,Manufacturing
+600,Dona Bertarelli,4.8,Switzerland,biotech,Healthcare
+601,Yu Yong,4.7,China,mining,Finance & Investments
+602,Murat Ulker,4.7,Turkey,food,Food & Beverage
+603,Fred Smith,4.7,United States,FedEx,Logistics
+604,Andrei Skoch,4.7,Russia,steel,Metals & Mining
+605,Mark Shoen,4.7,United States,U-Haul,Automotive
+606,Igor Olenicoff,4.7,United States,real estate,Real Estate
+607,Mangal Prabhat Lodha,4.7,India,real estate,Real Estate
+608,Richard Li,4.7,Hong Kong,telecom,Telecom
+609,Lai Meisong,4.7,China,package delivery,Logistics
+610,"Andre Koo, Sr.",4.7,Taiwan,financial services,Finance & Investments
+611,Johnelle Hunt,4.7,United States,trucking,Logistics
+612,Martin Haefner,4.7,Switzerland,"software, investments",Technology
+613,Guenther Fielmann,4.7,Germany,optometry,Healthcare
+614,Mark Cuban,4.7,United States,"online media, Dallas Mavericks",Media & Entertainment
+615,Scott Cook,4.7,United States,software,Technology
+616,Mang Yee Chu,4.7,China,real estate,Real Estate
+617,Pierre Chen,4.7,Taiwan,electronics,Technology
+618,Robert Brockman,4.7,United States,software,Technology
+619,Richard Branson,4.7,United Kingdom,Virgin,Diversified
+620,Leonid Boguslavsky,4.7,Canada,venture capital,Finance & Investments
+621,Maria Fernanda Amorim,4.7,Portugal,"energy, investments",Diversified
+622,Zhu Baoguo,4.6,China,pharmaceuticals,Healthcare
+623,Richard White,4.6,Australia,software,Technology
+624,Tony Tamer,4.6,United States,private equity,Finance & Investments
+625,Sami Mnaymneh,4.6,United States,private equity,Finance & Investments
+626,Lin Xiucheng,4.6,China,electronics,Technology
+627,Min Kao,4.6,United States,navigation equipment,Technology
+628,Viatcheslav Kantor,4.6,Russia,"fertilizer, real estate",Manufacturing
+629,Masatoshi Ito,4.6,Japan,retail,Fashion & Retail
+630,Bruce Flatt,4.6,Canada,money management,Finance & Investments
+631,Dagmar Dolby,4.6,United States,Dolby Laboratories,Technology
+632,Jason Chang,4.6,Singapore,electronics,Technology
+633,Trudy Cathy White,4.6,United States,Chick-fil-A,Food & Beverage
+634,Dan Cathy,4.6,United States,Chick-fil-A,Food & Beverage
+635,Bubba Cathy,4.6,United States,Chick-fil-A,Food & Beverage
+636,Stéphane Bancel,4.6,France,"biotech, vaccines",Healthcare
+637,Zhang Hejun,4.5,China,electronics,Manufacturing
+638,Yeung Kin-man,4.5,Hong Kong,electronics,Manufacturing
+639,Liangzhi Xie,4.5,China,biotech,Healthcare
+640,Gustav Magnar Witzoe,4.5,Norway,fish farming,Food & Beverage
+641,Mark Stevens,4.5,United States,venture capital,Finance & Investments
+642,Robert Rowling,4.5,United States,"hotels, investments",Service
+643,J. Joe Ricketts,4.5,United States,TD Ameritrade,Finance & Investments
+644,Trevor Rees-Jones,4.5,United States,oil & gas,Energy
+645,Falguni Nayar,4.5,India,retailing,Fashion & Retail
+646,Ted Lerner,4.5,United States,real estate,Real Estate
+647,Daryl Katz,4.5,Canada,pharmacies,Diversified
+648,Guangchang Guo,4.5,China,conglomerate,Diversified
+649,David Bonderman,4.5,United States,private equity,Finance & Investments
+650,Todd Boehly,4.5,United States,finance,Finance & Investments
+651,Bert Beveridge,4.5,United States,vodka,Food & Beverage
+652,Ron Baron,4.5,United States,money management,Finance & Investments
+653,Michael Ashley,4.5,United Kingdom,sports retailing,Fashion & Retail
+654,Yang Jianliang,4.4,China,machinery,Manufacturing
+655,N.R. Narayana Murthy,4.4,India,software services,Technology
+656,Lu Yiwen,4.4,China,jewelry,Fashion & Retail
+657,Edwin Leong,4.4,Hong Kong,real estate,Real Estate
+658,Suleiman Kerimov,4.4,Russia,gold,Finance & Investments
+659,Marian Ilitch,4.4,United States,Little Caesars,Food & Beverage
+660,Huang Li,4.4,China,imaging systems,Technology
+661,Christian Haub,4.4,Germany,retail,Fashion & Retail
+662,Barry Diller,4.4,United States,online media,Media & Entertainment
+663,Giuseppe De'Longhi,4.4,Italy,coffee makers,Fashion & Retail
+664,Andrej Babis,4.4,Czech Republic,agriculture,Food & Beverage
+665,Ty Warner,4.3,United States,"plush toys, real estate",Real Estate
+666,Mark Walter,4.3,United States,finance,Finance & Investments
+667,Su Hua,4.3,China,video streaming,Media & Entertainment
+668,Barry Sternlicht,4.3,United States,private equity,Finance & Investments
+669,Paul Singer,4.3,United States,hedge funds,Finance & Investments
+670,Richard Schulze,4.3,United States,Best Buy,Fashion & Retail
+671,Chris Larsen,4.3,United States,cryptocurrency,Finance & Investments
+672,Lam Wai-ying,4.3,Hong Kong,smartphone screens,Manufacturing
+673,Vikram Lal,4.3,India,motorcycles,Automotive
+674,"Rupert Johnson, Jr.",4.3,United States,money management,Finance & Investments
+675,Jason Jiang,4.3,China,advertising,Media & Entertainment
+676,W. Herbert Hunt,4.3,United States,oil,Energy
+677,Antti Herlin,4.3,Finland,"elevators, escalators",Manufacturing
+678,Gao Dekang,4.3,China,apparel,Fashion & Retail
+679,Dan Friedkin,4.3,United States,Toyota dealerships,Automotive
+680,Walter P.J. Droege,4.3,Germany,investing,Finance & Investments
+681,Jim Davis,4.3,United States,staffing & recruiting,Service
+682,Rick Caruso,4.3,United States,real estate,Real Estate
+683,Margot Birmingham Perot,4.3,United States,"computer services, real estate",Technology
+684,Wesley Batista,4.3,Brazil,beef packing,Food & Beverage
+685,Joesley Batista,4.3,Brazil,beef processing,Food & Beverage
+686,Pyotr Aven,4.3,Russia,"oil, banking, telecom",Finance & Investments
+687,Romesh T. Wadhwani,4.2,United States,software,Technology
+688,Vincent Viola,4.2,United States,electronic trading,Finance & Investments
+689,Jon Stryker,4.2,United States,medical equipment,Healthcare
+690,Kerry Stokes,4.2,Australia,"construction equipment, media",Diversified
+691,Peter Spuhler,4.2,Switzerland,train cars,Manufacturing
+692,Lynsi Snyder,4.2,United States,In-N-Out Burger,Food & Beverage
+693,Ajay Piramal,4.2,India,pharmaceuticals,Healthcare
+694,Janice McNair,4.2,United States,"energy, sports",Sports
+695,Daniel Loeb,4.2,United States,hedge funds,Finance & Investments
+696,Yin Yee Lee,4.2,China,glass,Manufacturing
+697,Martha Ingram,4.2,United States,"book distribution, transportation",Media & Entertainment
+698,Bertil Hult,4.2,Sweden,education,Service
+699,Jaime Gilinski Bacal,4.2,Colombia,banking,Finance & Investments
+700,Yakir Gabay,4.2,Cyprus,real estate,Real Estate
+701,Carlo Fidani,4.2,Canada,real estate,Real Estate
+702,Piero Ferrari,4.2,Italy,automobiles,Automotive
+703,Traudl Engelhorn,4.2,Germany,"pharmaceuticals, medical equipment",Healthcare
+704,Daniel D'Aniello,4.2,United States,private equity,Finance & Investments
+705,Chung Mong-Koo,4.2,South Korea,Hyundai,Automotive
+706,Bernard Broermann,4.2,Germany,hospitals,Healthcare
+707,Martin Bouygues,4.2,France,"construction, media",Construction & Engineering
+708,Rinat Akhmetov,4.2,Ukraine,"steel, coal",Metals & Mining
+709,Wu Guanjiang,4.1,China,pharmaceuticals,Healthcare
+710,Russ Weiner,4.1,United States,energy drinks,Food & Beverage
+711,Steven Udvar-Hazy,4.1,United States,aircraft leasing,Service
+712,E. Joe Shoen,4.1,United States,U-Haul,Automotive
+713,Shaul Shani,4.1,Israel,telecom,Telecom
+714,Thomas Secunda,4.1,United States,Bloomberg LP,Media & Entertainment
+715,Giorgio Perfetti,4.1,Italy,candy,Food & Beverage
+716,Maria Helena Moraes Scripilliti,4.1,Brazil,diversified,Diversified
+717,Ermirio Pereira de Moraes,4.1,Brazil,diversified,Diversified
+718,Li Weiguo,4.1,China,construction materials,Manufacturing
+719,Eric Lefkofsky,4.1,United States,"Groupon, investments",Technology
+720,Thai Lee,4.1,United States,IT provider,Technology
+721,Samuel Tak Lee,4.1,Hong Kong,real estate,Real Estate
+722,Lee Boo-jin,4.1,South Korea,Samsung,Service
+723,James Irving,4.1,Canada,diversified,Diversified
+724,Senapathy Gopalakrishnan,4.1,India,software services,Technology
+725,Sergey Dmitriev,4.1,Cyprus,software,Technology
+726,Rafael Del Pino,4.1,Spain,construction,Construction & Engineering
+727,Juan Domingo Beckmann Legorreta,4.1,Mexico,tequila,Food & Beverage
+728,Zhao Lixin,4,China,electronics,Technology
+729,Denise York,4,United States,San Francisco 49ers,Sports
+730,Tyler Winklevoss,4,United States,cryptocurrency,Finance & Investments
+731,Cameron Winklevoss,4,United States,cryptocurrency,Finance & Investments
+732,Herbert Wertheim,4,United States,investments,Finance & Investments
+733,Kelcy Warren,4,United States,pipelines,Energy
+734,Gerda Tschira,4,Germany,software,Technology
+735,Jerzy Starak,4,Poland,pharmaceuticals,Healthcare
+736,Dan Snyder,4,United States,Washington Football Team,Sports
+737,Alex Shevchenko,4,Canada,software,Technology
+738,Howard Schultz,4,United States,Starbucks,Food & Beverage
+739,David Rubenstein,4,United States,private equity,Finance & Investments
+740,Juan Roig,4,Spain,supermarkets,Fashion & Retail
+741,Jean (Gigi) Pritzker,4,United States,"hotels, investments",Service
+742,Miuccia Prada,4,Italy,luxury goods,Fashion & Retail
+743,John Paulson,4,United States,hedge funds,Finance & Investments
+744,Pankaj Patel,4,India,pharmaceuticals,Healthcare
+745,Daniel Och,4,United States,hedge funds,Finance & Investments
+746,Akio Nitori,4,Japan,home furnishings,Fashion & Retail
+747,Georg Nemetschek,4,Germany,software,Technology
+748,Ramzi Musallam,4,United States,private equity,Finance & Investments
+749,Gilles Martin,4,France,laboratory services,Healthcare
+750,Max Lytvyn,4,Canada,software,Technology
+751,Patrick Lee,4,Hong Kong,paper,Manufacturing
+752,Marc Ladreit de Lacharriere,4,France,finance,Finance & Investments
+753,Victor Jacobsson,4,Sweden,fintech,Finance & Investments
+754,Arthur Irving,4,Canada,oil,Energy
+755,Wolfgang Herz,4,Germany,coffee,Fashion & Retail
+756,Michael Herz,4,Germany,coffee,Fashion & Retail
+757,He Xiaopeng,4,China,electric vehicles,Automotive
+758,Hao Hong,4,United States,pharmaceuticals,Healthcare
+759,Paul Gauselmann,4,Germany,gambling,Gambling & Casinos
+760,Rakesh Gangwal,4,United States,airline,Service
+761,Patrizio Bertelli,4,Italy,luxury goods,Fashion & Retail
+762,Somphote Ahunai,4,Thailand,renewable energy,Energy
+763,Anil Agarwal,4,India,"mining, metals",Metals & Mining
+764,Zhu Gongshan,3.9,China,solar panel materials,Manufacturing
+765,Wu Yiling,3.9,China,pharmaceuticals,Healthcare
+766,Don Vultaggio,3.9,United States,beverages,Food & Beverage
+767,Donald Sterling,3.9,United States,real estate,Real Estate
+768,Helmut Sohmen,3.9,Austria,shipping,Logistics
+769,Neil Shen,3.9,China,venture capital,Finance & Investments
+770,Paolo & Gianfelice Mario Rocca,3.9,Italy,pipe manufacturing,Metals & Mining
+771,Maja Oeri,3.9,Switzerland,pharmaceuticals,Healthcare
+772,Gabe Newell,3.9,United States,videogames,Gambling & Casinos
+773,"Stephen Mandel, Jr.",3.9,United States,hedge funds,Finance & Investments
+774,Li Xiang,3.9,China,electric vehicles,Automotive
+775,Marcos Galperin,3.9,Argentina,e-commerce,Technology
+776,Francesco Gaetano Caltagirone,3.9,Italy,"cement, diversified",Construction & Engineering
+777,Hubert Burda,3.9,Germany,publishing,Media & Entertainment
+778,Zhou Bajin,3.8,China,auto parts,Manufacturing
+779,Zeng Fangqin,3.8,China,smartphone components,Technology
+780,Paul-Heinz Wesjohann,3.8,Germany,chicken processing,Food & Beverage
+781,Yitzhak Tshuva,3.8,Israel,real estate,Real Estate
+782,Leena Tewari,3.8,India,pharmaceuticals,Healthcare
+783,Sergio Stevanato,3.8,Italy,medical packaging,Healthcare
+784,James Packer,3.8,Australia,casinos,Gambling & Casinos
+785,Katharina Otto-Bernstein,3.8,Germany,real estate,Real Estate
+786,Denis O'Brien,3.8,Ireland,telecom,Telecom
+787,Michael Milken,3.8,United States,investments,Finance & Investments
+788,Margarita Louis-Dreyfus,3.8,Switzerland,commodities,Food & Beverage
+789,Pablo Legorreta,3.8,United States,investments,Finance & Investments
+790,Michel Leclercq,3.8,France,sporting goods,Fashion & Retail
+791,Dinara Kulibaeva,3.8,Kazakhstan,banking,Finance & Investments
+792,Timur Kulibaev,3.8,Kazakhstan,banking,Finance & Investments
+793,Susan Carol Holland,3.8,Italy,hearing aids,Manufacturing
+794,Jimmy Haslam,3.8,United States,"gas stations, retail",Fashion & Retail
+795,Vinod Rai Gupta,3.8,India,electrical equipment,Manufacturing
+796,Luca Garavoglia,3.8,Italy,spirits,Food & Beverage
+797,Kuldip Singh Dhingra,3.8,India,paints,Manufacturing
+798,Gurbachan Singh Dhingra,3.8,India,paints,Manufacturing
+799,"William Conway, Jr.",3.8,United States,private equity,Finance & Investments
+800,Gayle Benson,3.8,United States,pro sports teams,Sports
+801,Wong Luen Hei,3.7,China,building materials,Manufacturing
+802,Steven Spielberg,3.7,United States,movies,Media & Entertainment
+803,Song Chi-hyung,3.7,South Korea,cryptocurrency,Finance & Investments
+804,Yonghong Shi,3.7,China,restaurants,Food & Beverage
+805,"Bernard Saul, II.",3.7,United States,"banking, real estate",Finance & Investments
+806,Ira Rennert,3.7,United States,investments,Finance & Investments
+807,Anthony Pritzker,3.7,United States,"hotels, investments",Service
+808,Akira Mori,3.7,Japan,real estate,Real Estate
+809,Low Tuck Kwong,3.7,Indonesia,coal,Energy
+810,Li Guoqiang,3.7,China,auto dealerships,Automotive
+811,Richard LeFrak,3.7,United States,real estate,Real Estate
+812,William Lauder,3.7,United States,Estee Lauder,Fashion & Retail
+813,Friedrich Knapp,3.7,Germany,fashion retail,Fashion & Retail
+814,Brad Jacobs,3.7,United States,logistics,Logistics
+815,"Amos Hostetter, Jr.",3.7,United States,cable television,Media & Entertainment
+816,Reed Hastings,3.7,United States,Netflix,Media & Entertainment
+817,Charles Edelstenne,3.7,France,aviation,Manufacturing
+818,Gustavo Denegri,3.7,Italy,biotech,Healthcare
+819,Jianxing Che,3.7,China,furniture retailing,Fashion & Retail
+820,John Catsimatidis,3.7,United States,"oil, real estate",Energy
+821,William Berkley,3.7,United States,insurance,Finance & Investments
+822,Zhang Wenzhong,3.6,China,supermarkets,Fashion & Retail
+823,Wu Shaoxun,3.6,China,wine,Food & Beverage
+824,Roger Wang,3.6,United States,retail,Fashion & Retail
+825,Tung Chee Chen,3.6,Hong Kong,shipping,Logistics
+826,Julia Thiele-Schuerhoff,3.6,Germany,"brakes, investments",Manufacturing
+827,Jerry Speyer,3.6,United States,real estate,Real Estate
+828,Zuowen Song,3.6,China,"aluminum, diversified",Diversified
+829,Yuzhu Shi,3.6,China,"online games, investments",Diversified
+830,Rodger Riney,3.6,United States,discount brokerage,Finance & Investments
+831,Chandru Raheja,3.6,India,real estate,Real Estate
+832,J.B. Pritzker,3.6,United States,"hotels, investments",Finance & Investments
+833,Julio Ponce Lerou,3.6,Chile,fertilizer,Metals & Mining
+834,Cunhui Nan,3.6,China,power equipment,Manufacturing
+835,Arturo Moreno,3.6,United States,"billboards, Los Angeles Angels",Sports
+836,Aristotelis Mistakidis,3.6,Greece,"mining, commodities",Metals & Mining
+837,Daniel Mate,3.6,Spain,"mining, commodities",Metals & Mining
+838,Iskander Makhmudov,3.6,Russia,"mining, metals, machinery",Metals & Mining
+839,James Leprino,3.6,United States,cheese,Food & Beverage
+840,Peter Kellogg,3.6,United States,investments,Finance & Investments
+841,Hu Kaijun,3.6,China,pharmaceuticals,Healthcare
+842,John Henry,3.6,United States,sports,Sports
+843,Miguel Fluxa Rossello,3.6,Spain,hotels,Service
+844,David Filo,3.6,United States,Yahoo,Technology
+845,Martin Ebner,3.6,Switzerland,investments,Finance & Investments
+846,Kenneth Dart,3.6,Belize,investments,Finance & Investments
+847,Charles Cohen,3.6,United States,real estate,Real Estate
+848,Cho Tak Wong,3.6,Hong Kong,auto parts,Manufacturing
+849,Raveendran Byju,3.6,India,education technology,Technology
+850,Danielle Bellon,3.6,France,food services,Service
+851,Xue Hua,3.5,China,agribusiness,Manufacturing
+852,Xia Zuoquan,3.5,China,"automobiles, batteries",Automotive
+853,"William Wrigley, Jr.",3.5,United States,chewing gum,Food & Beverage
+854,Hans Peter Wild,3.5,Switzerland,flavorings,Food & Beverage
+855,Wang Zhenhua,3.5,China,real estate,Real Estate
+856,Friede Springer,3.5,Germany,publishing,Media & Entertainment
+857,Herb Simon,3.5,United States,real estate,Real Estate
+858,Thomas Siebel,3.5,United States,business software,Technology
+859,Gil Shwed,3.5,Israel,software,Technology
+860,Lynn Schusterman,3.5,United States,"oil & gas, investments",Energy
+861,Renzo Rosso,3.5,Italy,fashion,Fashion & Retail
+862,Maren Otto,3.5,Germany,"retail, real estate",Diversified
+863,Masahiro Noda,3.5,Japan,software,Technology
+864,Arnon Milchan,3.5,Israel,movie making,Media & Entertainment
+865,Apoorva Mehta,3.5,Canada,grocery delivery service,Technology
+866,Ronald McAulay,3.5,Hong Kong,energy,Energy
+867,Mary Alice Dorrance Malone,3.5,United States,Campbell Soup,Food & Beverage
+868,Jeffrey Lurie,3.5,United States,Philadelphia Eagles,Sports
+869,Li Yongxin,3.5,China,education,Service
+870,Lee Seo-hyun,3.5,South Korea,Samsung,Diversified
+871,Aerin Lauder,3.5,United States,cosmetics,Fashion & Retail
+872,Kuok Khoon Hong,3.5,Singapore,palm oil,Manufacturing
+873,James Irsay,3.5,United States,Indianapolis Colts,Sports
+874,Gu Yuhua,3.5,China,furniture,Manufacturing
+875,Fiona Geminder,3.5,Australia,manufacturing,Manufacturing
+876,Juan Carlos Escotet,3.5,Venezuela,banking,Finance & Investments
+877,Du Jiangtao,3.5,China,chemicals,Manufacturing
+878,Eric Douglas,3.5,Sweden,investments,Diversified
+879,Carl Douglas,3.5,Sweden,investments,Diversified
+880,Antonio Del Valle Ruiz,3.5,Mexico,chemicals,Manufacturing
+881,Beatriz Davila de Santo Domingo,3.5,Colombia,beer,Food & Beverage
+882,Chen Kaixuan,3.5,China,household chemicals,Manufacturing
+883,Chenghai Ye,3.4,Hong Kong,pharmaceuticals,Healthcare
+884,Michael Xie,3.4,United States,cybersecurity,Technology
+885,Meg Whitman,3.4,United States,eBay,Technology
+886,Todd Wanek,3.4,United States,furniture,Manufacturing
+887,Pavel Tykac,3.4,Czech Republic,coal mines,Metals & Mining
+888,Naguib Sawiris,3.4,Egypt,telecom,Telecom
+889,T. Denny Sanford,3.4,United States,"banking, credit cards",Finance & Investments
+890,Robert Sands,3.4,United States,liquor,Food & Beverage
+891,Richard Sands,3.4,United States,liquor,Food & Beverage
+892,Qiu Guanghe,3.4,China,fashion retail,Fashion & Retail
+893,Prasert Prasarttong-Osoth,3.4,Thailand,hospitals,Healthcare
+894,Bob Parsons,3.4,United States,web hosting,Technology
+895,Nandan Nilekani,3.4,India,software services,Technology
+896,Tengyun Nie,3.4,China,logistics,Service
+897,Jerry Ng,3.4,Indonesia,banking,Finance & Investments
+898,John Middleton,3.4,United States,tobacco,Food & Beverage
+899,Steven Klinsky,3.4,United States,investments,Finance & Investments
+900,Jim Kavanaugh,3.4,United States,IT provider,Technology
+901,Jeff T. Green,3.4,United States,digital advertising,Media & Entertainment
+902,Laurence Graff,3.4,United Kingdom,diamond jewelry,Fashion & Retail
+903,David Gottesman,3.4,United States,investments,Finance & Investments
+904,Fu Liquan,3.4,China,surveillance equipment,Technology
+905,Jose E. Feliciano,3.4,United States,private equity,Finance & Investments
+906,Archie Aldis Emmerson,3.4,United States,"timberland, lumber mills",Manufacturing
+907,Behdad Eghbali,3.4,United States,private equity,Finance & Investments
+908,Wesley Edens,3.4,United States,investments,Finance & Investments
+909,Cheng Yixiao,3.4,China,video streaming app,Media & Entertainment
+910,Nick Caporella,3.4,United States,beverages,Food & Beverage
+911,Sid Bass,3.4,United States,"oil, investments",Energy
+912,Mohed Altrad,3.4,France,"scaffolding, cement mixers",Construction & Engineering
+913,Zhong Ruonong,3.3,China,electronics,Manufacturing
+914,Shilong Zhang,3.3,China,semiconductor,Technology
+915,Barry Zekelman,3.3,Canada,steel,Manufacturing
+916,Yang Weidong,3.3,China,chemicals,Manufacturing
+917,Steve Wynn,3.3,United States,"casinos, hotels",Gambling & Casinos
+918,Nusli Wadia,3.3,India,consumer goods,Food & Beverage
+919,Stefan von Holtzbrinck,3.3,Germany,publishing,Media & Entertainment
+920,John Sall,3.3,United States,software,Technology
+921,Theodore Rachmat,3.3,Indonesia,diversified,Diversified
+922,Horst Paulmann,3.3,Chile,retail,Fashion & Retail
+923,Jay Paul,3.3,United States,real estate,Real Estate
+924,Or Wai Sheun,3.3,Hong Kong,real estate,Real Estate
+925,Julia Oetker,3.3,Germany,consumer goods,Fashion & Retail
+926,Carl Ferdinand Oetker,3.3,Germany,consumer goods,Fashion & Retail
+927,Alfred Oetker,3.3,Germany,consumer goods,Fashion & Retail
+928,Patrice Motsepe,3.3,South Africa,mining,Metals & Mining
+929,Kiran Mazumdar-Shaw,3.3,India,biopharmaceuticals,Healthcare
+930,Winifred J. Marquart,3.3,United States,cleaning products,Manufacturing
+931,Lin Ming-hsiung,3.3,Taiwan,supermarkets,Fashion & Retail
+932,Li Jianquan,3.3,Hong Kong,consumer products,Healthcare
+933,Miguel Krigsner,3.3,Brazil,cosmetics,Fashion & Retail
+934,Helen Johnson-Leipold,3.3,United States,cleaning products,Manufacturing
+935,S. Curtis Johnson,3.3,United States,cleaning products,Manufacturing
+936,H. Fisk Johnson,3.3,United States,cleaning products,Manufacturing
+937,Micky Jagtiani,3.3,India,retail,Fashion & Retail
+938,Xuande Hua,3.3,China,pharmaceuticals,Healthcare
+939,John Gandel,3.3,Australia,shopping malls,Real Estate
+940,Bob Gaglardi,3.3,Canada,hotels,Real Estate
+941,Walter Faria,3.3,Brazil,beer,Food & Beverage
+942,Ralph Dommermuth,3.3,Germany,internet service provider,Technology
+943,Jean Coutu,3.3,Canada,drugstores,Fashion & Retail
+944,Chen Dongsheng,3.3,China,insurance,Finance & Investments
+945,Chan Tan Ching-fen,3.3,Hong Kong,real estate,Real Estate
+946,Travis Boersma,3.3,United States,coffee,Food & Beverage
+947,Tomasz Biernacki,3.3,Poland,supermarkets,Fashion & Retail
+948,Arun Bharat Ram,3.3,India,chemicals,Manufacturing
+949,John Arnold,3.3,United States,hedge funds,Finance & Investments
+950,Kang An,3.3,China,pharmaceuticals,Healthcare
+951,Zhang Daocai,3.2,China,valves,Diversified
+952,Tran Dinh Long,3.2,Vietnam,steel,Manufacturing
+953,Rita Tong Liu,3.2,Hong Kong,real estate,Real Estate
+954,Daniel Sundheim,3.2,United States,hedge funds,Finance & Investments
+955,Barry Silbert,3.2,United States,cryptocurrency,Finance & Investments
+956,Sebastian Siemiatkowski,3.2,Sweden,fintech,Finance & Investments
+957,Yasumitsu Shigeta,3.2,Japan,mobile phone retailer,Telecom
+958,Penny Pritzker,3.2,United States,"hotels, investments",Finance & Investments
+959,Matthew Prince,3.2,United States,cybersecurity,Technology
+960,Candido Pinheiro Koren de Lima,3.2,Brazil,"hospitals, health insurance",Healthcare
+961,"H. Ross Perot, Jr.",3.2,United States,real estate,Real Estate
+962,Vikas Oberoi,3.2,India,real estate,Real Estate
+963,Gail Miller,3.2,United States,car dealerships,Automotive
+964,Taha Mikati,3.2,Lebanon,telecom,Telecom
+965,Najib Mikati,3.2,Lebanon,telecom,Telecom
+966,Rudy Ma,3.2,Taiwan,finance,Finance & Investments
+967,Kei Hoi Pang,3.2,China,real estate,Real Estate
+968,Alan Howard,3.2,United Kingdom,hedge funds,Finance & Investments
+969,Pansy Ho,3.2,Hong Kong,casinos,Gambling & Casinos
+970,Michael Hintze,3.2,Australia,investment,Finance & Investments
+971,"Robert Hale, Jr.",3.2,United States,telecom,Telecom
+972,Thomas Hagen,3.2,United States,insurance,Finance & Investments
+973,Joseph Grendys,3.2,United States,poultry processing,Food & Beverage
+974,Peter Gilgan,3.2,Canada,homebuilding,Construction & Engineering
+975,"Ernest Garcia, III",3.2,United States,used cars,Automotive
+976,Sergei Galitsky,3.2,Russia,retail,Fashion & Retail
+977,Giuseppe Crippa,3.2,Italy,microchip testing,Manufacturing
+978,Jack Cowin,3.2,Australia,fast food,Food & Beverage
+979,James Clark,3.2,United States,"Netscape, investments",Technology
+980,Andrew & Peggy Cherng,3.2,United States,restaurants,Food & Beverage
+981,Vanich Chaiyawan,3.2,Thailand,"insurance, beverages",Finance & Investments
+982,Cai Dongchen,3.2,China,pharmaceuticals,Healthcare
+983,Cameron Adams,3.2,Australia,software,Technology
+984,Zhang Fan,3.1,China,touch screens,Technology
+985,Yi Zheng,3.1,China,software,Technology
+986,Gang Ye,3.1,Singapore,gaming,Media & Entertainment
+987,Jon Yarbrough,3.1,United States,video games,Gambling & Casinos
+988,Jeff Sutton,3.1,United States,real estate,Real Estate
+989,Pat Stryker,3.1,United States,medical equipment,Healthcare
+990,Klaus-Peter Schulenberg,3.1,Germany,ticketing service,Service
+991,Karthik Sarma,3.1,India,hedge fund,Finance & Investments
+992,Haim Saban,3.1,United States,"TV network, investments",Media & Entertainment
+993,Sergei Popov,3.1,Russia,banking,Finance & Investments
+994,Madhukar Parekh,3.1,India,adhesives,Manufacturing
+995,Thi Phuong Thao Nguyen,3.1,Vietnam,airlines,Diversified
+996,Pawan Munjal,3.1,India,motorcycles,Automotive
+997,Sudhir Mehta,3.1,India,"pharmaceuticals, power",Healthcare
+998,Samir Mehta,3.1,India,"pharmaceuticals, power",Healthcare
+999,Harsh Mariwala,3.1,India,consumer goods,Food & Beverage
+1000,Lu Weiding,3.1,China,diversified,Diversified
+1001,Li Liufa,3.1,China,"steel, diversified",Diversified
+1002,Li Gaiteng,3.1,China,hair dryers,Manufacturing
+1003,Bom Kim,3.1,United States,online retailing,Technology
+1004,Peter Hargreaves,3.1,United Kingdom,financial services,Finance & Investments
+1005,Otto Happel,3.1,Germany,engineering,Construction & Engineering
+1006,Mitchell Goldhar,3.1,Canada,real estate,Real Estate
+1007,Peter Gassner,3.1,United States,software,Technology
+1008,Alessandra Garavoglia,3.1,Italy,spirits,Food & Beverage
+1009,Walter Frey,3.1,Switzerland,car dealerships,Automotive
+1010,Philippe Foriel-Destezet,3.1,France,employment agency,Service
+1011,John Caudwell,3.1,United Kingdom,mobile phones,Telecom
+1012,Mortimer Zuckerman,3,United States,"real estate, media",Real Estate
+1013,Zhu Yan,3,China,real estate,Real Estate
+1014,Zhang Xin,3,China,real estate,Real Estate
+1015,Lei Zhang,3,China,investments,Finance & Investments
+1016,Charles Zegar,3,United States,Bloomberg LP,Media & Entertainment
+1017,Oren Zeev,3,Israel,investments,Finance & Investments
+1018,Xie Juhua,3,China,pharmaceuticals,Healthcare
+1019,Wu Zhigang,3,China,bakery chain,Food & Beverage
+1020,Wang Yusuo,3,China,natural gas distribution,Energy
+1021,Wang Ning,3,China,toys,Media & Entertainment
+1022,Rufino Vigil Gonzalez,3,Mexico,steel,Metals & Mining
+1023,John Tyson,3,United States,food processing,Food & Beverage
+1024,Tsai Ming-kai,3,Taiwan,semiconductors,Technology
+1025,Donald Trump,3,United States,real estate,Real Estate
+1026,Michael Tojner,3,Austria,"batteries, investments",Manufacturing
+1027,Wijono & Hermanto Tanoko,3,Indonesia,paints,Manufacturing
+1028,Lawrence Stroll,3,Canada,fashion investments,Fashion & Retail
+1029,Sybill Storz,3,Germany,medical devices,Healthcare
+1030,Eddy Kusnadi Sariaatmadja,3,Indonesia,"media, tech",Media & Entertainment
+1031,Remo Ruffini,3,Italy,winter jackets,Fashion & Retail
+1032,Arvind Poddar,3,India,tires,Automotive
+1033,Karsanbhai Patel,3,India,consumer goods,Diversified
+1034,Pan Laican,3,China,soy sauce,Food & Beverage
+1035,Masahiro Miki,3,Japan,shoes,Fashion & Retail
+1036,Strive Masiyiwa,3,Zimbabwe,telecom,Telecom
+1037,Joseph Liemandt,3,United States,software,Technology
+1038,Liang Yunchao,3,China,nutritional supplements,Food & Beverage
+1039,Li Min,3,China,semiconductor,Technology
+1040,Sheldon Lavin,3,United States,meat processing,Food & Beverage
+1041,Huang Dawen,3,Hong Kong,silicon,Manufacturing
+1042,Heidi Horten,3,Austria,retail,Fashion & Retail
+1043,Gudrun Heine,3,Germany,medical devices,Healthcare
+1044,Michael Federmann,3,Israel,"defense, hotels",Technology
+1045,Bernard Ecclestone,3,United Kingdom,Formula One,Sports
+1046,Euisun Chung,3,South Korea,Hyundai,Logistics
+1047,Todd Christopher,3,United States,hair care products,Fashion & Retail
+1048,Chang Kuo-Hua,3,Taiwan,"shipping, airlines",Logistics
+1049,Eva Maria Bucher-Haefner,3,Switzerland,"software, investments",Technology
+1050,Neal Blue,3,United States,defense,Manufacturing
+1051,Markus Blocher,3,Switzerland,chemicals,Manufacturing
+1052,William Ackman,3,United States,hedge funds,Finance & Investments
+1053,Zhou Jianping,2.9,China,fashion retail,Fashion & Retail
+1054,Zheng Xiaodong,2.9,China,manufacturing,Manufacturing
+1055,Zhao Fenggang,2.9,China,batteries,Energy
+1056,Yoo Jung-hyun,2.9,South Korea,online games,Media & Entertainment
+1057,Ye Fan,2.9,China,auto dealerships,Automotive
+1058,Kai Wu,2.9,China,batteries,Energy
+1059,Guangming Wu,2.9,China,medical equipment,Healthcare
+1060,Frank VanderSloot,2.9,United States,"nutrition, wellness products",Fashion & Retail
+1061,Masateru Uno,2.9,Japan,drugstores,Fashion & Retail
+1062,Alan Trefler,2.9,United States,software,Technology
+1063,Tang Jinkui,2.9,China,"textiles, petrochemicals",Manufacturing
+1064,Warren Stephens,2.9,United States,investment banking,Finance & Investments
+1065,Zygmunt Solorz-Zak,2.9,Poland,TV broadcasting,Media & Entertainment
+1066,Martua Sitorus,2.9,Indonesia,palm oil,Manufacturing
+1067,Hua Shen,2.9,United States,semiconductors,Technology
+1068,Arnout Schuijff,2.9,Netherlands,payments software,Technology
+1069,Jean Salata,2.9,Chile,finance,Finance & Investments
+1070,Olivier Pomel,2.9,France,cloud computing,Technology
+1071,Roger Penske,2.9,United States,cars,Automotive
+1072,Benjamin Otto,2.9,Germany,retail,Fashion & Retail
+1073,"Drayton McLane, Jr.",2.9,United States,"Walmart, logistics",Fashion & Retail
+1074,Martin Lorentzon,2.9,Sweden,Spotify,Technology
+1075,Li Zhongchu,2.9,China,software,Technology
+1076,Valentin Kipyatkov,2.9,Cyprus,software,Technology
+1077,Hamilton James,2.9,United States,investments,Finance & Investments
+1078,"Jeremy Jacobs, Sr.",2.9,United States,food service,Service
+1079,Zhenda Huang,2.9,China,construction,Construction & Engineering
+1080,Stewart Horejsi,2.9,United States,Berkshire Hathaway,Finance & Investments
+1081,Guo Zhenyu,2.9,Canada,cosmetics,Fashion & Retail
+1082,Jane Goldman,2.9,United States,real estate,Real Estate
+1083,N. Murray Edwards,2.9,Canada,oil & gas,Energy
+1084,Joseph Edelman,2.9,United States,hedge funds,Finance & Investments
+1085,Daniel Dines,2.9,Romania,software,Technology
+1086,Deng Wen,2.9,China,flavorings,Food & Beverage
+1087,Cao Longxiang,2.9,China,pharmaceuticals,Healthcare
+1088,Bui Thanh Nhon,2.9,Vietnam,real estate,Real Estate
+1089,Nicolas Berggruen,2.9,United States,"real estate, investments",Real Estate
+1090,Wilhelm Beier,2.9,Germany,pharmaceuticals,Healthcare
+1091,Riley Bechtel,2.9,United States,"engineering, construction",Construction & Engineering
+1092,Miriam Baumann-Blocher,2.9,Switzerland,chemicals,Manufacturing
+1093,Bang Si-hyuk,2.9,South Korea,entertainment,Media & Entertainment
+1094,John Armitage,2.9,Ireland,hedge funds,Finance & Investments
+1095,Juan Abello,2.9,Spain,investments,Finance & Investments
+1096,Weiguo Zhao,2.8,China,IT products,Technology
+1097,Ye Xiaoping,2.8,China,pharmaceuticals,Healthcare
+1098,Chuanhua Xu,2.8,China,"chemicals, logistics",Manufacturing
+1099,Xie Weitong,2.8,Taiwan,cobalt,Metals & Mining
+1100,Wong Man Li,2.8,Hong Kong,furniture,Manufacturing
+1101,Urs Wietlisbach,2.8,Switzerland,private equity,Finance & Investments
+1102,Xicheng Wang,2.8,China,tires,Manufacturing
+1103,Anna Katharina Viessmann,2.8,Germany,heating and cooling equipment,Manufacturing
+1104,Bulat Utemuratov,2.8,Kazakhstan,"mining, banking, hotels",Metals & Mining
+1105,Tung Chee Hwa,2.8,Hong Kong,shipping,Logistics
+1106,Kenneth Tuchman,2.8,United States,call centers,Service
+1107,Andrew Tan,2.8,Philippines,diversified,Diversified
+1108,"Henry Sy, Jr.",2.8,Philippines,diversified,Diversified
+1109,Sun Shoukuan,2.8,China,"metals, coal",Manufacturing
+1110,Sun Hongbin,2.8,United States,real estate,Real Estate
+1111,William Stone,2.8,United States,software,Technology
+1112,Stephen Smith,2.8,Canada,finance and investments,Finance & Investments
+1113,Isabella Seràgnoli,2.8,Italy,packaging,Manufacturing
+1114,Steven Sarowitz,2.8,United States,payroll software,Technology
+1115,Jeff Rothschild,2.8,United States,Facebook,Technology
+1116,Nicholas Pritzker,2.8,United States,"hotels, investments",Finance & Investments
+1117,Sebastian Piñera,2.8,Chile,investments,Finance & Investments
+1118,Gregorio Perez Companc,2.8,Argentina,oil & gas,Energy
+1119,Richard Peery,2.8,United States,real estate,Real Estate
+1120,Sean Parker,2.8,United States,Facebook,Technology
+1121,Pan Dong,2.8,Canada,consumer goods,Fashion & Retail
+1122,Philip Niarchos,2.8,Greece,art collection,Diversified
+1123,Eugene Murtagh,2.8,Ireland,building materials,Manufacturing
+1124,Tom Morris,2.8,United Kingdom,retail,Fashion & Retail
+1125,Hans Melchers,2.8,Netherlands,"chemicals, investments",Finance & Investments
+1126,Sergio Mantegazza,2.8,Switzerland,travel,Service
+1127,Lin Chen-hai,2.8,Taiwan,real estate,Real Estate
+1128,Angela Leong,2.8,Hong Kong,casinos,Real Estate
+1129,Alexis Lê-Quôc,2.8,United States,cloud computing,Technology
+1130,Maritsa Lazari,2.8,United Kingdom,real estate,Real Estate
+1131,Jianping Lai,2.8,China,soy sauce,Food & Beverage
+1132,Geoffrey Kwok,2.8,Hong Kong,real estate,Real Estate
+1133,Kwek Leng Beng,2.8,Singapore,diversified,Diversified
+1134,George Kurtz,2.8,United States,security software,Technology
+1135,Diane Kemper,2.8,United States,real estate,Real Estate
+1136,Travis Kalanick,2.8,United States,Uber,Technology
+1137,James Jannard,2.8,United States,sunglasses,Fashion & Retail
+1138,Hong Jie,2.8,China,paint,Manufacturing
+1139,J. Tomilson Hill,2.8,United States,investments,Finance & Investments
+1140,Amy Goldman Fowler,2.8,United States,real estate,Real Estate
+1141,Allan Goldman,2.8,United States,real estate,Real Estate
+1142,Alfred Gantner,2.8,Switzerland,private equity,Finance & Investments
+1143,Abhay Firodia,2.8,India,automobiles,Automotive
+1144,Marcel Erni,2.8,Switzerland,private equity,Finance & Investments
+1145,Bennett Dorrance,2.8,United States,Campbell Soup,Food & Beverage
+1146,Dong Fan,2.8,China,medical devices,Healthcare
+1147,K. Dinesh,2.8,India,software services,Technology
+1148,Beda Diethelm,2.8,Switzerland,hearing aids,Healthcare
+1149,John Paul DeJoria,2.8,United States,"hair products, tequila",Fashion & Retail
+1150,Chen Hua,2.8,China,real estate,Real Estate
+1151,Cao Ji,2.8,China,manufacturing,Manufacturing
+1152,Garrett Camp,2.8,Canada,Uber,Technology
+1153,Otto Philipp Braun,2.8,Germany,medical technology,Healthcare
+1154,Maurizio Billi,2.8,Brazil,generic drugs,Healthcare
+1155,Karen Virginia Beckmann Legoretta,2.8,Mexico,tequila,Food & Beverage
+1156,Julian Baker,2.8,United States,investing,Finance & Investments
+1157,Felix Baker,2.8,United States,biotech investing,Finance & Investments
+1158,Ted Alfond,2.8,United States,shoes,Fashion & Retail
+1159,Susan Alfond,2.8,United States,shoes,Fashion & Retail
+1160,Bill Alfond,2.8,United States,shoes,Fashion & Retail
+1161,Brian Acton,2.8,United States,WhatsApp,Technology
+1162,Jose Joao Abdalla Filho,2.8,Brazil,investments,Finance & Investments
+1163,Zhang Xuezheng,2.7,China,telecom,Technology
+1164,Yu Qibing,2.7,China,glass,Manufacturing
+1165,Takao Yasuda,2.7,Japan,retail,Fashion & Retail
+1166,Jerry Yang,2.7,United States,Yahoo,Technology
+1167,Tseng Cheng,2.7,Taiwan,petrochemicals,Manufacturing
+1168,Hussain Sajwani,2.7,United Arab Emirates,real estate,Real Estate
+1169,John Pritzker,2.7,United States,"hotels, investments",Finance & Investments
+1170,Tor Peterson,2.7,United States,commodities,Metals & Mining
+1171,Dan Olsson,2.7,Sweden,diversified,Diversified
+1172,C. Dean Metropoulos,2.7,United States,investments,Food & Beverage
+1173,Li Li,2.7,China,healthcare,Healthcare
+1174,Alicia Koplowitz,2.7,Spain,"construction, investments",Finance & Investments
+1175,Brad Kelley,2.7,United States,tobacco,Real Estate
+1176,Vivek Jain,2.7,India,chemicals,Manufacturing
+1177,Carlos Hank Rhon,2.7,Mexico,banking,Diversified
+1178,Xingjiang Gao,2.7,China,steel,Manufacturing
+1179,Feng Hailiang,2.7,China,"copper, education",Metals & Mining
+1180,"John Dorrance, III.",2.7,Ireland,Campbell Soup,Food & Beverage
+1181,Abilio dos Santos Diniz,2.7,Brazil,retail,Fashion & Retail
+1182,"Edward DeBartolo, Jr.",2.7,United States,shopping centers,Real Estate
+1183,Jack Cockwell,2.7,Canada,"real estate, private equity",Finance & Investments
+1184,Cho Jung-ho,2.7,South Korea,finance,Finance & Investments
+1185,Chen Jinxia,2.7,China,investments,Finance & Investments
+1186,Morris Chang,2.7,Taiwan,semiconductors,Technology
+1187,Vivek Chand Burman,2.7,India,consumer goods,Food & Beverage
+1188,George Bishop,2.7,United States,oil & gas,Energy
+1189,Aneel Bhusri,2.7,United States,business software,Technology
+1190,Luciano Benetton,2.7,Italy,"fashion retail, investments",Fashion & Retail
+1191,Giuliana Benetton,2.7,Italy,"fashion retail, investments",Fashion & Retail
+1192,Yvonne Bauer,2.7,Germany,"magazines, media",Media & Entertainment
+1193,Pavel Baudis,2.7,Czech Republic,software,Technology
+1194,Bill Austin,2.7,United States,hearing aids,Manufacturing
+1195,Ben Ashkenazy,2.7,United States,real estate,Real Estate
+1196,Zhu Xingming,2.6,China,electrical equipment,Manufacturing
+1197,Oprah Winfrey,2.6,United States,TV shows,Media & Entertainment
+1198,David Wertheim,2.6,Israel,Coca Cola Israel,Food & Beverage
+1199,Wang Linpeng,2.6,China,furniture retailing,Construction & Engineering
+1200,Tahir,2.6,Indonesia,diversified,Diversified
+1201,Herbert Sy,2.6,Philippines,diversified,Diversified
+1202,Hans Sy,2.6,Philippines,diversified,Diversified
+1203,Kavitark Ram Shriram,2.6,United States,"venture capital, Google",Technology
+1204,Vivek Chaand Sehgal,2.6,Australia,auto parts,Automotive
+1205,Alejandro Santo Domingo,2.6,United States,beer,Food & Beverage
+1206,Matthias Reinhart,2.6,Switzerland,financial services,Finance & Investments
+1207,Daniel Pritzker,2.6,United States,"hotels, investments",Finance & Investments
+1208,Ravi Pillai,2.6,India,construction,Construction & Engineering
+1209,Ronald Perelman,2.6,United States,leveraged buyouts,Finance & Investments
+1210,Eren Ozmen,2.6,United States,aerospace,Manufacturing
+1211,Hans Georg Naeder,2.6,Germany,prosthetics,Manufacturing
+1212,Farhad Moshiri,2.6,United Kingdom,diversified,Diversified
+1213,Nirmal Minda,2.6,India,auto parts,Automotive
+1214,Lu Zhongfang,2.6,China,education,Automotive
+1215,Liu Fangyi,2.6,China,medical equipment,Healthcare
+1216,Li Hongxin,2.6,China,paper & related products,Manufacturing
+1217,Raj Kumar & Kishin RK,2.6,Singapore,real estate,Real Estate
+1218,Igor Kesaev,2.6,Russia,"tobacco distribution, retail",Fashion & Retail
+1219,Rajinder Gupta,2.6,India,"textiles, paper",Manufacturing
+1220,Alec Gores,2.6,United States,private equity,Finance & Investments
+1221,Doris Fisher,2.6,United States,Gap,Fashion & Retail
+1222,Lorenzo Fertitta,2.6,United States,"casinos, mixed martial arts",Sports
+1223,"Frank Fertitta, III.",2.6,United States,"casinos, mixed martial arts",Sports
+1224,Alceu Elias Feldmann,2.6,Brazil,fertilizer,Energy
+1225,Sandeep Engineer,2.6,India,plastic pipes,Manufacturing
+1226,Dong Wei,2.6,China,pharmaceuticals,Healthcare
+1227,Federico De Nora,2.6,Italy,electrodes,Manufacturing
+1228,Jim Coulter,2.6,United States,private equity,Finance & Investments
+1229,Chen Lip Keong,2.6,Malaysia,"casinos, property, energy",Gambling & Casinos
+1230,J. Hyatt Brown,2.6,United States,insurance,Finance & Investments
+1231,Norman Braman,2.6,United States,"art, car dealerships",Automotive
+1232,Sanjeev Bikhchandani,2.6,India,Internet,Technology
+1233,Henri Beaufour,2.6,France,pharmaceuticals,Healthcare
+1234,Anne Beaufour,2.6,France,pharmaceuticals,Healthcare
+1235,Harindarpal Banga,2.6,India,commodities,Finance & Investments
+1236,Isak Andic,2.6,Spain,fashion retail,Fashion & Retail
+1237,Abdulla bin Ahmad Al Ghurair,2.6,United Arab Emirates,diversified,Diversified
+1238,Hongyi Zhou,2.5,China,security software,Technology
+1239,Zhao Tao,2.5,Singapore,pharmaceuticals,Healthcare
+1240,Zhang Ning,2.5,Canada,chemicals,Manufacturing
+1241,Huijiao Yu,2.5,China,package delivery,Logistics
+1242,Wang Minwen,2.5,China,semiconductor,Technology
+1243,Nadia Thiele,2.5,Germany,investments,Finance & Investments
+1244,Glen Taylor,2.5,United States,printing,Service
+1245,Suh Kyung-bae,2.5,South Korea,cosmetics,Fashion & Retail
+1246,Christiane Schoeller,2.5,Germany,publishing,Media & Entertainment
+1247,Karin Sartorius-Herbst,2.5,Germany,biopharmaceuticals,Healthcare
+1248,Chad Richison,2.5,United States,payroll processing,Technology
+1249,Prathap Reddy,2.5,India,healthcare,Healthcare
+1250,Stewart Rahr,2.5,United States,drug distribution,Healthcare
+1251,Qiu Minxiu,2.5,China,semiconductors,Technology
+1252,Fatih Ozmen,2.5,United States,aerospace,Manufacturing
+1253,Ni Yongpei,2.5,China,beverages,Food & Beverage
+1254,Rishad Naoroji,2.5,India,consumer goods,Diversified
+1255,Charles Munger,2.5,United States,Berkshire Hathaway,Finance & Investments
+1256,Ravi Modi,2.5,India,readymade garments,Fashion & Retail
+1257,Lachhman Das Mittal,2.5,India,tractors,Automotive
+1258,Willy Michel,2.5,Switzerland,medical devices,Healthcare
+1259,Mi Enhua,2.5,China,retail,Fashion & Retail
+1260,Jed McCaleb,2.5,United States,cryptocurrency,Finance & Investments
+1261,Kishore Mariwala,2.5,India,consumer goods,Food & Beverage
+1262,Mohamed Mansour,2.5,Egypt,diversified,Diversified
+1263,Aloke Lohia,2.5,India,petrochemicals,Manufacturing
+1264,Liu Xiaodong,2.5,China,flavorings,Manufacturing
+1265,K.C. Liu,2.5,Taiwan,manufacturing,Technology
+1266,William Li,2.5,China,electric vehicles,Automotive
+1267,Mark Leonard,2.5,Canada,software,Technology
+1268,Stephen Lansdown,2.5,Guernsey,financial services,Finance & Investments
+1269,Baba Kalyani,2.5,India,engineering,Construction & Engineering
+1270,Hu Yangzhong,2.5,China,technology,Technology
+1271,Donald Horton,2.5,United States,homebuilding,Real Estate
+1272,Stein Erik Hagen,2.5,Norway,consumer goods,Fashion & Retail
+1273,Sanjiv Goenka,2.5,India,diversified,Diversified
+1274,Nadir Godrej,2.5,India,consumer goods,Diversified
+1275,Jamshyd Godrej,2.5,India,diversified,Diversified
+1276,Adi Godrej,2.5,India,consumer goods,Diversified
+1277,Gerald Ford,2.5,United States,banking,Finance & Investments
+1278,Yoichi & Keiko Erikawa,2.5,Japan,videogames,Media & Entertainment
+1279,Maria Del Pino,2.5,Spain,construction,Construction & Engineering
+1280,Jacques D'Amours,2.5,Canada,convenience stores,Fashion & Retail
+1281,Smita Crishna-Godrej,2.5,India,consumer goods,Diversified
+1282,Leon G. Cooperman,2.5,United States,hedge funds,Finance & Investments
+1283,Chuchat Petaumpai & Daonapa Petampai,2.5,Thailand,motorcycle loans,Finance & Investments
+1284,Chen Tei-fu,2.5,Taiwan,herbal products,Fashion & Retail
+1285,Chen Qiongxiang,2.5,China,batteries,Energy
+1286,Charles Bronfman,2.5,Canada,liquor,Food & Beverage
+1287,Thor Bjorgolfsson,2.5,Iceland,investments,Diversified
+1288,David Baszucki,2.5,United States,online games,Media & Entertainment
+1289,Ulrike Baro,2.5,Germany,biopharmaceuticals,Healthcare
+1290,Suhail Bahwan,2.5,Oman,diversified,Diversified
+1291,Abdulla Al Futtaim,2.5,United Arab Emirates,"auto dealers, investments",Automotive
+1292,Zhang Li,2.4,China,real estate,Real Estate
+1293,Zhang Hongwei,2.4,China,"oil, banking",Diversified
+1294,Anthony Wood,2.4,United States,Roku,Technology
+1295,Nikil Viswanathan,2.4,United States,blockchain technology,Technology
+1296,Peter Unger,2.4,Germany,auto repair,Automotive
+1297,Hamdi Ulukaya,2.4,Turkey,greek yogurt,Food & Beverage
+1298,Timur Turlov,2.4,Kazakhstan,stock brokerage,Finance & Investments
+1299,T.Y. Tsai,2.4,Taiwan,finance,Finance & Investments
+1300,Lottie Tham,2.4,Sweden,H&M,Fashion & Retail
+1301,Jeff Tangney,2.4,United States,healthcare IT,Healthcare
+1302,Tang Yiu,2.4,Hong Kong,fashion retail,Fashion & Retail
+1303,Katsumi Tada,2.4,Japan,real estate,Real Estate
+1304,Teresita Sy-Coson,2.4,Philippines,diversified,Diversified
+1305,Harley Sy,2.4,Philippines,diversified,Diversified
+1306,Otto Toto Sugiri,2.4,Indonesia,data centers,Technology
+1307,Lucy Stitzer,2.4,United States,Cargill,Food & Beverage
+1308,Salil Singhal,2.4,India,agrochemicals,Manufacturing
+1309,Alberto Siccardi,2.4,Switzerland,medical devices,Healthcare
+1310,Hilton Schlosberg,2.4,United Kingdom,energy drinks,Food & Beverage
+1311,Ferit Faik Sahenk,2.4,Turkey,diversified,Diversified
+1312,Rodney Sacks,2.4,United States,energy drinks,Food & Beverage
+1313,Alberto Roemmers,2.4,Argentina,pharmaceuticals,Healthcare
+1314,Rajan Raheja,2.4,India,diversified,Diversified
+1315,Lirio Parisotto,2.4,Brazil,investments,Finance & Investments
+1316,Kalanithi Maran,2.4,India,media,Media & Entertainment
+1317,Sarah MacMillan,2.4,United States,Cargill,Food & Beverage
+1318,Peter Lim,2.4,Singapore,investments,Finance & Investments
+1319,Liang Qin,2.4,China,semiconductor devices,Technology
+1320,Kevin David Lehmann,2.4,Germany,drugstores,Fashion & Retail
+1321,Joe Lau,2.4,United States,"blockchain, technology",Technology
+1322,Hans Langer,2.4,Germany,3D printing,Manufacturing
+1323,Lam Kong,2.4,China,pharmaceuticals,Healthcare
+1324,Caroline Hagen Kjos,2.4,Norway,conglomerate,Diversified
+1325,William Franke,2.4,United States,low-cost airlines,Diversified
+1326,Bernard Fraisse,2.4,France,pharmaceuticals,Healthcare
+1327,John Fisher,2.4,United States,Gap,Fashion & Retail
+1328,Daniel Ek,2.4,Sweden,Spotify,Technology
+1329,Chetan Dube,2.4,United States,technology,Technology
+1330,Alexandra Daitch,2.4,United States,Cargill,Food & Beverage
+1331,John Coates,2.4,United Kingdom,online gambling,Gambling & Casinos
+1332,Choo Chong Ngen,2.4,Singapore,hotels,Real Estate
+1333,Chey Tae-won,2.4,South Korea,"oil, semiconductor",Telecom
+1334,Chen Zhisong,2.4,China,communication equipment,Technology
+1335,Chao Teng-hsiung,2.4,Taiwan,real estate,Real Estate
+1336,Girdhari Lal Bawri,2.4,India,pharmaceuticals,Healthcare
+1337,Banwari Lal Bawri,2.4,India,pharmaceuticals,Healthcare
+1338,Edward Bass,2.4,United States,"oil, investments",Energy
+1339,George Argyros,2.4,United States,"real estate, investments",Real Estate
+1340,Rajendra Agarwal,2.4,India,pharmaceuticals,Healthcare
+1341,Zhang Xiaojuan,2.3,China,logistics,Logistics
+1342,Zhang Wanzhen,2.3,China,electronics components,Manufacturing
+1343,Christoph Zeller,2.3,Liechtenstein,dental materials,Healthcare
+1344,Xu Yingzhuo,2.3,China,agribusiness,Food & Beverage
+1345,Wu Yingming,2.3,China,batteries,Energy
+1346,David Walentas,2.3,United States,real estate,Real Estate
+1347,Ted Turner,2.3,United States,cable television,Media & Entertainment
+1348,Thomas Tull,2.3,United States,"movies, investments",Media & Entertainment
+1349,Sun Mengquan,2.3,China,edible oil,Food & Beverage
+1350,Guangxin Sun,2.3,China,diversified,Diversified
+1351,Wenrong Shen,2.3,China,steel production,Metals & Mining
+1352,Stephan Schmidheiny,2.3,Switzerland,investments,Finance & Investments
+1353,Karin Schick,2.3,Germany,information technology,Technology
+1354,Dirk Rossmann,2.3,Germany,drugstores,Fashion & Retail
+1355,Qiu Jianping,2.3,China,hand tools,Manufacturing
+1356,Heloise Pratt,2.3,Australia,"manufacturing, investment",Manufacturing
+1357,Erik Paulsson,2.3,Sweden,"construction, real estate",Real Estate
+1358,Rubens Ometto Silveira Mello,2.3,Brazil,"sugar, ethanol",Energy
+1359,David Murdock,2.3,United States,"Dole, real estate",Food & Beverage
+1360,Erwin Franz Mueller,2.3,Germany,drugstores,Fashion & Retail
+1361,Clayton Mathile,2.3,United States,pet food,Food & Beverage
+1362,Prayudh Mahagitsiri,2.3,Thailand,"coffee, shipping",Food & Beverage
+1363,Liang Zhaoxian,2.3,China,appliances,Manufacturing
+1364,Liang Rubo,2.3,China,TikTok,Technology
+1365,Solomon Lew,2.3,Australia,retail,Fashion & Retail
+1366,Louis Le Duff,2.3,France,bakeries,Food & Beverage
+1367,Frank Laukien,2.3,United States,scientific equipment,Manufacturing
+1368,Adam Kwok,2.3,Hong Kong,real estate,Real Estate
+1369,Osman Kibar,2.3,United States,biotech,Healthcare
+1370,Zhaobai Jiang,2.3,China,real estate,Real Estate
+1371,Erman Ilicak,2.3,Turkey,construction,Construction & Engineering
+1372,Douglas Hsu,2.3,Taiwan,diversified,Diversified
+1373,Ho Hung Anh,2.3,Vietnam,"consumer products, banking",Finance & Investments
+1374,Hans-Werner Hector,2.3,Germany,SAP,Technology
+1375,Bill Haslam,2.3,United States,gas stations,Fashion & Retail
+1376,Yusuf Hamied,2.3,India,pharmaceuticals,Healthcare
+1377,Philip & Cristina Green,2.3,United Kingdom,fashion retail,Fashion & Retail
+1378,Noam Gottesman,2.3,United States,hedge funds,Finance & Investments
+1379,Serge Godin,2.3,Canada,information technology,Technology
+1380,Mario Germano Giuliani,2.3,Switzerland,pharmaceuticals,Healthcare
+1381,Alexander Frolov,2.3,Russia,"mining, steel",Metals & Mining
+1382,Kenneth Feld,2.3,United States,live entertainment,Media & Entertainment
+1383,Stephen Feinberg,2.3,United States,private equity,Finance & Investments
+1384,Ray Davis,2.3,United States,pipelines,Energy
+1385,Henry Davis,2.3,United States,beef processing,Food & Beverage
+1386,Kommer Damen,2.3,Netherlands,shipbuilding,Manufacturing
+1387,Chu Lam Yiu,2.3,Hong Kong,flavorings,Manufacturing
+1388,Cho Young-sik,2.3,South Korea,diagnostics,Healthcare
+1389,R.G. Chandramogan,2.3,India,dairy,Food & Beverage
+1390,Richard Chandler,2.3,New Zealand,investments,Finance & Investments
+1391,Anand Burman,2.3,India,consumer goods,Food & Beverage
+1392,Timothy Boyle,2.3,United States,Columbia Sportswear,Fashion & Retail
+1393,William Boyd,2.3,United States,"casinos, banking",Gambling & Casinos
+1394,Koos Bekker,2.3,South Africa,"media, investments",Media & Entertainment
+1395,Alex Beard,2.3,United Kingdom,"mining, commodities",Metals & Mining
+1396,Bai Houshan,2.3,China,lithium battery,Energy
+1397,Zhou Jian,2.2,China,solar energy equipment,Energy
+1398,William Young,2.2,United States,plastics,Manufacturing
+1399,Xie Bingkun,2.2,China,pearlescent pigments,Fashion & Retail
+1400,Hope Welker,2.2,Australia,mining,Metals & Mining
+1401,Lang Walker,2.2,Australia,real estate,Real Estate
+1402,Pieter van der Does,2.2,Netherlands,payments software,Technology
+1403,Riaz Valani,2.2,United States,e-cigarettes,Finance & Investments
+1404,Torsten Toeller,2.2,Germany,pet food,Fashion & Retail
+1405,Arvind Tiku,2.2,India,"oil & gas, investments",Energy
+1406,Tian Ming,2.2,China,measuring instruments,Technology
+1407,Jeffrey Talpins,2.2,United States,hedge fund,Finance & Investments
+1408,Alexander Svetakov,2.2,Russia,real estate,Finance & Investments
+1409,S.D. Shibulal,2.2,India,software services,Technology
+1410,Filiz Sahenk,2.2,Turkey,diversified,Diversified
+1411,Ginia Rinehart,2.2,Australia,mining,Metals & Mining
+1412,Bianca Rinehart,2.2,Australia,mining,Metals & Mining
+1413,Jonathan Nelson,2.2,United States,private equity,Finance & Investments
+1414,Mu Rongjun,2.2,China,e-commerce,Technology
+1415,Vincent McMahon,2.2,United States,entertainment,Sports
+1416,Craig McCaw,2.2,United States,telecom,Telecom
+1417,Howard Marks,2.2,United States,private equity,Finance & Investments
+1418,Daniel Lubetzky,2.2,United States,snack bars,Food & Beverage
+1419,Lin Lairong,2.2,China,iron ore mining,Metals & Mining
+1420,Lin Fanlian,2.2,China,"energy, real estate",Energy
+1421,Lin Chang Su-O,2.2,Taiwan,real estate,Real Estate
+1422,Liang Xinjun,2.2,China,conglomerate,Diversified
+1423,Li Wa,2.2,Hong Kong,real estate,Real Estate
+1424,Martin Lau,2.2,Hong Kong,e-commerce,Technology
+1425,Christian Latouche,2.2,France,accounting services,Finance & Investments
+1426,Jonathan Kwok,2.2,Hong Kong,Real Estate,Real Estate
+1427,Shlomo Kramer,2.2,Israel,"software, investments",Technology
+1428,Bruce Karsh,2.2,United States,private equity,Finance & Investments
+1429,"B. Wayne Hughes, Jr.",2.2,United States,storage facilities,Real Estate
+1430,Hortensia Herrero,2.2,Spain,supermarkets,Fashion & Retail
+1431,Georg Haub,2.2,Germany,retail,Fashion & Retail
+1432,John Hancock,2.2,Australia,mining,Metals & Mining
+1433,Jeffrey Gundlach,2.2,United States,investments,Finance & Investments
+1434,Phillip Frost,2.2,United States,pharmaceuticals,Healthcare
+1435,Robert Friedland,2.2,United States,mining,Metals & Mining
+1436,Devin Finzer,2.2,United States,online marketplace,Technology
+1437,Weimin Du,2.2,China,vaccines,Healthcare
+1438,Dou Zhenggang,2.2,China,"energy, chemicals",Diversified
+1439,Yadu Hari Dalmia,2.2,India,cement,Manufacturing
+1440,Cen Junda,2.2,China,pharmaceuticals,Healthcare
+1441,Chris Britt,2.2,United States,fintech,Finance & Investments
+1442,Brett Blundy,2.2,Australia,"retail, agribusiness",Fashion & Retail
+1443,Alex Atallah,2.2,United States,online marketplace,Technology
+1444,Michael Ashcroft,2.2,United Kingdom,security,Finance & Investments
+1445,Hongfei Zhao,2.1,China,software,Technology
+1446,Clayton Zekelman,2.1,Canada,steel,Manufacturing
+1447,Steven Meng Yang,2.1,China,electronics,Technology
+1448,Xu Shugen,2.1,China,"construction, mining machinery",Manufacturing
+1449,Xiang Guangming,2.1,China,waste disposal,Manufacturing
+1450,Amy Wyss,2.1,United States,medical equipment,Healthcare
+1451,Wu Ying,2.1,China,materials,Manufacturing
+1452,Thomas Wu,2.1,Taiwan,finance,Finance & Investments
+1453,Wang Wenmo,2.1,China,sports apparel,Fashion & Retail
+1454,Wang Ren-sheng,2.1,Taiwan,retail,Fashion & Retail
+1455,Jitendra Virwani,2.1,India,real estate,Real Estate
+1456,Sunny Varkey,2.1,India,education,Service
+1457,Jayshree Ullal,2.1,United States,computer networking,Technology
+1458,Sukanto Tanoto,2.1,Indonesia,diversified,Diversified
+1459,Elizabeth Sy,2.1,Philippines,diversified,Diversified
+1460,Su Suyu,2.1,China,"utilities, real estate",Real Estate
+1461,Timothy Springer,2.1,United States,biotech,Healthcare
+1462,Song Fei,2.1,China,machinery,Manufacturing
+1463,Peter Sondakh,2.1,Indonesia,investments,Finance & Investments
+1464,Alice Schwartz,2.1,United States,biotech,Healthcare
+1465,Ren Jianhua,2.1,China,kitchen appliances,Manufacturing
+1466,Qi Xiangdong,2.1,China,software,Technology
+1467,Narendrakumar Parekh,2.1,India,adhesives,Manufacturing
+1468,Ajay Parekh,2.1,India,adhesives,Manufacturing
+1469,Clive Palmer,2.1,Australia,mining,Metals & Mining
+1470,Yuji Otsuka,2.1,Japan,"copy machines, software",Technology
+1471,David Mindus,2.1,Sweden,real estate,Real Estate
+1472,Alexander Mamut,2.1,Russia,investments,Finance & Investments
+1473,Igor Makarov,2.1,Russia,investments,Energy
+1474,Luo Yangyong,2.1,China,mining,Metals & Mining
+1475,Liu Xiucai,2.1,United States,chemicals,Manufacturing
+1476,Harald Link,2.1,Thailand,diversified,Diversified
+1477,Lee Hae-jin,2.1,South Korea,Internet,Technology
+1478,Lau Cho Kun,2.1,Malaysia,"palm oil, property",Diversified
+1479,Lai Shixian,2.1,China,sports apparel,Fashion & Retail
+1480,Kwek Leng Kee,2.1,Singapore,diversified,Diversified
+1481,Eiichi Kuriwada,2.1,Japan,package delivery,Logistics
+1482,Thomas James,2.1,United States,finance,Finance & Investments
+1483,Hou Juncheng,2.1,China,cosmetics,Healthcare
+1484,Reid Hoffman,2.1,United States,LinkedIn,Technology
+1485,Gerry Harvey,2.1,Australia,retail,Fashion & Retail
+1486,Shmuel Harlap,2.1,Israel,automotive,Automotive
+1487,Bahaa Hariri,2.1,Lebanon,"real estate, investments",Real Estate
+1488,David Hains,2.1,Australia,Investments,Finance & Investments
+1489,Harsh Goenka,2.1,India,diversified,Diversified
+1490,Dennis Gillings,2.1,United Kingdom,clinical trials,Healthcare
+1491,Gordon Getty,2.1,United States,Getty Oil,Energy
+1492,Gary Friedman,2.1,United States,Furniture retail,Fashion & Retail
+1493,Lindsay Fox,2.1,Australia,"logistics, real estate",Logistics
+1494,Fang Xiaoliang,2.1,China,biotech,Healthcare
+1495,Bob Ell,2.1,Australia,real estate,Real Estate
+1496,John Elkann,2.1,Italy,"FIAT, investments",Finance & Investments
+1497,Fred Ehrsam,2.1,United States,cryptocurrency exchange,Finance & Investments
+1498,Dermot Desmond,2.1,Ireland,finance,Finance & Investments
+1499,Ryan Cohen,2.1,Canada,investments,Finance & Investments
+1500,Bruce Cheng,2.1,Taiwan,electronics,Technology
+1501,Chen Xuehua,2.1,China,Minerals processing,Metals & Mining
+1502,Huxiong Chen,2.1,China,stationery,Manufacturing
+1503,Huwen Chen,2.1,China,stationery,Manufacturing
+1504,Ron Burkle,2.1,United States,"supermarkets, investments",Finance & Investments
+1505,Jim Breyer,2.1,United States,venture capital,Technology
+1506,Alberto Bombassei,2.1,Italy,automotive brakes,Automotive
+1507,Lee Bass,2.1,United States,"oil, investments",Energy
+1508,Tatyana Bakalchuk,2.1,Russia,ecommerce,Fashion & Retail
+1509,Masaaki Arai,2.1,Japan,home sales,Real Estate
+1510,Faisal Bin Qassim Al Thani,2.1,Qatar,"hotels, diversified",Diversified
+1511,Mohamed Al Fayed,2.1,Egypt,"retail, investments",Fashion & Retail
+1512,Bill and Jean Adderley,2.1,United Kingdom,home furnishings,Fashion & Retail
+1513,Yuan Liping,2,Canada,pharmaceuticals,Healthcare
+1514,Michael Ying,2,Hong Kong,retail,Fashion & Retail
+1515,Yan Zhi,2,China,real estate,Real Estate
+1516,Xu Zhihan,2,China,electronics,Technology
+1517,Zhongyi Wu,2,China,electronics,Technology
+1518,Evan Williams,2,United States,Twitter,Technology
+1519,Kanye West,2,United States,"music, sneakers",Fashion & Retail
+1520,Wenbiao Wang,2,China,"natural gas, fertilizers",Manufacturing
+1521,Shuifu Wang,2,China,Manufacturing,Manufacturing
+1522,Wang Jianguo,2,China,retail,Fashion & Retail
+1523,Todd Wagner,2,United States,online media,Media & Entertainment
+1524,Wichai Thongtang,2,Thailand,investments,Finance & Investments
+1525,Sylvia Stroeher,2,Germany,cosmetics,Fashion & Retail
+1526,Alexander Skorobogatko,2,Russia,"real estate, airport",Logistics
+1527,Thaksin Shinawatra,2,Thailand,investments,Finance & Investments
+1528,Shi Wen-long,2,Taiwan,plastics,Manufacturing
+1529,Shen Xiqiang,2,China,chemical,Energy
+1530,Genhuo Shao,2,China,agribusiness,Food & Beverage
+1531,Maria-Elisabeth Schaeffler-Thumann,2,Germany,auto parts,Automotive
+1532,Vinod Saraf,2,India,chemicals,Manufacturing
+1533,Phil Ruffin,2,United States,"casinos, real estate",Diversified
+1534,Ruan Shuilong,2,China,chemicals,Manufacturing
+1535,"Joe Rogers, Jr.",2,United States,Waffle House,Food & Beverage
+1536,P.V. Ramprasad Reddy,2,India,pharmaceuticals,Healthcare
+1537,Linda Pritzker,2,United States,"hotels, investments",Service
+1538,Jennifer Pritzker,2,United States,"hotels, investments",Finance & Investments
+1539,Florentino Perez,2,Spain,construction,Construction & Engineering
+1540,David Nahmad,2,Monaco,art collection,Fashion & Retail
+1541,Robert Miller,2,United Kingdom,retail,Fashion & Retail
+1542,Jim McKelvey,2,United States,mobile payments,Technology
+1543,Roberto Irineu Marinho,2,Brazil,media,Media & Entertainment
+1544,Jose Roberto Marinho,2,Brazil,media,Media & Entertainment
+1545,Joao Roberto Marinho,2,Brazil,media,Media & Entertainment
+1546,Lim Kok Thay,2,Malaysia,casinos,Gambling & Casinos
+1547,Xuhui Li,2,China,soy sauce,Food & Beverage
+1548,Michael Lee-Chin,2,Canada,mutual funds,Finance & Investments
+1549,Thomas Lee,2,United States,private equity,Finance & Investments
+1550,Henry Laufer,2,United States,hedge funds,Finance & Investments
+1551,Josh Kushner,2,United States,venture capital,Finance & Investments
+1552,Egor Kulkov,2,Russia,pharmaceuticals,Healthcare
+1553,Kuan Kam Hon,2,Malaysia,rubber gloves,Manufacturing
+1554,Vyacheslav Kim,2,Kazakhstan,fintech,Finance & Investments
+1555,Kim Chang-soo,2,South Korea,apparel,Fashion & Retail
+1556,Ji Qi,2,China,"hotels, motels",Real Estate
+1557,Orion Hindawi,2,United States,software,Technology
+1558,Jay Hennick,2,Canada,real estate finance,Finance & Investments
+1559,Fu Mingkang,2,China,manufacturing,Manufacturing
+1560,Maria Franca Fissolo,2,Italy,"Nutella, chocolates",Food & Beverage
+1561,Robert Duggan,2,United States,pharmaceuticals,Healthcare
+1562,Thomas Duff,2,United States,"tires, diversified",Diversified
+1563,James Duff,2,United States,"tires, diversified",Diversified
+1564,Glenn Dubin,2,United States,hedge funds,Finance & Investments
+1565,Kiril Domuschiev,2,Bulgaria,"animal health, investments",Diversified
+1566,Georgi Domuschiev,2,Bulgaria,"animal health, investments",Diversified
+1567,Brunello Cucinelli,2,Italy,fashion,Fashion & Retail
+1568,Tim Cook,2,United States,Apple,Technology
+1569,Daniel Chiu,2,Hong Kong,oil & gas,Energy
+1570,Herb Chambers,2,United States,car dealerships,Automotive
+1571,Cao Jianwei,2,China,semiconductors,Manufacturing
+1572,Ryan Breslow,2,United States,e-commerce software,Technology
+1573,Julio Bozano,2,Brazil,banking,Finance & Investments
+1574,Guilherme Benchimol,2,Brazil,financial services,Finance & Investments
+1575,Ramon Ang,2,Philippines,diversified,Food & Beverage
+1576,Andrey Andreev,2,United Kingdom,online dating,Technology
+1577,Aziz Akhannouch,2,Morocco,"petroleum, diversified",Diversified
+1578,S. Daniel Abraham,2,United States,Slim-Fast,Food & Beverage
+1579,David Zalik,1.9,United States,financial technology,Technology
+1580,Yuan Fugen,1.9,China,metal processing,Manufacturing
+1581,Xue Xiangdong,1.9,China,software,Technology
+1582,Wei Yin-Heng,1.9,Taiwan,"food, beverages",Food & Beverage
+1583,Wang Xiaoshen,1.9,China,lithium,Manufacturing
+1584,Wang Chou-hsiong,1.9,Taiwan,footwear,Manufacturing
+1585,Wang Chaobin,1.9,China,real estate,Real Estate
+1586,Wang Changtian,1.9,China,"TV, movie production",Media & Entertainment
+1587,Georg von Opel,1.9,Switzerland,"real estate, investments",Finance & Investments
+1588,Martin Viessmann,1.9,Germany,heating and cooling equipment,Manufacturing
+1589,Alain Taravella,1.9,France,real estate development,Real Estate
+1590,Sze Man Bok,1.9,China,hygiene products,Manufacturing
+1591,Djoko Susanto,1.9,Indonesia,supermarkets,Fashion & Retail
+1592,Dilip Surana,1.9,India,pharmaceuticals,Healthcare
+1593,Anand Surana,1.9,India,pharmaceuticals,Healthcare
+1594,Sun Hongjun,1.9,China,semiconductors,Technology
+1595,Shi Yifeng,1.9,China,medical cosmetics,Healthcare
+1596,Dwight Schar,1.9,United States,"homebuilding, NFL team",Construction & Engineering
+1597,Larry Robbins,1.9,United States,hedge funds,Finance & Investments
+1598,Jinxing Qi,1.9,China,real estate,Real Estate
+1599,Alexander Ponomarenko,1.9,Russia,"real estate, airport",Logistics
+1600,Victor Pinchuk,1.9,Ukraine,"steel pipes, diversified",Metals & Mining
+1601,Benjamin Zhengmin Pan,1.9,China,electronics,Technology
+1602,Gretel Packer,1.9,Australia,casinos,Media & Entertainment
+1603,Nihat Ozdemir,1.9,Turkey,diversified,Diversified
+1604,Oei Hong Leong,1.9,Singapore,investments,Finance & Investments
+1605,Nguyen Dang Quang,1.9,Vietnam,"consumer products, banking",Food & Beverage
+1606,Alexander Nesis,1.9,Russia,"metals, banking, fertilizers",Finance & Investments
+1607,Pedro Moreira Salles,1.9,Brazil,"banking, minerals",Diversified
+1608,Romano Minozzi,1.9,Italy,"utilities, diversified",Diversified
+1609,Miao Shouliang,1.9,China,real estate,Real Estate
+1610,Katarina Martinson,1.9,Sweden,investments,Diversified
+1611,Yusaku Maezawa,1.9,Japan,online retail,Technology
+1612,Melissa Ma,1.9,China,Internet search,Technology
+1613,Mikhail Lomtadze,1.9,Georgia,fintech,Finance & Investments
+1614,Lin Dingqiang,1.9,Hong Kong,real estate,Real Estate
+1615,David Lichtenstein,1.9,United States,real estate,Real Estate
+1616,Lei Jufang,1.9,China,pharmaceuticals,Healthcare
+1617,Thomas Kwok,1.9,Hong Kong,real estate,Real Estate
+1618,Andrei Kozitsyn,1.9,Russia,metals,Metals & Mining
+1619,Kim Hyoung-nyon,1.9,South Korea,fintech,Finance & Investments
+1620,Kim Dae-il,1.9,South Korea,mobile gaming,Technology
+1621,Keeree Kanjanapas,1.9,Thailand,transportation,Real Estate
+1622,Willis Johnson,1.9,United States,damaged cars,Automotive
+1623,Huang Qiaoling,1.9,China,amusement parks,Media & Entertainment
+1624,Hoi Kin Hong,1.9,Macau,real estate,Real Estate
+1625,Roberto Herna&#769;ndez Ramirez,1.9,Mexico,"banking, investments",Finance & Investments
+1626,He Zhenggang,1.9,China,chemicals,Manufacturing
+1627,Reinold Geiger,1.9,Austria,beauty products,Fashion & Retail
+1628,Mario Gabelli,1.9,United States,money management,Finance & Investments
+1629,Fu Guangming,1.9,China,poultry,Food & Beverage
+1630,Francois Feuillet,1.9,France,"motorhomes, RVs",Automotive
+1631,James Dinan,1.9,United States,hedge funds,Finance & Investments
+1632,D. Leopoldo Del Pino,1.9,Spain,construction,Construction & Engineering
+1633,Jose Luis Cutrale,1.9,Brazil,orange juice,Food & Beverage
+1634,Fernando Chico Pardo,1.9,Mexico,airport management,Service
+1635,Chen Kaichen,1.9,China,household chemicals,Manufacturing
+1636,Alejandro Bulgheroni,1.9,Argentina,oil & gas,Energy
+1637,Nicola Bulgari,1.9,Italy,luxury goods,Fashion & Retail
+1638,John Bloor,1.9,United Kingdom,"real estate, manufacturing",Diversified
+1639,Kiki Barki,1.9,Indonesia,coal,Energy
+1640,Acharya Balkrishna,1.9,India,consumer goods,Food & Beverage
+1641,Bai Baokun,1.9,China,hardware,Manufacturing
+1642,Sezai Bacaksiz,1.9,Turkey,diversified,Diversified
+1643,Joy Alukkas,1.9,India,jewelry,Fashion & Retail
+1644,Anu Aga,1.9,India,engineering,Construction & Engineering
+1645,Zhang Xuexin,1.8,China,aluminum,Metals & Mining
+1646,Zhang Chuanwei,1.8,China,machinery,Manufacturing
+1647,Yang Xuegang,1.8,China,coking,Manufacturing
+1648,Xu Xudong,1.8,China,auto parts,Automotive
+1649,Xu Shijun,1.8,China,manufacturing,Manufacturing
+1650,Elaine Wynn,1.8,United States,"casinos, hotels",Gambling & Casinos
+1651,Wu Yulan,1.8,China,pharmaceuticals,Healthcare
+1652,Wu Lanlan,1.8,China,packaging,Manufacturing
+1653,Charlotte Colket Weber,1.8,United States,Campbell Soup,Food & Beverage
+1654,Wang Zhenghua,1.8,China,budget airline,Service
+1655,Torbjorn Tornqvist,1.8,Sweden,oil trading,Energy
+1656,Robert Toennies,1.8,Germany,meat processing,Food & Beverage
+1657,Yuequn Tao,1.8,China,Contact Lens,Fashion & Retail
+1658,Henry Swieca,1.8,United States,hedge funds,Finance & Investments
+1659,Frank Slootman,1.8,United States,software,Technology
+1660,Rajju Shroff,1.8,India,agrochemicals,Manufacturing
+1661,Mochtar Riady,1.8,Indonesia,diversified,Diversified
+1662,Jerry Reinsdorf,1.8,United States,sports teams,Sports
+1663,Krit Ratanarak,1.8,Thailand,"media, real estate",Media & Entertainment
+1664,G. Rajendran,1.8,India,jewellery,Fashion & Retail
+1665,Phillip T. (Terry) Ragon,1.8,United States,health IT,Technology
+1666,Qu Miranda,1.8,China,e-commerce,Fashion & Retail
+1667,Pierre Karl Péladeau,1.8,Canada,media,Media & Entertainment
+1668,David Paul,1.8,United States,medical devices,Healthcare
+1669,Mrudula Parekh,1.8,India,adhesives,Manufacturing
+1670,Liora Ofer,1.8,Israel,investments,Finance & Investments
+1671,Ni Zugen,1.8,China,appliances,Manufacturing
+1672,Walther Moreira Salles Junior,1.8,Brazil,"banking, minerals",Finance & Investments
+1673,Joao Moreira Salles,1.8,Brazil,"banking, minerals",Diversified
+1674,Fernando Roberto Moreira Salles,1.8,Brazil,"banking, minerals",Diversified
+1675,Robert G. Miller,1.8,Canada,electronics components,Technology
+1676,Gary Michelson,1.8,United States,medical patents,Healthcare
+1677,Yves-Loic Martin,1.8,France,laboratory services,Healthcare
+1678,George Marcus,1.8,United States,real estate,Real Estate
+1679,Charlwin Mao,1.8,China,e-commerce,Fashion & Retail
+1680,Bill Malhotra,1.8,Canada,real estate,Real Estate
+1681,Liu Zhongtian,1.8,China,aluminum products,Manufacturing
+1682,Wolfgang Leitner,1.8,Austria,engineering,Construction & Engineering
+1683,Nicola Leibinger-Kammueller,1.8,Germany,manufacturing,Manufacturing
+1684,Regine Leibinger,1.8,Germany,machine tools,Manufacturing
+1685,Peter Leibinger,1.8,Germany,machine tools,Manufacturing
+1686,Michiel Le Roux,1.8,South Africa,banking,Finance & Investments
+1687,Marc Lasry,1.8,United States,hedge funds,Finance & Investments
+1688,Edward Lampert,1.8,United States,Sears,Finance & Investments
+1689,Dominika Kulczyk,1.8,Poland,diversified,Finance & Investments
+1690,Kim Kardashian,1.8,United States,"cosmetics, reality TV",Fashion & Retail
+1691,George Joseph,1.8,United States,insurance,Finance & Investments
+1692,Mark & Robyn Jones,1.8,United States,insurance,Finance & Investments
+1693,Stephen Jarislowsky,1.8,Canada,money management,Finance & Investments
+1694,Hal Jackman,1.8,Canada,"insurance, investments",Finance & Investments
+1695,Hui Lin Chit,1.8,China,hygiene products,Manufacturing
+1696,Stanley Hubbard,1.8,United States,DirecTV,Media & Entertainment
+1697,Huang Min,1.8,China,machinery,Manufacturing
+1698,Chengzhong Hu,1.8,China,manufacturing,Manufacturing
+1699,David Hindawi,1.8,United States,software,Technology
+1700,Brian Higgins,1.8,United States,hedge funds,Finance & Investments
+1701,Surjit Kumar Gupta,1.8,India,electrical equipment,Manufacturing
+1702,Alexandre Grendene Bartelle,1.8,Brazil,shoes,Fashion & Retail
+1703,Christopher Goldsbury,1.8,United States,salsa,Food & Beverage
+1704,Giammaria Giuliani,1.8,Switzerland,pharmaceuticals,Healthcare
+1705,Ali Ghodsi,1.8,Sweden,data analytics,Technology
+1706,Rahul Gautam,1.8,India,mattresses,Fashion & Retail
+1707,Gan Zhongru,1.8,China,pharmaceuticals,Healthcare
+1708,Yasuhiro Fukushima,1.8,Japan,video games,Media & Entertainment
+1709,James France,1.8,United States,"Nascar, racing",Sports
+1710,Paul Foster,1.8,United States,oil refining,Energy
+1711,Philip Fayer,1.8,Canada,online payments,Finance & Investments
+1712,Ibrahim Erdemoglu,1.8,Turkey,carpet,Manufacturing
+1713,Alfredo Egydio Arruda Villela Filho,1.8,Brazil,banking,Finance & Investments
+1714,John de Mol,1.8,Netherlands,TV programs,Media & Entertainment
+1715,Tench Coxe,1.8,United States,venture capital,Finance & Investments
+1716,Mark Coombs,1.8,United Kingdom,finance,Finance & Investments
+1717,Chi Yufeng,1.8,China,software,Technology
+1718,Chen Xueli,1.8,China,pharmaceuticals,Healthcare
+1719,Liying Chen,1.8,China,package delivery,Logistics
+1720,Gang Chen,1.8,China,solar energy,Energy
+1721,Chang Kuo-Ming,1.8,Taiwan,Transportation,Logistics
+1722,Chang Byung-gyu,1.8,South Korea,online games,Technology
+1723,O. Francis Biondi,1.8,United States,hedge funds,Finance & Investments
+1724,Bang Jun-hyuk,1.8,South Korea,online gaming,Media & Entertainment
+1725,Nigel Austin,1.8,Australia,retail,Fashion & Retail
+1726,Roberto Angelini Rossi,1.8,Chile,"forestry, mining",Diversified
+1727,Igor Altushkin,1.8,Russia,metals,Metals & Mining
+1728,Leslie Alexander,1.8,United States,sports team,Sports
+1729,Anita Zucker,1.7,United States,chemicals,Manufacturing
+1730,Zhu Zhaojiang,1.7,China,Smartphones,Manufacturing
+1731,Zhu Yiming,1.7,China,semiconductors,Technology
+1732,Zhou Zongwen,1.7,China,jewelry,Fashion & Retail
+1733,Zhong Peifeng,1.7,United States,semiconductor,Telecom
+1734,Zheng Hong,1.7,China,electronics,Technology
+1735,Yubai Zhang,1.7,China,wine,Food & Beverage
+1736,Zhang Jingzhang,1.7,China,precision machinery,Manufacturing
+1737,Zeng Kaitian,1.7,China,online games,Technology
+1738,Alan Zekelman,1.7,Canada,steel,Manufacturing
+1739,Yu Lili,1.7,China,electronic components,Manufacturing
+1740,Yi Dasheng,1.7,China,conglomerate,Diversified
+1741,Vladimir Yevtushenkov,1.7,Russia,"telecom, investments",Telecom
+1742,Yao Kuizhang,1.7,China,beverages,Food & Beverage
+1743,Wu Xiangdong,1.7,China,consumer,Food & Beverage
+1744,Gordon Wu,1.7,Hong Kong,real estate,Real Estate
+1745,Ian Wood,1.7,United Kingdom,energy services,Energy
+1746,Stephen Winn,1.7,United States,real estate services,Real Estate
+1747,Lars Wingefors,1.7,Sweden,video games,Media & Entertainment
+1748,Wang Yanqing,1.7,China,carbon fiber products,Manufacturing
+1749,Wang Mingwang,1.7,China,electronics components,Manufacturing
+1750,Patrizio Vinciarelli,1.7,United States,electronic components,Technology
+1751,Radha Vembu,1.7,India,business software,Technology
+1752,Jan Van Geet,1.7,Belgium,real estate developer,Real Estate
+1753,Byron Trott,1.7,United States,investments,Finance & Investments
+1754,Vonnarat Tangkaravakoon,1.7,Thailand,"wire & cables, paints",Manufacturing
+1755,Sun Weijie,1.7,China,oilfield equipment,Manufacturing
+1756,Edward Stack,1.7,United States,Dick's Sporting Goods,Fashion & Retail
+1757,Basudeo Singh,1.7,India,pharmaceuticals,Healthcare
+1758,Renate Sick-Glaser,1.7,Germany,sensor technology,Technology
+1759,Qinxiang Shao,1.7,China,diversified,Manufacturing
+1760,Shang Xiaobo,1.7,China,Manufacturing,Manufacturing
+1761,Dieter Schnabel,1.7,Germany,chemicals,Manufacturing
+1762,Arkady Rotenberg,1.7,Russia,"construction, pipes, banking",Construction & Engineering
+1763,Rihanna,1.7,Barbados,"music, cosmetics",Fashion & Retail
+1764,M.Satyanarayana Reddy,1.7,India,pharmaceuticals,Healthcare
+1765,Marina Prada,1.7,Italy,luxury goods,Fashion & Retail
+1766,Alberto Prada,1.7,Italy,luxury goods,Fashion & Retail
+1767,Jorge Perez,1.7,United States,real estate,Real Estate
+1768,Nelson Peltz,1.7,United States,investments,Finance & Investments
+1769,Alberto Palatchi,1.7,Spain,wedding dresses,Fashion & Retail
+1770,Mario Moretti Polegato,1.7,Italy,shoes,Fashion & Retail
+1771,Deepak Mehta,1.7,India,chemicals,Manufacturing
+1772,Billy Joe (Red) McCombs,1.7,United States,"real estate, oil, cars, sports",Diversified
+1773,Bruce Mathieson,1.7,Australia,hotels,Food & Beverage
+1774,Anand Mahindra,1.7,India,diversified,Diversified
+1775,Lu Di,1.7,China,drones,Technology
+1776,Louise Lindh,1.7,Sweden,investments,Diversified
+1777,Jimmy John Liautaud,1.7,United States,sandwich chain,Food & Beverage
+1778,Li Zhigang,1.7,China,machinery,Manufacturing
+1779,Li Weiwei,1.7,China,online games,Technology
+1780,Li Jianli,1.7,China,lithium-ion battery cap,Manufacturing
+1781,Li Haiyan,1.7,China,restaurants,Food & Beverage
+1782,James Leininger,1.7,United States,medical products,Healthcare
+1783,Lee Joong-keun,1.7,South Korea,"construction, real estate",Construction & Engineering
+1784,Anthony Langley,1.7,United Kingdom,manufacturing,Diversified
+1785,Koo Kwang-mo,1.7,South Korea,LG,Diversified
+1786,Kim Taek-jin,1.7,South Korea,online games,Media & Entertainment
+1787,Dmitry Kamenshchik,1.7,Russia,airport,Service
+1788,Michael Jordan,1.7,United States,"Charlotte Hornets, endorsements",Sports
+1789,Tianjiang Jia,1.7,China,non-ferrous metals,Metals & Mining
+1790,Huh Jae-myung,1.7,South Korea,electric components,Manufacturing
+1791,William Heinecke,1.7,Thailand,hotels,Real Estate
+1792,He Zhaoxi,1.7,China,software,Technology
+1793,G. Gnanalingam,1.7,Malaysia,ports,Logistics
+1794,Rolf Gerling,1.7,Germany,insurance,Finance & Investments
+1795,Donald Foss,1.7,United States,auto loans,Automotive
+1796,Keith Dunleavy,1.7,United States,health IT,Healthcare
+1797,Dong Jinggui,1.7,China,electric scooters,Automotive
+1798,Oleg Deripaska,1.7,Russia,"aluminum, utilities",Metals & Mining
+1799,Norbert Dentressangle,1.7,France,"transport, logistics",Logistics
+1800,Dulce Pugliese de Godoy Bueno,1.7,Brazil,"hospitals, health care",Healthcare
+1801,Sol Daurella,1.7,Spain,Coca-Cola bottler,Food & Beverage
+1802,Ivan Chrenko,1.7,Slovakia,real estate,Real Estate
+1803,Phongthep Chiaravanont,1.7,Thailand,diversified,Diversified
+1804,Manas Chiaravanond,1.7,Thailand,diversified,Diversified
+1805,Chen Yung-tai,1.7,Taiwan,real estate,Real Estate
+1806,Cai Mingtong,1.7,China,electronic components,Technology
+1807,Saket Burman,1.7,United Kingdom,consumer goods,Food & Beverage
+1808,Josef Boquoi,1.7,Germany,frozen foods,Food & Beverage
+1809,David Booth,1.7,United States,mutual funds,Finance & Investments
+1810,Sanjit Biswas,1.7,United States,sensor systems,Technology
+1811,Christian Birkenstock,1.7,Germany,shoes,Fashion & Retail
+1812,Alex Birkenstock,1.7,Germany,shoes,Fashion & Retail
+1813,Zadik Bino,1.7,Israel,"banking, oil",Diversified
+1814,John Bicket,1.7,United States,sensor systems,Technology
+1815,Marc Andreessen,1.7,United States,venture capital investing,Finance & Investments
+1816,Farkhad Akhmedov,1.7,Russia,investments,Energy
+1817,Noubar Afeyan,1.7,United States,biotech,Healthcare
+1818,Zhong Sheng Jian,1.6,Singapore,real estate,Real Estate
+1819,Zheng Jianjiang,1.6,China,electrical equipment,Manufacturing
+1820,Zhang Keqiang,1.6,China,real estate,Real Estate
+1821,Zhang Jian,1.6,China,"electric bikes, scooters",Manufacturing
+1822,Matei Zaharia,1.6,Romania,data analytics,Technology
+1823,Yu Peidi,1.6,Hong Kong,real estate,Real Estate
+1824,Tingdong Yang,1.6,China,brewery,Food & Beverage
+1825,Xu Yuejuan,1.6,China,Petro Fibre,Manufacturing
+1826,Xu Guozhong,1.6,China,Motors,Manufacturing
+1827,Kie Chie Wong,1.6,Malaysia,investments,Metals & Mining
+1828,Tom Werner,1.6,United States,sports teams,Sports
+1829,Wei Ying-Chiao,1.6,Taiwan,"food, beverages",Food & Beverage
+1830,Wei Yin-Chun,1.6,Taiwan,"food, beverages",Food & Beverage
+1831,Wei Ing-Chou,1.6,Taiwan,"food, beverages",Food & Beverage
+1832,Scott Watterson,1.6,United States,fitness equipment,Technology
+1833,Tung Ching Sai,1.6,China,manufacturing,Manufacturing
+1834,Ching Bor Tung,1.6,China,manufacturing,Manufacturing
+1835,Tseng Sing-ai,1.6,Taiwan,petrochemicals,Manufacturing
+1836,Tran Ba Duong,1.6,Vietnam,automotive,Automotive
+1837,Clemens Toennies,1.6,Germany,meat processing,Food & Beverage
+1838,Ion Tiriac,1.6,Romania,"banking, insurance",Finance & Investments
+1839,Carl Thoma,1.6,United States,investments,Finance & Investments
+1840,David Teoh,1.6,Australia,telecom,Telecom
+1841,Tan Yu Yeh,1.6,Malaysia,retail,Fashion & Retail
+1842,Tan Lili,1.6,China,feed,Food & Beverage
+1843,Bambang Sutantio,1.6,Indonesia,dairy & consumer products,Food & Beverage
+1844,Ion Stoica,1.6,Romania,data analytics,Technology
+1845,Peter Sperling,1.6,United States,education,Service
+1846,Ryan Smith,1.6,United States,cloud computing,Technology
+1847,Evgeny (Eugene) Shvidler,1.6,United States,"oil & gas, investments",Energy
+1848,Keiichi Shibahara,1.6,Japan,healthcare,Healthcare
+1849,Niraj Shah,1.6,United States,online retail,Technology
+1850,Sathien Setthasit,1.6,Thailand,energy drinks,Food & Beverage
+1851,Gerald Schwartz,1.6,Canada,finance,Finance & Investments
+1852,Michael Saylor,1.6,United States,cryptocurrency,Technology
+1853,Ivan Savvidis,1.6,Russia,agribusiness,Diversified
+1854,Paul Saville,1.6,United States,homebuilder,Real Estate
+1855,Andres Santo Domingo,1.6,United States,beer,Food & Beverage
+1856,Sheryl Sandberg,1.6,United States,Facebook,Technology
+1857,George Sakellaris,1.6,United States,energy services,Energy
+1858,Austin Russell,1.6,United States,sensors,Automotive
+1859,Brian Roberts,1.6,United States,Comcast,Media & Entertainment
+1860,Jinsheng Ren,1.6,China,pharmaceutical,Healthcare
+1861,Qian Ying,1.6,China,pig breeding,Food & Beverage
+1862,Candido Pinheiro Koren de Lima Junior,1.6,Brazil,"hospitals, health insurance",Healthcare
+1863,Jorge Pinheiro Koren de Lima,1.6,Brazil,"hospitals, health insurance",Healthcare
+1864,Tomas Olivo Lopez,1.6,Spain,shopping centers,Real Estate
+1865,Kazuo Okada,1.6,Japan,casinos,Gambling & Casinos
+1866,Terence (Terry) Matthews,1.6,Canada,telecom,Telecom
+1867,William MacMillan,1.6,United States,Cargill,Food & Beverage
+1868,Martha MacMillan,1.6,United States,Cargill,Food & Beverage
+1869,John MacMillan,1.6,United States,Cargill,Food & Beverage
+1870,Duncan MacMillan,1.6,United States,Bloomberg LP,Finance & Investments
+1871,"Cargill MacMillan, III.",1.6,United States,Cargill,Food & Beverage
+1872,Lv Jianming,1.6,Hong Kong,medical equipment,Healthcare
+1873,Lu Zongjun,1.6,China,logistics,Logistics
+1874,Catherine Lozick,1.6,United States,valve manufacturing,Manufacturing
+1875,Brandt Louie,1.6,Canada,drugstores,Food & Beverage
+1876,Vincent Lo,1.6,Hong Kong,real estate,Real Estate
+1877,Liu Ming Chung,1.6,Brazil,paper,Manufacturing
+1878,Liu Aisen,1.6,China,building materials,Construction & Engineering
+1879,Lim Wee Chai,1.6,Malaysia,rubber gloves,Manufacturing
+1880,Li Yongqing,1.6,China,Petro Firbe,Manufacturing
+1881,Li Sze Lim,1.6,Hong Kong,real estate,Real Estate
+1882,Li Rucheng,1.6,China,apparel,Fashion & Retail
+1883,Li Jiaquan,1.6,China,chemicals,Manufacturing
+1884,Li Guoqing,1.6,China,Petro Fibre,Manufacturing
+1885,Li Denghai,1.6,China,seed production,Food & Beverage
+1886,David Xueling Li,1.6,China,live streaming service,Technology
+1887,Theodore Leonsis,1.6,United States,sports teams,Sports
+1888,Robert Langer,1.6,United States,biotech,Healthcare
+1889,Arvind Lal,1.6,India,medical diagnostics,Healthcare
+1890,Kagemasa Kozuki,1.6,Japan,video games,Technology
+1891,William Koch,1.6,United States,"oil, investments",Energy
+1892,Jim Koch,1.6,United States,beer,Food & Beverage
+1893,Randal J. Kirk,1.6,United States,pharmaceuticals,Healthcare
+1894,Richard Kayne,1.6,United States,investments,Finance & Investments
+1895,Sunjay Kapur,1.6,United States,auto parts,Automotive
+1896,Jin Lei,1.6,China,medical equipment,Healthcare
+1897,Anurang Jain,1.6,India,auto parts,Manufacturing
+1898,Jared Isaacman,1.6,United States,payment processing,Technology
+1899,Archie Hwang,1.6,Taiwan,semiconductors,Technology
+1900,Hu Kunhui,1.6,China,biotech,Healthcare
+1901,Asok Kumar Hiranandani,1.6,Singapore,real estate,Real Estate
+1902,Ilkka Herlin,1.6,Finland,"elevators, escalators",Manufacturing
+1903,Lutz Mario Helmig,1.6,Germany,hospitals,Healthcare
+1904,Patrick Hanrahan,1.6,United States,software,Technology
+1905,Sue Gross,1.6,United States,investments,Finance & Investments
+1906,Bill Gross,1.6,United States,investments,Finance & Investments
+1907,Sergei Gordeev,1.6,Russia,real estate,Real Estate
+1908,Lance Gokongwei,1.6,Philippines,diversified,Diversified
+1909,Sam Goi,1.6,Singapore,frozen foods,Food & Beverage
+1910,Sebastian Glaser,1.6,Germany,sensor technology,Technology
+1911,Philippe Ginestet,1.6,France,retail stores,Fashion & Retail
+1912,Gao Yunfeng,1.6,China,industrial lasers,Manufacturing
+1913,Gary Fegel,1.6,Switzerland,"commodities, investments",Metals & Mining
+1914,Jamie Dimon,1.6,United States,banking,Finance & Investments
+1915,Diao Zhizhong,1.6,China,software,Technology
+1916,Ana Lucia de Mattos Barretto Villela,1.6,Brazil,banking,Finance & Investments
+1917,Robert Clark,1.6,United States,construction,Construction & Engineering
+1918,Chen Tianshi,1.6,China,semiconductors,Technology
+1919,Chen Shibin,1.6,China,quartz products,Manufacturing
+1920,Amit Burman,1.6,India,consumer goods,Food & Beverage
+1921,Shyam Bhartia,1.6,India,"pharmaceuticals, food",Healthcare
+1922,Hari Bhartia,1.6,India,diversified,Diversified
+1923,Louis Bacon,1.6,United States,hedge funds,Finance & Investments
+1924,Clifford Asness,1.6,United States,money management,Finance & Investments
+1925,Semahat Sevim Arsel,1.6,Turkey,diversified,Diversified
+1926,Mori Arkin,1.6,Israel,pharmaceuticals,Healthcare
+1927,Vasily Anisimov,1.6,Russia,real estate,Metals & Mining
+1928,"Herbert Allen, Jr.",1.6,United States,investment banking,Finance & Investments
+1929,Zhou Chengjian,1.5,China,fashion retail,Fashion & Retail
+1930,Zhang Yin,1.5,China,paper manufacturing,Manufacturing
+1931,Zhang Xuansong,1.5,China,supermarkets,Fashion & Retail
+1932,Xinghai Zhang,1.5,China,machinery,Manufacturing
+1933,Justin Yuan,1.5,China,online games,Media & Entertainment
+1934,Yang Jian,1.5,China,real estate,Real Estate
+1935,Xue Jiping,1.5,China,cable,Telecom
+1936,Xu Zhenhua,1.5,China,online games,Media & Entertainment
+1937,Wanmao Xu,1.5,China,education,Service
+1938,Xiong Wu,1.5,China,software,Technology
+1939,Wu Kaiting,1.5,Hong Kong,electronics,Telecom
+1940,Myron Wentz,1.5,St. Kitts and Nevis,health products,Fashion & Retail
+1941,Wang Zelong,1.5,China,chemicals,Metals & Mining
+1942,Junjin Wang,1.5,China,airline,Service
+1943,Thomas von Koch,1.5,Sweden,asset management,Finance & Investments
+1944,Kenny Troutt,1.5,United States,telecom,Telecom
+1945,Wilma Tisch,1.5,United States,diversified,Finance & Investments
+1946,Jonathan Tisch,1.5,United States,"insurance, NFL team",Diversified
+1947,Hary Tanoesoedibjo,1.5,Indonesia,"media, real estate",Media & Entertainment
+1948,Tang Binsen,1.5,China,beverages,Food & Beverage
+1949,Kevin Systrom,1.5,United States,Instagram,Technology
+1950,Thomas Steyer,1.5,United States,hedge funds,Finance & Investments
+1951,Edwin Soeryadjaya,1.5,Indonesia,"coal, investments",Energy
+1952,Charlotte Soderstrom,1.5,Sweden,H&M,Fashion & Retail
+1953,Mikhail Shelkov,1.5,Russia,titanium,Metals & Mining
+1954,Yuri Shefler,1.5,Russia,alcohol,Food & Beverage
+1955,Amnon Shashua,1.5,Israel,automotive technology,Automotive
+1956,Antonio Luiz Seabra,1.5,Brazil,cosmetics,Fashion & Retail
+1957,Fayez Sarofim,1.5,United States,money management,Finance & Investments
+1958,Christopher Rokos,1.5,United Kingdom,hedge fund,Finance & Investments
+1959,Fernando Roig,1.5,Spain,supermarkets,Fashion & Retail
+1960,Mike Repole,1.5,United States,sports drink,Food & Beverage
+1961,G. M. Rao,1.5,India,infrastructure,Logistics
+1962,Qin Long,1.5,China,tire,Manufacturing
+1963,Michael Polsky,1.5,United States,Electric power,Energy
+1964,"Reinfried Pohl, Jr.",1.5,Germany,mutual funds,Finance & Investments
+1965,Andreas Pohl,1.5,Germany,mutual funds,Finance & Investments
+1966,Kevin Plank,1.5,United States,Under Armour,Fashion & Retail
+1967,Tom Persson,1.5,Sweden,H&M,Fashion & Retail
+1968,Markus Persson,1.5,Sweden,computer games,Media & Entertainment
+1969,Karl-Johan Persson,1.5,Sweden,H&M,Fashion & Retail
+1970,Zach Perret,1.5,United States,fintech,Finance & Investments
+1971,Dragos Paval,1.5,Romania,retail,Fashion & Retail
+1972,Niti Osathanugrah,1.5,Thailand,"energy drinks,investments",Finance & Investments
+1973,Jonathan Oringer,1.5,United States,stock photos,Technology
+1974,Kentaro Ogawa,1.5,Japan,restaurants,Food & Beverage
+1975,Tadako Nakatani,1.5,Japan,medical diagnostic equipment,Healthcare
+1976,Ezra Nahmad,1.5,Monaco,art,Finance & Investments
+1977,Robert Mouawad,1.5,Lebanon,fine jewelry,Service
+1978,Massimo Moratti,1.5,Italy,oil refinery,Energy
+1979,Greg Mondre,1.5,United States,private equity,Finance & Investments
+1980,Alan Miller,1.5,United States,healthcare services,Healthcare
+1981,Meng Qingshan,1.5,China,chemicals,Manufacturing
+1982,David McMurtry,1.5,United Kingdom,manufacturing,Manufacturing
+1983,Mao Lixiang,1.5,China,cooking appliances,Technology
+1984,Youssef Mansour,1.5,Egypt,diversified,Diversified
+1985,Rafique Malik,1.5,India,footwear,Fashion & Retail
+1986,Lu Rongfu,1.5,China,telecommunication,Telecom
+1987,Zhen Li,1.5,China,lithium batteries,Manufacturing
+1988,Li Ming,1.5,China,investments,Finance & Investments
+1989,Li Jinyang,1.5,China,mining,Metals & Mining
+1990,Manfredi Lefebvre d'Ovidio,1.5,Italy,cruises,Service
+1991,Lee Joon-ho,1.5,South Korea,online games,Technology
+1992,Manuel Lao Hernández,1.5,Spain,casinos,Gambling & Casinos
+1993,Lai Jianfa,1.5,China,express delivery,Logistics
+1994,Joe Lacob,1.5,United States,Golden State Warriors,Sports
+1995,Edward Kwok,1.5,Hong Kong,real estate,Real Estate
+1996,Christopher Kwok,1.5,Hong Kong,real estate,Real Estate
+1997,Eduard Kucera,1.5,Czech Republic,software,Technology
+1998,Hemendra Kothari,1.5,India,financial services,Finance & Investments
+1999,Kong Jian Min,1.5,China,real estate,Real Estate
+2000,Pyotr Kondrashev,1.5,Russia,investments,Manufacturing
+2001,Mustafa Rahmi Koc,1.5,Turkey,diversified,Diversified
+2002,Seth Klarman,1.5,United States,investments,Finance & Investments
+2003,Sidney Kimmel,1.5,United States,retail,Fashion & Retail
+2004,Ke Zunhong,1.5,China,pharmaceuticals,Healthcare
+2005,Ke Xiping,1.5,China,investments,Diversified
+2006,Jenny Just,1.5,United States,fintech,Finance & Investments
+2007,Conni Jonsson,1.5,Sweden,asset management,Finance & Investments
+2008,Jin Xin,1.5,China,manufacturing,Manufacturing
+2009,Lei Jin,1.5,China,pharmaceuticals,Healthcare
+2010,Peter Jackson,1.5,New Zealand,"movies, digital effects",Media & Entertainment
+2011,Justin Ishbia,1.5,United States,private equity,Finance & Investments
+2012,Matt Hulsizer,1.5,United States,fintech,Finance & Investments
+2013,Huang Rulun,1.5,China,real estate,Real Estate
+2014,Drew Houston,1.5,United States,cloud storage service,Technology
+2015,Niranjan Hiranandani,1.5,India,real estate,Real Estate
+2016,Ilona Herlin,1.5,Finland,"elevators, escalators",Manufacturing
+2017,Timothy Headington,1.5,United States,"oil & gas, investments",Energy
+2018,He Zhiping,1.5,China,investments,Finance & Investments
+2019,Kenneth Hao,1.5,United States,private equity,Finance & Investments
+2020,Torstein Hagen,1.5,Norway,cruises,Service
+2021,Wei Gu,1.5,China,consumer electronics,Manufacturing
+2022,Esther Grether,1.5,Switzerland,art collection,Fashion & Retail
+2023,Balkrishan Goenka,1.5,India,textiles,Manufacturing
+2024,Alan Gerry,1.5,United States,cable television,Media & Entertainment
+2025,Jianming Geng,1.5,China,real estate,Real Estate
+2026,Gao Yi,1.5,China,pharmaceuticals,Healthcare
+2027,Stefano Gabbana,1.5,Italy,luxury goods,Fashion & Retail
+2028,Pedro Franceschi,1.5,Brazil,fintech,Finance & Investments
+2029,Sergio Fogel,1.5,Uruguay,fintech,Finance & Investments
+2030,Feng Yuxia,1.5,China,pharmaceuticals,Healthcare
+2031,Ruben Feffer,1.5,Brazil,pulp and paper,Manufacturing
+2032,David Feffer,1.5,Brazil,pulp and paper,Manufacturing
+2033,Daniel Feffer,1.5,Brazil,pulp and paper,Manufacturing
+2034,Clement Fayat,1.5,France,construction,Construction & Engineering
+2035,John Farber,1.5,United States,chemicals,Manufacturing
+2036,Eduardo Eurnekian,1.5,Argentina,"airports, investments",Diversified
+2037,Ali Erdemoglu,1.5,Turkey,carpet,Manufacturing
+2038,Henry Engelhardt,1.5,United States,insurance,Finance & Investments
+2039,Faruk Eczacibasi,1.5,Turkey,"pharmaceuticals, diversified",Diversified
+2040,Bulent Eczacibasi,1.5,Turkey,"pharmaceuticals, diversified",Diversified
+2041,Egon Durban,1.5,United States,private equity,Finance & Investments
+2042,Henrique Dubugras,1.5,Brazil,fintech,Finance & Investments
+2043,Fritz Draexlmaier,1.5,Germany,auto parts,Automotive
+2044,Marek Dospiva,1.5,Czech Republic,investments,Finance & Investments
+2045,Domenico Dolce,1.5,Italy,luxury goods,Fashion & Retail
+2046,Mathias Doepfner,1.5,Germany,media,Media & Entertainment
+2047,Mohammed Dewji,1.5,Tanzania,diversified,Diversified
+2048,Bharat Desai,1.5,United States,IT consulting,Technology
+2049,Wenjun Dai,1.5,China,food,Food & Beverage
+2050,Eduardo Costantini,1.5,Argentina,real estate,Real Estate
+2051,Steve Conine,1.5,United States,online retail,Technology
+2052,Chung Yong-jin,1.5,South Korea,retail,Fashion & Retail
+2053,Chen Xianbao,1.5,China,food,Food & Beverage
+2054,Chen Baohua,1.5,China,pharmaceutical,Healthcare
+2055,Binod Chaudhary,1.5,Nepal,diversified,Diversified
+2056,Safra Catz,1.5,United States,software,Technology
+2057,Steve Case,1.5,United States,AOL,Technology
+2058,Marina Caprotti,1.5,Italy,supermarkets,Food & Beverage
+2059,Giuliana Caprotti,1.5,Italy,supermarkets,Food & Beverage
+2060,Ahmet Calik,1.5,Turkey,"energy, banking, construction",Diversified
+2061,Andres Bzurovski Bay,1.5,Uruguay,fintech,Finance & Investments
+2062,Paolo Bulgari,1.5,Italy,luxury goods,Fashion & Retail
+2063,Nikolai Buinov,1.5,Russia,"oil, gas",Energy
+2064,Ana Maria Brescia Cafferata,1.5,Peru,"mining, banking",Diversified
+2065,Eva Maria Braun-Luedicke,1.5,Germany,medical technology,Healthcare
+2066,Bernhard Braun-Luedicke,1.5,Germany,medical technology,Healthcare
+2067,Lesley Bamberger,1.5,Netherlands,real estate,Real Estate
+2068,Sharon Azrieli,1.5,Canada,Real estate,Real Estate
+2069,Naomi Azrieli,1.5,Canada,Real estate,Real Estate
+2070,Danna Azrieli,1.5,Israel,Real estate,Real Estate
+2071,Ziv Aviram,1.5,Israel,automotive technology,Automotive
+2072,Joachim Ante,1.5,Germany,game software,Technology
+2073,Chirayu Amin,1.5,India,pharmaceuticals,Healthcare
+2074,Hamdi Akin,1.5,Turkey,diversified,Diversified
+2075,Antti Aarnio-Wihuri,1.5,Finland,diversified,Diversified
+2076,Fredrik Österberg,1.4,Sweden,gambling products,Gambling & Casinos
+2077,Zhuo Jun,1.4,Hong Kong,printed circuit boards,Manufacturing
+2078,Gavril Yushvaev,1.4,Russia,"precious metals, real estate",Finance & Investments
+2079,George Yancopoulos,1.4,United States,pharmaceuticals,Healthcare
+2080,Yan Junxu,1.4,China,Manufacturing,Manufacturing
+2081,Xu Shaochun,1.4,China,software,Technology
+2082,Xu Bingzhong,1.4,China,bars,Food & Beverage
+2083,Swift Xie,1.4,China,drones,Technology
+2084,Wenbo Xiang,1.4,China,manufacturing,Manufacturing
+2085,Wu Xushun,1.4,China,internet,Diversified
+2086,Eugene Wu,1.4,Taiwan,finance,Finance & Investments
+2087,Wu Bo,1.4,China,machinery,Manufacturing
+2088,Drorit Wertheim,1.4,Israel,Coca Cola Israel,Food & Beverage
+2089,Wei Lidong,1.4,China,software,Technology
+2090,Werner O. Weber,1.4,Switzerland,electronic components,Manufacturing
+2091,Wang Jian,1.4,China,healthcare services,Technology
+2092,Wang Fuji,1.4,China,pharmaceuticals,Healthcare
+2093,Jens von Bahr,1.4,Sweden,gambling products,Gambling & Casinos
+2094,Vardis Vardinoyannis,1.4,Greece,oil and gas,Energy
+2095,John Van Lieshout,1.4,Australia,real estate,Real Estate
+2096,Luiza Helena Trajano,1.4,Brazil,retail chain,Fashion & Retail
+2097,Tong Jinquan,1.4,China,real estate,Real Estate
+2098,Lina Tombolato,1.4,Italy,financial services,Finance & Investments
+2099,Prachak Tangkaravakoon,1.4,Thailand,paints,Manufacturing
+2100,Denis Sverdlov,1.4,Russia,electric vehicles,Automotive
+2101,Sun Qinghuan,1.4,China,lighting,Technology
+2102,Jared Smith,1.4,United States,cloud computing,Technology
+2103,Ben Silbermann,1.4,United States,social media,Media & Entertainment
+2104,Shu Ping,1.4,Singapore,restaurants,Food & Beverage
+2105,Shao Jianxiong,1.4,China,photovoltaics,Energy
+2106,Bhadresh Shah,1.4,India,engineering,Manufacturing
+2107,Martin Selig,1.4,United States,real estate,Real Estate
+2108,Carlos Sanchez,1.4,Brazil,generic drugs,Healthcare
+2109,Subhash Runwal,1.4,India,real estate,Real Estate
+2110,Matthew Roszak,1.4,United States,cryptocurrency,Finance & Investments
+2111,Alexey Repik,1.4,Russia,pharmaceuticals,Healthcare
+2112,Mark Pincus,1.4,United States,online games,Technology
+2113,Antonio Percassi,1.4,Italy,"real estate, diversified",Diversified
+2114,Ranjan Pai,1.4,India,education,Service
+2115,Stefan Olsson,1.4,Sweden,diversified,Diversified
+2116,Simon Nixon,1.4,United Kingdom,price comparison website,Technology
+2117,Adam Neumann,1.4,Israel,WeWork,Real Estate
+2118,Marius Nacht,1.4,Israel,software,Technology
+2119,Sara George Muthoot,1.4,India,financial services,Finance & Investments
+2120,George Thomas Muthoot,1.4,India,financial services,Finance & Investments
+2121,George Jacob Muthoot,1.4,India,financial services,Finance & Investments
+2122,George Alexander Muthoot,1.4,India,financial services,Finance & Investments
+2123,Jerry Moyes,1.4,United States,transportation,Logistics
+2124,Vadim Moshkovich,1.4,Russia,"agriculture, land",Food & Beverage
+2125,Ilson Mateus,1.4,Brazil,supermarkets,Fashion & Retail
+2126,Mao Zhongwu,1.4,China,manufacturing,Manufacturing
+2127,Gary Magness,1.4,United States,"cable TV, investments",Media & Entertainment
+2128,Jeffrey Lorberbaum,1.4,United States,flooring,Manufacturing
+2129,Anatoly Lomakin,1.4,Russia,investments,Metals & Mining
+2130,Jenny Lindén Urnes,1.4,Sweden,powdered metal,Manufacturing
+2131,Scott Lin,1.4,Taiwan,optical components,Technology
+2132,Guangwei Liang,1.4,China,conglomerate,Manufacturing
+2133,Li Li,1.4,China,pharmaceuticals,Healthcare
+2134,Art Levinson,1.4,United States,"Genentech, Apple",Diversified
+2135,Gary Lauder,1.4,United States,Estée Lauder,Fashion & Retail
+2136,Sebastian Kulczyk,1.4,Poland,diversified,Finance & Investments
+2137,Mustafa Kucuk,1.4,Turkey,fashion retail,Fashion & Retail
+2138,Kurt Krieger,1.4,Germany,furniture retailing,Fashion & Retail
+2139,Yogesh Kothari,1.4,India,specialty chemicals,Manufacturing
+2140,Karl Knauf,1.4,Germany,building materials,Manufacturing
+2141,Christine Knauf,1.4,Germany,building materials,Manufacturing
+2142,Kim Sang-yeol,1.4,South Korea,construction,Construction & Engineering
+2143,Kim Jun-ki,1.4,South Korea,diversified,Diversified
+2144,Viktor Kharitonin,1.4,Russia,pharmaceuticals,Healthcare
+2145,Scott Kapnick,1.4,United States,private equity,Finance & Investments
+2146,Ramesh Juneja,1.4,India,pharmaceuticals,Healthcare
+2147,Johan Johannson,1.4,Norway,grocery stores,Fashion & Retail
+2148,Yintai Jiang,1.4,China,auto parts,Automotive
+2149,Jay-Z,1.4,United States,Multiple,Media & Entertainment
+2150,Huang Xiaofen,1.4,China,printed circuit boards,Technology
+2151,Huang Guanlin,1.4,China,"textiles, apparel",Fashion & Retail
+2152,William Hockey,1.4,United States,fintech,Finance & Investments
+2153,Daniel Hirschfeld,1.4,United States,fashion retail,Fashion & Retail
+2154,Christoph Henkel,1.4,Germany,consumer goods,Fashion & Retail
+2155,Ayman Hariri,1.4,Lebanon,"construction, investments",Construction & Engineering
+2156,Maggie Hardy Knox,1.4,United States,building materials,Service
+2157,Radhe Shyam Goenka,1.4,India,consumer goods,Fashion & Retail
+2158,Jayme Garfinkel,1.4,Brazil,insurance,Finance & Investments
+2159,"William Foley, II.",1.4,United States,financial services,Finance & Investments
+2160,Fang Hongbo,1.4,China,home appliances,Manufacturing
+2161,Fan Minhua,1.4,China,pharmaceuticals,Healthcare
+2162,Ramesh Kumar Dua,1.4,India,footwear,Fashion & Retail
+2163,Mukand Lal Dua,1.4,India,footwear,Fashion & Retail
+2164,Du Shuanghua,1.4,China,steel,Manufacturing
+2165,Mark Dixon,1.4,United Kingdom,office real estate,Real Estate
+2166,Ding Shui Po,1.4,China,"sneakers, sportswear",Fashion & Retail
+2167,Deng Yingzhong,1.4,China,paper,Manufacturing
+2168,Diego Della Valle,1.4,Italy,shoes,Fashion & Retail
+2169,Darwin Deason,1.4,United States,software,Service
+2170,Weili Dai,1.4,United States,semiconductors,Technology
+2171,Benoit Dageville,1.4,United States,software,Technology
+2172,Thierry Cruanes,1.4,United States,software,Technology
+2173,Jim Crane,1.4,United States,"logistics, baseball",Sports
+2174,Cho Jyh-jer,1.4,Taiwan,semiconductors,Technology
+2175,Chin Jong Hwa,1.4,Taiwan,auto parts,Automotive
+2176,Cheng Antares,1.4,Hong Kong,liquor,Food & Beverage
+2177,Chen Wenyuan,1.4,China,testing equipment,Technology
+2178,Tianqiao Chen,1.4,China,online games,Technology
+2179,Richard Chang,1.4,Taiwan,"real estate, electronics",Real Estate
+2180,Stewart Butterfield,1.4,Canada,messaging software,Technology
+2181,Marina Budiman,1.4,Indonesia,data centers,Technology
+2182,Thomas Bruch,1.4,Germany,retail,Fashion & Retail
+2183,Sabrina Benetton,1.4,Italy,"fashion retail, investments",Fashion & Retail
+2184,Elena Baturina,1.4,Russia,"investments, real estate",Construction & Engineering
+2185,Tope Awotona,1.4,United States,software,Technology
+2186,Patricia Angelini Rossi,1.4,Chile,"forestry, mining",Diversified
+2187,Nerio Alessandri,1.4,Italy,gym equipment,Manufacturing
+2188,Syed Mokhtar AlBukhary,1.4,Malaysia,"engineering, automotive",Construction & Engineering
+2189,Radhe Shyam Agarwal,1.4,India,consumer goods,Fashion & Retail
+2190,Zong Yanmin,1.3,China,Semiconductor materials,Manufacturing
+2191,Zhu Yiwen,1.3,China,healthcare,Healthcare
+2192,Zhu Xingliang,1.3,China,construction,Construction & Engineering
+2193,Zhou Mingjie,1.3,China,lighting installations,Technology
+2194,Kostyantin Zhevago,1.3,Ukraine,mining,Metals & Mining
+2195,Zheng Zhiguo,1.3,China,drugs,Healthcare
+2196,Peng Zhao,1.3,China,online recruitment,Service
+2197,Zhang Guiping,1.3,China,real estate,Real Estate
+2198,Zeng Chaoyi,1.3,China,aluminum products,Manufacturing
+2199,Zan Shengda,1.3,China,diversified,Diversified
+2200,Patrick Zalupski,1.3,United States,homebuilding,Real Estate
+2201,Yanqiao Ye,1.3,China,soy sauce,Food & Beverage
+2202,Tony Xu,1.3,United States,food delivery service,Technology
+2203,Xu Jin,1.3,China,wine,Food & Beverage
+2204,Xu Gang,1.3,China,Chemicals,Manufacturing
+2205,Farris Wilks,1.3,United States,natural gas,Energy
+2206,Dan Wilks,1.3,United States,natural gas,Energy
+2207,"Alfred West, Jr.",1.3,United States,money management,Finance & Investments
+2208,Wen Pengcheng,1.3,China,agribusiness,Food & Beverage
+2209,Wang Qinghua,1.3,China,electric equipment,Manufacturing
+2210,Jianyi Wang,1.3,China,fiber optic cables,Technology
+2211,Wang Han,1.3,China,airline,Diversified
+2212,Wan Long,1.3,China,food,Food & Beverage
+2213,Sandro Veronesi,1.3,Italy,fashion,Fashion & Retail
+2214,Sekar Vembu,1.3,India,business software,Technology
+2215,Joop van den Ende,1.3,Netherlands,TV shows,Media & Entertainment
+2216,August Troendle,1.3,United States,pharmaceutical services,Healthcare
+2217,Carmen Thyssen,1.3,Spain,"investments, art",Manufacturing
+2218,Jim Thompson,1.3,United States,logistics,Logistics
+2219,Tony Tan Caktiong,1.3,Philippines,food,Food & Beverage
+2220,Sehat Sutardja,1.3,United States,semiconductors,Technology
+2221,Rustem Sulteev,1.3,Russia,"refinery, chemicals",Energy
+2222,Manny Stul,1.3,Australia,toys,Manufacturing
+2223,Veronica Squinzi,1.3,Italy,chemical products,Construction & Engineering
+2224,Marco Squinzi,1.3,Italy,chemical products,Construction & Engineering
+2225,Terry Snow,1.3,Australia,"airports, real estate",Real Estate
+2226,Konstantin Sixt,1.3,Germany,car rentals,Automotive
+2227,Alexander Sixt,1.3,Germany,car rentals,Automotive
+2228,Ron Sim,1.3,Singapore,retail,Fashion & Retail
+2229,Nobutoshi Shimamura,1.3,Japan,retail,Fashion & Retail
+2230,Albert Shigaboutdinov,1.3,Russia,"refinery, chemicals",Diversified
+2231,Paul Sciarra,1.3,United States,Pinterest,Media & Entertainment
+2232,James Scapa,1.3,United States,software,Technology
+2233,Hajime Satomi,1.3,Japan,"video games, pachinko",Gambling & Casinos
+2234,Thomas Sandell,1.3,Sweden,hedge funds,Finance & Investments
+2235,Deniz Sahenk,1.3,Turkey,diversified,Diversified
+2236,Richard Saghian,1.3,United States,fast fashion,Fashion & Retail
+2237,Lily Safra,1.3,Monaco,banking,Finance & Investments
+2238,Satish Reddy,1.3,India,pharmaceuticals,Healthcare
+2239,P.V. Krishna Reddy,1.3,India,infrastructure,Construction & Engineering
+2240,P.P. Reddy,1.3,India,infrastructure,Construction & Engineering
+2241,Riju Raveendran,1.3,India,edtech,Technology
+2242,Forrest Preston,1.3,United States,health care,Healthcare
+2243,Pan Gang,1.3,China,dairy,Food & Beverage
+2244,John Ocampo,1.3,United States,semiconductors,Technology
+2245,Satyanarayan Nuwal,1.3,India,industrial explosives,Manufacturing
+2246,Vadim Novinsky,1.3,Ukraine,steel,Metals & Mining
+2247,God Nisanov,1.3,Russia,real estate,Real Estate
+2248,Randal Nardone,1.3,United States,"investments, energy",Finance & Investments
+2249,Mofatraj Munot,1.3,India,real estate,Real Estate
+2250,Yoshiko Mori,1.3,Japan,real estate,Real Estate
+2251,Neide Helena de Moraes,1.3,Brazil,diversified,Diversified
+2252,Martin Moller Nielsen,1.3,Denmark,aircraft leasing,Logistics
+2253,Miao Yongjun,1.3,China,clinical diagnostics,Healthcare
+2254,Frederic Luddy,1.3,United States,software,Technology
+2255,Zhaoxi Lu,1.3,China,e-commerce,Technology
+2256,Lu Yonghua,1.3,China,electronics,Technology
+2257,Xuejing Liu,1.3,China,"copper, poultry",Diversified
+2258,Liu Ming Hui,1.3,China,natural gas distribution,Energy
+2259,Lin Zhixiong,1.3,China,medical devices,Healthcare
+2260,Lin Zhijun,1.3,China,medical devices,Healthcare
+2261,Li Ruiqiang,1.3,China,medical services,Healthcare
+2262,Hua Li,1.3,China,financial services,Finance & Investments
+2263,Fengluan Li,1.3,China,"steel, diversified",Diversified
+2264,Bernard Lewis,1.3,United Kingdom,fashion retailer,Fashion & Retail
+2265,Lee Ho-jin,1.3,South Korea,diversified,Diversified
+2266,Heikki Kyostila,1.3,Finland,dental products,Healthcare
+2267,Raymond Kwok,1.3,Hong Kong,real estate,Real Estate
+2268,Michael Krasny,1.3,United States,retail,Technology
+2269,Yuri Kovalchuk,1.3,Russia,"banking, insurance, media",Finance & Investments
+2270,Koon Poh Ming,1.3,Malaysia,aluminum,Metals & Mining
+2271,Kim Nam-jung,1.3,South Korea,food,Food & Beverage
+2272,Peter Kelly,1.3,United Kingdom,I.T.,Technology
+2273,Rajeev Juneja,1.3,India,phamaceuticals,Healthcare
+2274,Jiang Guiting,1.3,China,manufacturing,Manufacturing
+2275,Mitchell Jacobson,1.3,United States,industrial equipment,Service
+2276,Zarakh Iliev,1.3,Russia,real estate,Real Estate
+2277,Wei Huang,1.3,China,real estate,Real Estate
+2278,Hu Rongda,1.3,China,chemicals,Manufacturing
+2279,Francis Holder,1.3,France,bakeries,Food & Beverage
+2280,David Hoffmann,1.3,United States,"executive search, investments",Diversified
+2281,He Zuxun,1.3,China,pig breeding,Food & Beverage
+2282,Jaroslav Hascak,1.3,Slovakia,investments,Finance & Investments
+2283,Alfredo Harp Helu,1.3,Mexico,"banking, investments",Finance & Investments
+2284,Hang Hong,1.3,China,machinery,Manufacturing
+2285,Mikhail Gutseriev,1.3,Russia,"oil, real estate",Energy
+2286,Premchand Godha,1.3,India,pharmaceuticals,Healthcare
+2287,Simona Giorgetta,1.3,Italy,chemical products,Construction & Engineering
+2288,Susumu Fujita,1.3,Japan,internet media,Media & Entertainment
+2289,Luiz Frias,1.3,Brazil,mobile payments,Technology
+2290,Richard Fortin,1.3,Canada,convinience stores,Fashion & Retail
+2291,Adam Foroughi,1.3,United States,mobile games,Media & Entertainment
+2292,Marvy Finger,1.3,United States,real estate,Real Estate
+2293,David Fattal,1.3,Israel,hotels,Service
+2294,Jose Ermirio de Moraes Neto,1.3,Brazil,diversified,Diversified
+2295,Jose Roberto Ermirio de Moraes,1.3,Brazil,diversified,Diversified
+2296,Shlomo Eliahu,1.3,Israel,insurance,Finance & Investments
+2297,Richard Desmond,1.3,United Kingdom,publishing,Media & Entertainment
+2298,Anand Deshpande,1.3,India,technology,Technology
+2299,Sasson Dayan,1.3,Brazil,banking,Finance & Investments
+2300,Sandor Csanyi,1.3,Hungary,"finance, real estate",Diversified
+2301,Alberto Cortina,1.3,Spain,investments,Finance & Investments
+2302,Chua Thian Poh,1.3,Singapore,real estate,Real Estate
+2303,Chu Jian,1.3,China,Manufacturing,Manufacturing
+2304,Cheng Xianfeng,1.3,China,pharmaceuticals,Healthcare
+2305,Yuantai Chen,1.3,China,batteries,Energy
+2306,Chen Shiliang,1.3,China,polyester,Manufacturing
+2307,Jeffrey Cheah,1.3,Malaysia,"property, healthcare",Real Estate
+2308,Chang Jing,1.3,China,technology,Technology
+2309,Anthony Casalena,1.3,United States,software,Technology
+2310,Edouard Carmignac,1.3,France,asset management,Finance & Investments
+2311,Anna Maria Braun,1.3,Germany,medical technology,Healthcare
+2312,Oleg Boyko,1.3,Russia,diversified,Diversified
+2313,Angela Bennett,1.3,Australia,mining,Metals & Mining
+2314,Othman Benjelloun,1.3,Morocco,"banking, insurance",Finance & Investments
+2315,Barbara Benetton,1.3,Italy,"fashion retail, investments",Fashion & Retail
+2316,Sachin Bansal,1.3,India,flipkart,Fashion & Retail
+2317,Binny Bansal,1.3,India,flipkart,Technology
+2318,Mehmet Aydinlar,1.3,Turkey,hospitals,Healthcare
+2319,Anant Asavabhokhin,1.3,Thailand,real estate,Real Estate
+2320,Rutger Arnhult,1.3,Sweden,real estate,Real Estate
+2321,Katharina Andresen,1.3,Norway,investments,Diversified
+2322,Alexandra Andresen,1.3,Norway,investments,Diversified
+2323,Alberto Alcocer,1.3,Spain,investments,Finance & Investments
+2324,Shusheng Zheng,1.2,China,telecom,Telecom
+2325,Zhang Tianyu,1.2,China,telecommunications,Telecom
+2326,Zeng Chaolin,1.2,China,Aluminium,Metals & Mining
+2327,Yu Faxiang,1.2,China,"tourism, cultural industry",Media & Entertainment
+2328,Yeh Kuo-I,1.2,Taiwan,manufacturing,Manufacturing
+2329,Xiu Laigui,1.2,China,pharmaceuticals,Healthcare
+2330,Wu Peifu,1.2,China,plastic,Manufacturing
+2331,Wu Li-gann,1.2,Taiwan,electronic components,Manufacturing
+2332,Wu Chung-yi,1.2,Taiwan,manufacturing,Manufacturing
+2333,Horst Wortmann,1.2,Germany,footwear,Fashion & Retail
+2334,Weng Xianding,1.2,China,medical devices,Healthcare
+2335,J. Wayne Weaver,1.2,United States,Shoes,Diversified
+2336,Wang Zhentao,1.2,China,vaccine & shoes,Healthcare
+2337,Wang Kunxiao,1.2,China,oilfield equipment,Manufacturing
+2338,Wang Junmin,1.2,China,pharmaceuticals,Healthcare
+2339,Wang Jilei,1.2,China,logistics,Logistics
+2340,Wang Jianfeng,1.2,China,auto parts,Automotive
+2341,Thongma Vijitpongpun,1.2,Thailand,real estate,Real Estate
+2342,Wim van der Leegte,1.2,Netherlands,manufacturing,Manufacturing
+2343,Maria Grace Uy,1.2,Philippines,telecom,Telecom
+2344,Stefania Triva,1.2,Italy,microbiology,Healthcare
+2345,Steven Tisch,1.2,United States,insurance,Diversified
+2346,Laurie Tisch,1.2,United States,"insurance, NFL team",Diversified
+2347,Alexander Tedja,1.2,Indonesia,real estate,Real Estate
+2348,Sam Tarascio,1.2,Australia,real estate,Real Estate
+2349,Stanley Tang,1.2,United States,food delivery app,Technology
+2350,Yoshikazu Tanaka,1.2,Japan,social network,Technology
+2351,Lucio Tan,1.2,Philippines,diversified,Diversified
+2352,Luc Tack,1.2,Belgium,"textile, chemicals",Manufacturing
+2353,Sun Huaiqing,1.2,China,cosmetics,Fashion & Retail
+2354,Winarko Sulistyo,1.2,Indonesia,paper and pulp,Manufacturing
+2355,Petter Stordalen,1.2,Norway,hotels,Service
+2356,Michael Steinhardt,1.2,United States,hedge funds,Finance & Investments
+2357,Shum Chiu Hung,1.2,China,real estate,Real Estate
+2358,Devi Shetty,1.2,India,healthcare,Healthcare
+2359,Vijay Shekhar Sharma,1.2,India,financial technology,Service
+2360,Radik Shaimiev,1.2,Russia,"refinery, chemicals",Energy
+2361,Airat Shaimiev,1.2,Russia,"refinery, chemicals",Energy
+2362,Leonard Schleifer,1.2,United States,pharmaceuticals,Healthcare
+2363,Nobutada Saji,1.2,Japan,beverages,Food & Beverage
+2364,Duke Reyes,1.2,United States,beer distribution,Food & Beverage
+2365,Helena Revoredo,1.2,Spain,security services,Service
+2366,Dasari Uday Kumar Reddy,1.2,India,cloud communications,Technology
+2367,Andrei Rappoport,1.2,Russia,investments,Finance & Investments
+2368,Megdet Rahimkulov,1.2,Russia,investments,Finance & Investments
+2369,Leonid Radvinsky,1.2,United States,e-commerce,Technology
+2370,Michael Price,1.2,United States,investments,Finance & Investments
+2371,Murdaya Poo,1.2,Indonesia,diversified,Diversified
+2372,Stefan Pierer,1.2,Austria,automotive,Automotive
+2373,David Peñaloza Alanís,1.2,Mexico,toll roads,Construction & Engineering
+2374,George Pedersen,1.2,United States,defense contractor,Manufacturing
+2375,Park Kwan-ho,1.2,South Korea,online games,Media & Entertainment
+2376,Ulrich Mommert,1.2,Austria,lighting,Automotive
+2377,Lorinc Meszaros,1.2,Hungary,diversified,Diversified
+2378,Rubens Menin Teixeira de Souza,1.2,Brazil,"home building, banking",Diversified
+2379,Todd McKinnon,1.2,United States,software,Technology
+2380,Carsten Maschmeyer,1.2,Germany,finance services,Finance & Investments
+2381,Dalong Lv,1.2,China,telecom services,Telecom
+2382,Lu Hongyan,1.2,China,online games,Media & Entertainment
+2383,Li Wanqiang,1.2,China,smartphones,Technology
+2384,Hongjing Li,1.2,China,auto parts,Automotive
+2385,Lee Seung-gun,1.2,South Korea,fintech,Technology
+2386,Lee Sang-ryul,1.2,South Korea,chemicals,Manufacturing
+2387,Guy Laliberté,1.2,Canada,Cirque du Soleil,Media & Entertainment
+2388,Kristo Käärmann,1.2,Estonia,"payments, banking",Finance & Investments
+2389,Kwek Leng Peck,1.2,Singapore,diversified,Diversified
+2390,Hartono Kweefanus,1.2,Indonesia,food manufacturing,Food & Beverage
+2391,John Kusuma,1.2,Indonesia,banking,Finance & Investments
+2392,John Krystynak,1.2,United States,mobile games,Media & Entertainment
+2393,Andrei Kosogov,1.2,Russia,Banking,Energy
+2394,Carsten Koerl,1.2,Germany,sports data,Sports
+2395,Ipek Kirac,1.2,Turkey,diversified,Diversified
+2396,Shirley Kao,1.2,Taiwan,food & beverage retailing,Food & Beverage
+2397,Chatchai Kaewbootta,1.2,Thailand,auto loans,Finance & Investments
+2398,Zbigniew Juroszek,1.2,Poland,"real estate, gambling",Diversified
+2399,Laurent Junique,1.2,France,call centers,Technology
+2400,Rameshchandra Jain,1.2,India,textiles,Manufacturing
+2401,Hedda im Brahm-Droege,1.2,Germany,investments,Finance & Investments
+2402,Mohammed Ibrahim,1.2,United Kingdom,communications,Telecom
+2403,Huang Wenbiao,1.2,China,soy sauce,Food & Beverage
+2404,Huang Shih Tsai,1.2,Hong Kong,real estate,Real Estate
+2405,Shanbing Huang,1.2,China,semiconductors,Technology
+2406,Huang Hongyun,1.2,China,real estate,Real Estate
+2407,Hu Kun,1.2,China,medical equipment,Healthcare
+2408,Hong Feng,1.2,China,smartphones,Technology
+2409,Heikki Herlin,1.2,Finland,"elevators, escalators",Manufacturing
+2410,Michael Heine,1.2,Australia,financial services,Finance & Investments
+2411,He Yamin,1.2,China,manufacturing,Manufacturing
+2412,Richard Hayne,1.2,United States,Urban Outfitters,Fashion & Retail
+2413,Fahed Hariri,1.2,Lebanon,"construction, investments",Construction & Engineering
+2414,Sven Hagströmer,1.2,Sweden,financial services,Finance & Investments
+2415,Lawrence Golub,1.2,United States,private equity,Finance & Investments
+2416,John Goff,1.2,United States,real estate,Real Estate
+2417,David Girouard,1.2,United States,fintech,Finance & Investments
+2418,Dan Gertler,1.2,Israel,mining,Metals & Mining
+2419,Geng Diangen,1.2,China,Internet,Technology
+2420,Bernd Freier,1.2,Germany,fashion retail,Fashion & Retail
+2421,J. Christopher Flowers,1.2,United States,investments,Finance & Investments
+2422,William Fisher,1.2,United States,Gap,Fashion & Retail
+2423,Robert Fisher,1.2,United States,Gap,Fashion & Retail
+2424,Gleb Fetisov,1.2,Russia,investments,Telecom
+2425,Fan Zhaoxia,1.2,China,photovoltaic equipment,Energy
+2426,Tim Draper,1.2,United States,cryptocurrency,Finance & Investments
+2427,Luigi Cremonini,1.2,Italy,meat processing,Food & Beverage
+2428,Yvon Chouinard,1.2,United States,Patagonia,Fashion & Retail
+2429,Cheng Lili,1.2,China,poultry breeding,Food & Beverage
+2430,Chen Xueling,1.2,China,stationery,Manufacturing
+2431,Chen Jiancheng,1.2,China,manufacturing,Manufacturing
+2432,Chang Kuo-Cheng,1.2,Taiwan,Transportation,Logistics
+2433,Cai Hongbin,1.2,China,pharmaceuticals,Healthcare
+2434,Pradip Burman,1.2,India,consumer goods,Food & Beverage
+2435,Friederike Braun-Luedicke,1.2,Germany,medical technology,Healthcare
+2436,Ludwig Theodor Braun,1.2,Germany,medical technology,Healthcare
+2437,Ashok Boob,1.2,India,specialty chemicals,Manufacturing
+2438,Stephane Bonvin,1.2,Switzerland,real estate,Real Estate
+2439,Andrei Bokarev,1.2,Russia,"metals, mining",Manufacturing
+2440,Thomas Bailey,1.2,United States,money management,Finance & Investments
+2441,Emilio Azcarraga Jean,1.2,Mexico,TV broadcasting,Media & Entertainment
+2442,Jose Maria Aristrain,1.2,Spain,steel,Metals & Mining
+2443,Mika Anttonen,1.2,Finland,oil & gas,Energy
+2444,Christian Angermayer,1.2,Germany,investments,Finance & Investments
+2445,Betty Ang,1.2,Philippines,foods,Food & Beverage
+2446,Hamad bin Jassim bin Jaber Al Thani,1.2,Qatar,investments,Finance & Investments
+2447,Sanjay Agarwal,1.2,India,banking,Finance & Investments
+2448,Zhou Minghua,1.1,China,pharmaceutical,Healthcare
+2449,Baoshen Zhong,1.1,China,solar energy,Energy
+2450,Zhang Fangliang,1.1,China,biotechnology,Healthcare
+2451,Zhang Cheng Fei,1.1,China,paper & related products,Manufacturing
+2452,Zeng Weixiong,1.1,China,healthcare,Healthcare
+2453,Igor Yusufov,1.1,Russia,oil & gas,Energy
+2454,Yu Rong,1.1,China,health clinics,Healthcare
+2455,Yoshiaki Yoshida,1.1,Japan,cosmetics,Fashion & Retail
+2456,Yi Xianzhong,1.1,China,pharmaceuticals,Healthcare
+2457,Vlad Yatsenko,1.1,Ukraine,fintech,Finance & Investments
+2458,Yang Erzhu,1.1,China,real estate,Real Estate
+2459,Yan Jane,1.1,China,software,Technology
+2460,Xiong Jun,1.1,China,pharmaceuticals,Healthcare
+2461,Xia Xinde,1.1,China,batteries,Manufacturing
+2462,Franziska Wuerbser,1.1,Germany,kitchen appliances,Manufacturing
+2463,Wu Zhenxing,1.1,China,soy sauce,Food & Beverage
+2464,Wu Yonghua,1.1,China,apparel,Fashion & Retail
+2465,Wu Chaoqun,1.1,China,chemicals,Manufacturing
+2466,Allan Wong,1.1,Hong Kong,electronics,Manufacturing
+2467,Anne Werninghaus,1.1,Brazil,industrial machinery,Manufacturing
+2468,Richard Warke,1.1,Canada,Mining,Metals & Mining
+2469,Wang Shumin,1.1,China,manufacturing,Manufacturing
+2470,Wang Linxiang,1.1,China,cashmere,Fashion & Retail
+2471,Pongsak Viddayakorn,1.1,Thailand,hospitals,Healthcare
+2472,Murat Vargi,1.1,Turkey,telecom,Telecom
+2473,Sunil Vachani,1.1,India,electronics,Manufacturing
+2474,Surin Upatkoon,1.1,Thailand,"telecom, lotteries, insurance",Diversified
+2475,Robert Toll,1.1,United States,home building,Real Estate
+2476,Mehmet Sinan Tara,1.1,Turkey,construction,Construction & Engineering
+2477,Xiuguo Tang,1.1,China,manufacturing,Manufacturing
+2478,Susanto Suwarto,1.1,Indonesia,media,Media & Entertainment
+2479,Dirk Stroeer,1.1,Germany,advertising,Media & Entertainment
+2480,Venu Srinivasan,1.1,India,two-wheelers,Automotive
+2481,Michael Spencer,1.1,United Kingdom,stock exchange,Finance & Investments
+2482,Ashok Soota,1.1,India,software services,Technology
+2483,Scott Smith,1.1,United States,cloud computing,Technology
+2484,Michael S. Smith,1.1,United States,liquefied natural gas,Energy
+2485,Kavita Singhania,1.1,India,cement,Manufacturing
+2486,Analjit Singh,1.1,India,diversified,Diversified
+2487,Shao Zengming,1.1,China,diamonds,Manufacturing
+2488,Steven Schuurman,1.1,Netherlands,software,Technology
+2489,"Karl Scheufele, III.",1.1,Switzerland,jewelry,Fashion & Retail
+2490,K. Rai Sahi,1.1,Canada,real estate,Real Estate
+2491,Igor Rybakov,1.1,Russia,building materials,Manufacturing
+2492,Anton Rabie,1.1,Canada,toys,Manufacturing
+2493,Qian Xiaojun,1.1,China,IT,Technology
+2494,Pu Zhongjie,1.1,China,medical equipment,Healthcare
+2495,John Phillips,1.1,Canada,investments,Finance & Investments
+2496,Catherine Phillips,1.1,Canada,investments,Finance & Investments
+2497,Jose Isaac Peres,1.1,Brazil,shopping malls,Real Estate
+2498,Park Hyeon-joo,1.1,South Korea,mutual funds,Finance & Investments
+2499,John Oyler,1.1,United States,biotech,Healthcare
+2500,Kerr Neilson,1.1,Australia,Investments,Finance & Investments
+2501,Erik Must,1.1,Norway,stock brokerage,Finance & Investments
+2502,Bob Muglia,1.1,United States,software,Technology
+2503,Soichiro Minami,1.1,Japan,internet and software,Technology
+2504,Jeffrey Michael,1.1,United States,data management,Technology
+2505,Ulrike Meister,1.1,Germany,appliances,Manufacturing
+2506,Gabriella Meister,1.1,Germany,appliances,Manufacturing
+2507,Michael McCain,1.1,Canada,packaged meats,Food & Beverage
+2508,Jorge Mas,1.1,United States,Construction,Construction & Engineering
+2509,Yasseen Mansour,1.1,Egypt,diversified,Diversified
+2510,Ma Xiuhui,1.1,China,LED lighting,Manufacturing
+2511,Lv Yongxiang,1.1,China,magnetic switches,Manufacturing
+2512,Lun Ruixiang,1.1,China,real estate,Real Estate
+2513,Lou Boliang,1.1,United States,pharmaceuticals,Healthcare
+2514,Liu Chengyu,1.1,China,power supply equipment,Manufacturing
+2515,Lin Jie,1.1,China,pharmaceuticals,Healthcare
+2516,Lim Hariyanto Wijaya Sarwono,1.1,Indonesia,"palm oil, nickel mining",Metals & Mining
+2517,Li Wenmei,1.1,China,medical equipment,Healthcare
+2518,Li Tan,1.1,China,pharmaceuticals,Healthcare
+2519,Li Shui-po,1.1,Taiwan,Manufacturing,Manufacturing
+2520,Randolph Lerner,1.1,United States,"banking, credit cards",Finance & Investments
+2521,Norma Lerner,1.1,United States,banking,Finance & Investments
+2522,Nancy Lerner,1.1,United States,"banking, credit cards",Finance & Investments
+2523,Suresh Krishna,1.1,India,auto parts,Automotive
+2524,Koo Bon-sik,1.1,South Korea,LG,Technology
+2525,Koo Bon-neung,1.1,South Korea,electronics,Manufacturing
+2526,Andrei Komarov,1.1,Russia,investments,Manufacturing
+2527,Sergei Kolesnikov,1.1,Russia,building materials,Manufacturing
+2528,Koh Wee Meng,1.1,Singapore,"real estate, hotels",Real Estate
+2529,Robert Knauf,1.1,Germany,building materials,Manufacturing
+2530,Martin Knauf,1.1,Germany,building materials,Manufacturing
+2531,Alexander Knauf,1.1,Germany,building materials,Manufacturing
+2532,Harry Klagsbrun,1.1,Sweden,financial services,Finance & Investments
+2533,Kim Jung-woong,1.1,South Korea,cosmetics,Fashion & Retail
+2534,Ke Guihua,1.1,China,auto parts,Manufacturing
+2535,Alexander Karp,1.1,United States,software firm,Technology
+2536,Samvel Karapetyan,1.1,Russia,real estate,Construction & Engineering
+2537,Andrew Karam,1.1,United States,mobile games,Media & Entertainment
+2538,Peter Kamprad,1.1,Sweden,IKEA,Finance & Investments
+2539,Mathias Kamprad,1.1,Sweden,IKEA,Finance & Investments
+2540,Jonas Kamprad,1.1,Sweden,IKEA,Finance & Investments
+2541,Jiang Xuefei,1.1,China,printed circuit boards,Technology
+2542,Long Jiang,1.1,China,Manufacturing,Technology
+2543,Subba Rao Jasti,1.1,India,pharmaceuticals,Healthcare
+2544,Huang Xu,1.1,China,semiconductor,Technology
+2545,Huang Jiangji,1.1,Hong Kong,smartphones,Technology
+2546,Hong Seok-joh,1.1,South Korea,convenience stores,Fashion & Retail
+2547,Eduardo Hochschild,1.1,Peru,mining,Metals & Mining
+2548,Michaela Herz,1.1,Germany,coffee,Finance & Investments
+2549,Christian Herz,1.1,Germany,coffee,Finance & Investments
+2550,David Helgason,1.1,Iceland,game software,Technology
+2551,Ronnen Harary,1.1,Canada,toys,Manufacturing
+2552,Han Arming Hanafia,1.1,Indonesia,data centers,Technology
+2553,Mustafa Hamied,1.1,India,pharmaceuticals,Healthcare
+2554,Stelios Haji-Ioannou,1.1,Cyprus,EasyJet,Service
+2555,Guan Yihong,1.1,China,restaurant,Food & Beverage
+2556,David Golub,1.1,United States,private equity,Finance & Investments
+2557,Antonio Gallardo Ballart,1.1,Spain,pharmaceuticals,Healthcare
+2558,Soichiro Fukutake,1.1,Japan,education,Service
+2559,Donald Friese,1.1,United States,manufacturing,Manufacturing
+2560,Paul Fireman,1.1,United States,Reebok,Fashion & Retail
+2561,Benedicte Find,1.1,Denmark,medical devices,Healthcare
+2562,Andy Fang,1.1,United States,food delivery app,Technology
+2563,Richard Fairbank,1.1,United States,banking,Finance & Investments
+2564,Gabriel Escarrer,1.1,Spain,hotels,Service
+2565,Wolfgang Egger,1.1,Germany,real estate,Real Estate
+2566,Aydin Dogan,1.1,Turkey,media,Media & Entertainment
+2567,Pedro de Godoy Bueno,1.1,Brazil,health insurance,Healthcare
+2568,Dai Lizhong,1.1,China,medical testing,Healthcare
+2569,Turgay Ciner,1.1,Turkey,diversified,Diversified
+2570,Cao Kejian,1.1,China,air compressors,Manufacturing
+2571,Caspar Callerström,1.1,Sweden,financial services,Finance & Investments
+2572,Henadiy Boholyubov,1.1,Ukraine,"banking, investments",Diversified
+2573,Lloyd Blankfein,1.1,United States,banking,Finance & Investments
+2574,Sara Blakely,1.1,United States,Spanx,Fashion & Retail
+2575,Ryuji Arai,1.1,Japan,retail,Fashion & Retail
+2576,Joao Alves de Queiroz Filho,1.1,Brazil,pharmaceuticals,Diversified
+2577,A. Jayson Adair,1.1,United States,damaged cars,Automotive
+2578,Zhuang Kuilong,1,China,polyester,Manufacturing
+2579,Zhou Yifeng,1,China,liquefied petroleum gas,Energy
+2580,Zhou Wen,1,China,chemicals,Manufacturing
+2581,Zhou Ruxin,1,China,Navigation,Technology
+2582,Zhang Yuqiang,1,China,Fiberglass,Manufacturing
+2583,Kapeng Zhang,1,China,building materials,Construction & Engineering
+2584,"Richard Yuengling, Jr.",1,United States,beer,Food & Beverage
+2585,Ye Qiongjiu,1,China,software,Technology
+2586,Yao Liangbo,1,China,furniture retailing,Fashion & Retail
+2587,Yao Hsiao Tung,1,Singapore,Manufacturing,Manufacturing
+2588,Mark Haoyong Yang,1,China,e-commerce,Technology
+2589,Shintaro Yamada,1,Japan,mobile apps,Technology
+2590,Xiong Shaoming,1,China,e-cigarettes,Manufacturing
+2591,Wang Qiangxiang,1,China,artificial turf,Service
+2592,Shigefumi Wada,1,Japan,software,Technology
+2593,Peter-Alexander Wacker,1,Germany,chemicals,Manufacturing
+2594,Dennis Anthony Uy,1,Philippines,telecom,Telecom
+2595,Masaru Tange,1,Japan,software,Technology
+2596,Ruiqing Tan,1,China,chemicals,Manufacturing
+2597,Bhawari Bai Surana,1,India,pharmaceuticals,Healthcare
+2598,Joseph Steinberg,1,United States,investments,Finance & Investments
+2599,Axel Stawski,1,United States,real estate,Real Estate
+2600,Jeff Sprecher,1,United States,stock exchanges,Finance & Investments
+2601,Mike Speiser,1,United States,software,Technology
+2602,Dean Solon,1,United States,solar systems,Energy
+2603,Ramesh Chandra Sharma,1,India,financial services,Finance & Investments
+2604,Neerja Sethi,1,United States,"IT consulting, outsourcing",Technology
+2605,Stephan Schnabel,1,Germany,chemicals,Manufacturing
+2606,Dhruv Sawhney,1,India,"engineering, sugar",Construction & Engineering
+2607,Glenn Sanford,1,United States,real estate brokerage,Real Estate
+2608,Oliver Samwer,1,Germany,tech investments,Technology
+2609,Alan Rydge,1,Australia,entertainment,Media & Entertainment
+2610,Chanchai Ruayrungruang,1,China,real estate,Real Estate
+2611,Boris Rotenberg,1,Russia,"construction, pipes, chemicals",Construction & Engineering
+2612,Francisco Jose Riberas Mera,1,Spain,"steel, autoparts",Manufacturing
+2613,Ren Zhengfei,1,China,telecom equipment,Telecom
+2614,Mark Rein,1,United States,video games,Media & Entertainment
+2615,Michael Rees,1,United States,private equity,Finance & Investments
+2616,Vera Rechulski Santo Domingo,1,Brazil,beer,Food & Beverage
+2617,Jupally Rameshwar Rao,1,India,real estate,Real Estate
+2618,Qiu Zixin,1,China,biological,Healthcare
+2619,G.V. Prasad,1,India,pharmaceuticals,Healthcare
+2620,Grant Petty,1,Australia,"cameras, software",Technology
+2621,Tyler Perry,1,United States,"movies, television",Media & Entertainment
+2622,Adrian Paval,1,Romania,retail,Fashion & Retail
+2623,Roberto Ongpin,1,Philippines,diversified,Diversified
+2624,Scott Nuttall,1,United States,private equity,Finance & Investments
+2625,Bruce Nordstrom,1,United States,Nordstrom department stores,Fashion & Retail
+2626,Udo Mueller,1,Germany,advertising,Media & Entertainment
+2627,Liu Quan,1,China,IT,Technology
+2628,Liu Baolin,1,China,pharmacies,Fashion & Retail
+2629,Liang Jiankun,1,China,cobalt mining,Metals & Mining
+2630,Jeff Lawson,1,United States,software,Technology
+2631,Ihor Kolomoyskyy,1,Ukraine,"banking, investments",Diversified
+2632,Ken Kendrick,1,United States,"banking, sports team",Sports
+2633,Ke Yunfeng,1,China,retailing,Healthcare
+2634,Kangbao Ke,1,China,retailing,Healthcare
+2635,Eugene Kaspersky,1,Russia,software,Technology
+2636,Marcelo Kalim,1,Brazil,banking,Finance & Investments
+2637,Morris Kahn,1,Israel,software,Technology
+2638,Boris Jordan,1,United States,cannabis,Manufacturing
+2639,Bent Jensen & Family,1,Denmark,electric systems,Manufacturing
+2640,Hiroshi Ishibashi,1,Japan,tires,Automotive
+2641,Huang Weibin,1,China,home appliances,Manufacturing
+2642,Huang Jinxiang,1,China,chemicals,Manufacturing
+2643,Huang Jian,1,China,home appliance,Manufacturing
+2644,Polys Haji-Ioannou,1,Cyprus,EasyJet,Service
+2645,Guo Jiangang,1,China,household appliances,Manufacturing
+2646,Horst-Otto Gerberding,1,Germany,flavors and fragrances,Food & Beverage
+2647,Sunder Genomal,1,United Kingdom,garments,Fashion & Retail
+2648,Ramesh Genomal,1,Cyprus,apparel,Fashion & Retail
+2649,Nari Genomal,1,Cyprus,apparel,Fashion & Retail
+2650,Jorge Gallardo Ballart,1,Spain,pharmaceuticals,Healthcare
+2651,Fu Gang,1,China,pharma retailing,Healthcare
+2652,Larry Fink,1,United States,money management,Finance & Investments
+2653,Charles Dunstone,1,United Kingdom,mobile phones,Telecom
+2654,Sefik Yilmaz Dizdar,1,Turkey,fashion retail,Fashion & Retail
+2655,Carl DeSantis,1,United States,energy drink,Food & Beverage
+2656,Jean-Paul Clozel,1,Switzerland,pharmaceuticals,Healthcare
+2657,Ronald Clarke,1,United States,payments technology,Technology
+2658,Doug Clarke,1,Australia,"cameras, software",Technology
+2659,Roy Chi Ping Chung,1,Hong Kong,manufacturing,Manufacturing
+2660,Pollyanna Chu,1,Hong Kong,"financial services, property",Finance & Investments
+2661,Chey Ki-won,1,South Korea,"computer services, telecom",Technology
+2662,Vivien Chen,1,Hong Kong,real estate,Real Estate
+2663,Tony Chen,1,Taiwan,electronics,Technology
+2664,Jean-Pierre Cayard,1,France,spirits,Food & Beverage
+2665,Karl Friedrich Braun,1,Germany,medical technology,Healthcare
+2666,Johanna Braun,1,Germany,medical technology,Healthcare
+2667,"Wilbur  'Ed' Bosarge, Jr.",1,United States,high speed trading,Finance & Investments
+2668,Krishna Kumar Bangur,1,India,graphite electrodes,Manufacturing
